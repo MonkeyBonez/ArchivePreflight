@@ -61,6 +61,6 @@ Use [CITATION.cff](CITATION.cff) or GitHub's **Cite this repository** entry. Cit
 
 ## License and contributing
 
-MIT. Copyright © 2026 **Snehal Mulchandani**, sole owner. Built with help from AI agents; they are not authors. [Archive and catalogue acknowledgments](NOTICE.md) cover the third-party metadata fixtures separately.
+MIT. Copyright © 2026 **Snehal Mulchandani**, sole owner. Built with help from AI agents. [Archive and catalogue acknowledgments](NOTICE.md) cover the third-party metadata fixtures separately.
 
 Report bugs, unexpected verdicts, and recipe proposals in [GitHub Issues](https://github.com/MonkeyBonez/ArchivePreflight/issues). Share only public identifiers and metadata you are allowed to disclose.
