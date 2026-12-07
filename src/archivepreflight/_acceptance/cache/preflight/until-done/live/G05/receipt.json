@@ -1,0 +1,22 @@
+{
+  "bytes": 4326,
+  "elapsed_seconds": 0.8143669170094654,
+  "endpoint": "https://archive.eso.org/tap_obs/sync",
+  "http_headers": {
+    "Content-Type": "application/x-votable+xml",
+    "Date": "Mon, 07 Dec 2026 06:58:13 GMT"
+  },
+  "http_status": 200,
+  "params": {
+    "FORMAT": "votable",
+    "LANG": "ADQL",
+    "MAXREC": 3000,
+    "QUERY": "SELECT dp_id,target_name,instrument_name,dataproduct_type,calib_level,n_obs,em_res_power,snr,t_min,t_max,obs_release_date FROM ivoa.ObsCore WHERE instrument_name='HARPS' AND target_name IN ('HD  0000142','HD  000142','HD  142','HD 0000142','HD 000142','HD 142','HD 142A','HD0000142','HD000142','HD142','HD142A') AND t_min>=55200.2 AND t_min<55200.8 AND obs_collection='HARPS' AND dataproduct_type='spectrum'",
+    "REQUEST": "doQuery"
+  },
+  "received_at": "2026-12-07T06:58:14.823399+00:00",
+  "requested_at": "2026-12-07T06:58:14.009041+00:00",
+  "sha256": "58c9c551f4dc5980a6c58430da13e9e1ddb0f5ef6515b2ff5a9845eae58b98d2",
+  "transport_error": null,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=3000&QUERY=SELECT+dp_id%2Ctarget_name%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Cn_obs%2Cem_res_power%2Csnr%2Ct_min%2Ct_max%2Cobs_release_date+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27HARPS%27+AND+target_name+IN+%28%27HD++0000142%27%2C%27HD++000142%27%2C%27HD++142%27%2C%27HD+0000142%27%2C%27HD+000142%27%2C%27HD+142%27%2C%27HD+142A%27%2C%27HD0000142%27%2C%27HD000142%27%2C%27HD142%27%2C%27HD142A%27%29+AND+t_min%3E%3D55200.2+AND+t_min%3C55200.8+AND+obs_collection%3D%27HARPS%27+AND+dataproduct_type%3D%27spectrum%27"
+}

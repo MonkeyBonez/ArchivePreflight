@@ -1,0 +1,123 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T06:56:16 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T06:56:16	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F636%2FA74%2Frvbank&-out=Name%2CBJDDRS%2CSNRDRS&-out.max=3500&Name=HD%2A69830	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_36360074
+#Name: J/A+A/636/A74
+#Title: HARPS radial velocity database (Trifonov+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/636/a74	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/636/a74	    IVOID of underlying data collection
+#INFO	creator=Trifonov T.	    First author or institution
+#INFO	cites=bibcode:2020A&A...636A..74T	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/636/A74	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36360074	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-11-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_636_A74_rvbank:
+#Name: J/A+A/636/A74/rvbank
+#Title: Individual radial velocity measurements and auxiliary data for all targets
+#Column	Name	(a14)	Target name	[ucd=meta.id;meta.main]
+#Column	BJDDRS	(F13.5)	Barycentric Julian date from DRS	[ucd=time.epoch]
+#Column	SNRDRS	(F5.1)	Signal-to-noise ratio in order 55 from DRS	[ucd=stat.snr]
+Name	BJDDRS	SNRDRS
+ 	d	m/s.km/s
+--------------	-------------	-----
+HD169830      	2453201.68842	148.9
+HD169830      	2453201.69169	119.9
+HD169830      	2453201.69603	107.6
+HD169830      	2453202.66252	186.9
+HD169830      	2453202.66614	182.7
+HD169830      	2453202.67011	158.2
+HD169830      	2453203.68090	146.2
+HD169830      	2453203.68304	125.0
+HD169830      	2453203.68507	142.4
+HD169830      	2453203.68722	144.5
+HD169830      	2453203.68924	139.0
+HD169830      	2453204.68342	148.3
+HD169830      	2453204.68533	136.8
+HD169830      	2453204.68697	157.5
+HD169830      	2453204.68877	139.0
+HD169830      	2453204.69049	155.3
+HD169830      	2453205.58657	117.6
+HD169830      	2453205.58828	107.5
+HD169830      	2453205.59004	117.8
+HD169830      	2453205.59168	117.9
+HD169830      	2453205.59345	152.7
+HD169830      	2453206.66939	162.8
+HD169830      	2453206.67195	206.7
+HD169830      	2453206.67461	216.3
+HD169830      	2453206.67726	228.0
+HD169830      	2453216.81416	132.5
+HD169830      	2453216.81681	130.6
+HD169830      	2453216.81958	129.7
+HD169830      	2453216.82216	123.1
+HD169830      	2453217.63168	137.7
+HD169830      	2453217.63433	151.2
+HD169830      	2453217.63704	150.5
+HD169830      	2453217.63968	144.8
+HD169830      	2453218.64082	135.6
+HD169830      	2453218.64335	151.2
+HD169830      	2453218.64609	161.7
+HD169830      	2453218.64875	180.6
+HD169830      	2453230.65459	220.1
+HD169830      	2453230.65723	202.3
+HD169830      	2453230.65991	209.6
+HD169830      	2453230.66255	193.1
+HD169830      	2453232.59220	120.8
+HD169830      	2453232.59480	113.6
+HD169830      	2453232.59751	108.2
+HD169830      	2453232.60026	108.3
+HD169830      	2453237.58951	 82.2
+HD169830      	2453237.59232	 83.7
+HD169830      	2453237.59491	 94.5
+HD169830      	2453237.59760	 97.9
+HD169830      	2453263.56419	377.1
+HD169830      	2453263.56980	368.3
+HD169830      	2453264.53956	338.9
+HD169830      	2453264.54497	336.8
+HD169830      	2453265.54482	319.9
+HD169830      	2453265.54868	306.7
+HD169830      	2453265.55253	301.3
+HD169830      	2453266.52644	243.4
+HD169830      	2453266.53021	245.9
+HD169830      	2453266.53420	239.4
+HD169830      	2453267.53773	289.7
+HD169830      	2453267.54147	259.8
+HD169830      	2453267.54538	276.5
+HD169830      	2453268.53839	290.5
+HD169830      	2453268.54229	286.7
+HD169830      	2453268.54605	279.3
+HD169830      	2453269.55039	122.7
+HD169830      	2453269.55422	131.9
+HD169830      	2453269.55819	137.8
+HD169830      	2453271.52532	171.9
+HD169830      	2453271.52932	190.8
+HD169830      	2453271.53301	195.3
+HD169830      	2453272.51468	197.8
+HD169830      	2453272.51842	181.5
+HD169830      	2453272.52239	196.2
+HD169830      	2453273.50749	296.9
+HD169830      	2453273.51136	280.6
+HD169830      	2453273.51519	270.4
+HD169830      	2455102.57471	229.3
+HD169830      	2455102.58017	245.2
+HD169830      	2455110.53116	275.7
+HD169830      	2455110.53664	274.7
+HD169830      	2455121.53570	150.5
+HD169830      	2455121.53812	163.7
+HD169830      	2455121.54061	155.3
+HD169830      	2455121.54307	160.5
+HD169830      	2455121.54551	158.4
+

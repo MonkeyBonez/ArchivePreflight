@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "id": "G01",
+      "lane": "giant-exoplanets",
+      "native": "HD82943",
+      "source": "HD 82943",
+      "window": "normal"
+    },
+    {
+      "id": "G02",
+      "lane": "giant-exoplanets",
+      "native": "HD160691",
+      "source": "HD 160691",
+      "verified_aliases": [
+        "GJ691"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "G07",
+      "lane": "giant-exoplanets",
+      "native": "HD093083",
+      "source": "HD 93083",
+      "verified_aliases": [
+        "GJ1137"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "G04",
+      "lane": "giant-exoplanets",
+      "native": "HD216770",
+      "source": "HD 216770",
+      "window": "normal"
+    },
+    {
+      "id": "G05",
+      "lane": "giant-exoplanets",
+      "native": "HD000142",
+      "source": "HD 142",
+      "verified_aliases": [
+        "HD142A"
+      ],
+      "window": "short"
+    },
+    {
+      "id": "G06",
+      "lane": "giant-exoplanets",
+      "native": "HD114386",
+      "source": "HD 114386",
+      "window": "pre_operation"
+    },
+    {
+      "id": "N01",
+      "lane": "nearby-small-planets",
+      "native": "HD040307",
+      "source": "HD 40307",
+      "verified_aliases": [
+        "GJ2046"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "N07",
+      "lane": "nearby-small-planets",
+      "native": "HD189567",
+      "source": "HD 189567",
+      "verified_aliases": [
+        "GJ776"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "N03",
+      "lane": "nearby-small-planets",
+      "native": "HD085512",
+      "source": "HD 85512",
+      "window": "normal"
+    },
+    {
+      "id": "N04",
+      "lane": "nearby-small-planets",
+      "native": "HD069830",
+      "source": "HD 69830",
+      "verified_aliases": [
+        "GJ302"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "N05",
+      "lane": "nearby-small-planets",
+      "native": "HD192310",
+      "source": "HD 192310",
+      "verified_aliases": [
+        "GJ785"
+      ],
+      "window": "short"
+    },
+    {
+      "id": "N06",
+      "lane": "nearby-small-planets",
+      "native": "HD038858",
+      "source": "HD 38858",
+      "verified_aliases": [
+        "GJ1085"
+      ],
+      "window": "pre_operation"
+    },
+    {
+      "id": "T01",
+      "lane": "transiting-planets",
+      "native": "11446443",
+      "source": "Kepler-1",
+      "window": "normal"
+    },
+    {
+      "id": "T02",
+      "lane": "transiting-planets",
+      "native": "10666592",
+      "source": "Kepler-2",
+      "window": "normal"
+    },
+    {
+      "id": "T03",
+      "lane": "transiting-planets",
+      "native": "10748390",
+      "source": "Kepler-3",
+      "window": "normal"
+    },
+    {
+      "id": "T04",
+      "lane": "transiting-planets",
+      "native": "11853905",
+      "source": "Kepler-4",
+      "window": "normal"
+    },
+    {
+      "id": "T05",
+      "lane": "transiting-planets",
+      "native": "8191672",
+      "source": "Kepler-5",
+      "window": "normal"
+    },
+    {
+      "id": "T06",
+      "lane": "transiting-planets",
+      "native": "10874614",
+      "source": "Kepler-6",
+      "window": "normal"
+    },
+    {
+      "id": "T07",
+      "lane": "transiting-planets",
+      "native": "5780885",
+      "source": "Kepler-7",
+      "window": "out_of_mission"
+    },
+    {
+      "id": "T08",
+      "lane": "transiting-planets",
+      "native": "6922244",
+      "source": "Kepler-8",
+      "window": "out_of_mission"
+    }
+  ],
+  "cohort_sha256": "33b3ec5e20d9519a4791be514838fc4e281cacc4390cd507a9449f058a9cbd68"
+}

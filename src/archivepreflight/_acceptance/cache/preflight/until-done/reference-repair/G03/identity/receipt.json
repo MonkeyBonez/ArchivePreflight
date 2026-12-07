@@ -1,0 +1,22 @@
+{
+  "bytes": 2000,
+  "elapsed_seconds": 1.1184093749907333,
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "http_headers": {
+    "Content-Type": "text/tab-separated-values",
+    "Date": "Mon, 07 Dec 2026 06:56:54 GMT"
+  },
+  "http_status": 200,
+  "params": {
+    "-c": "HD 154857",
+    "-c.rs": 3,
+    "-out": "Name,RAJ2000,DEJ2000,SimbadName",
+    "-out.max": 3,
+    "-source": "J/A+A/636/A74/list"
+  },
+  "received_at": "2026-12-07T06:56:55.470275+00:00",
+  "requested_at": "2026-12-07T06:56:54.351873+00:00",
+  "sha256": "c0f25389f208f84f11f8a2949a066fa323f60283fd590067504f21406e5e5d06",
+  "transport_error": null,
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F636%2FA74%2Flist&-c=HD+154857&-c.rs=3&-out=Name%2CRAJ2000%2CDEJ2000%2CSimbadName&-out.max=3"
+}

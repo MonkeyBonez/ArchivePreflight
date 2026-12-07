@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archivepreflight"
+version = "1.0.0"
+description = "Reproducible, metadata-only preflight checks for HARPS and Kepler archives"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{name = "Snehal Mulchandani"}]
+classifiers = [
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+
+[project.urls]
+Repository = "https://github.com/MonkeyBonez/ArchivePreflight"
+Issues = "https://github.com/MonkeyBonez/ArchivePreflight/issues"
+
+[project.scripts]
+archivepreflight = "archivepreflight.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["archivepreflight"]
+
+[tool.setuptools.package-data]
+archivepreflight = ["_acceptance/**/*"]

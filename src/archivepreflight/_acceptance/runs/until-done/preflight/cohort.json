@@ -1,0 +1,745 @@
+{
+  "cases": [
+    {
+      "id": "G01",
+      "lane": "giant-exoplanets",
+      "native": "HD82943",
+      "source": "HD 82943",
+      "window": "normal"
+    },
+    {
+      "id": "G02",
+      "lane": "giant-exoplanets",
+      "native": "HD160691",
+      "source": "HD 160691",
+      "verified_aliases": [
+        "GJ691"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "G07",
+      "lane": "giant-exoplanets",
+      "native": "HD093083",
+      "source": "HD 93083",
+      "verified_aliases": [
+        "GJ1137"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "G04",
+      "lane": "giant-exoplanets",
+      "native": "HD216770",
+      "source": "HD 216770",
+      "window": "normal"
+    },
+    {
+      "id": "G05",
+      "lane": "giant-exoplanets",
+      "native": "HD000142",
+      "source": "HD 142",
+      "verified_aliases": [
+        "HD142A"
+      ],
+      "window": "short"
+    },
+    {
+      "id": "G06",
+      "lane": "giant-exoplanets",
+      "native": "HD114386",
+      "source": "HD 114386",
+      "window": "pre_operation"
+    },
+    {
+      "id": "N01",
+      "lane": "nearby-small-planets",
+      "native": "HD040307",
+      "source": "HD 40307",
+      "verified_aliases": [
+        "GJ2046"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "N07",
+      "lane": "nearby-small-planets",
+      "native": "HD189567",
+      "source": "HD 189567",
+      "verified_aliases": [
+        "GJ776"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "N03",
+      "lane": "nearby-small-planets",
+      "native": "HD085512",
+      "source": "HD 85512",
+      "window": "normal"
+    },
+    {
+      "id": "N04",
+      "lane": "nearby-small-planets",
+      "native": "HD069830",
+      "source": "HD 69830",
+      "verified_aliases": [
+        "GJ302"
+      ],
+      "window": "normal"
+    },
+    {
+      "id": "N05",
+      "lane": "nearby-small-planets",
+      "native": "HD192310",
+      "source": "HD 192310",
+      "verified_aliases": [
+        "GJ785"
+      ],
+      "window": "short"
+    },
+    {
+      "id": "N06",
+      "lane": "nearby-small-planets",
+      "native": "HD038858",
+      "source": "HD 38858",
+      "verified_aliases": [
+        "GJ1085"
+      ],
+      "window": "pre_operation"
+    },
+    {
+      "id": "T01",
+      "lane": "transiting-planets",
+      "native": "11446443",
+      "source": "Kepler-1",
+      "window": "normal"
+    },
+    {
+      "id": "T02",
+      "lane": "transiting-planets",
+      "native": "10666592",
+      "source": "Kepler-2",
+      "window": "normal"
+    },
+    {
+      "id": "T03",
+      "lane": "transiting-planets",
+      "native": "10748390",
+      "source": "Kepler-3",
+      "window": "normal"
+    },
+    {
+      "id": "T04",
+      "lane": "transiting-planets",
+      "native": "11853905",
+      "source": "Kepler-4",
+      "window": "normal"
+    },
+    {
+      "id": "T05",
+      "lane": "transiting-planets",
+      "native": "8191672",
+      "source": "Kepler-5",
+      "window": "normal"
+    },
+    {
+      "id": "T06",
+      "lane": "transiting-planets",
+      "native": "10874614",
+      "source": "Kepler-6",
+      "window": "normal"
+    },
+    {
+      "id": "T07",
+      "lane": "transiting-planets",
+      "native": "5780885",
+      "source": "Kepler-7",
+      "window": "out_of_mission"
+    },
+    {
+      "id": "T08",
+      "lane": "transiting-planets",
+      "native": "6922244",
+      "source": "Kepler-8",
+      "window": "out_of_mission"
+    }
+  ],
+  "frozen_at": "2026-12-07T06:57:59.698536+00:00",
+  "labels": [
+    {
+      "case_id": "G01",
+      "catalogue_rows": 255,
+      "native_records": [
+        "HD82943"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "receipt": "cache/preflight/until-done/reference/G01",
+      "receipt_sha256": "477888fc7a8b5b54917764c2aad9c55771ebca4f47136114dc1da01a0f4c31c6",
+      "reference_rows": 255,
+      "response_bytes": 10926,
+      "response_sha256": "51bedf6649be2870904cd8c95c090bfb6d7f53e35e5cbe852a6ab859f2627a49",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453015.79493,
+          "SNR_DRS": 172.6
+        },
+        {
+          "BJD_DRS": 2454117.72971,
+          "SNR_DRS": 168.7
+        },
+        {
+          "BJD_DRS": 2457148.6084,
+          "SNR_DRS": 254.9
+        }
+      ]
+    },
+    {
+      "case_id": "G02",
+      "catalogue_rows": 3016,
+      "identity": {
+        "DEJ2000": "-51 50 02.591",
+        "Name": "GJ691          ",
+        "RAJ2000": "17 44 08.7036",
+        "SimbadName": "GJ691"
+      },
+      "native_records": [
+        "GJ691"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "reference_rows": 3016,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/G02/identity",
+          "receipt_sha256": "f9c777756c9b7c9a1fa32ffb3975bf5546a0036b137150512fd3174e6f3f74ce",
+          "response_bytes": 2161,
+          "response_sha256": "9bb2d924d790656115f52237e0cea0eb04a4aef6492cc50f32227bdc3dfd4404"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/G02/record",
+          "receipt_sha256": "2a5d3172690d6a282d6ae7951164463a3518684c416a88f6ca11989981ef193c",
+          "response_bytes": 107556,
+          "response_sha256": "57b0e87beb5eaa39814a76340e807015b79f099352ac20785dae99d356481bf9"
+        }
+      ],
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453160.56027,
+          "SNR_DRS": 167.3
+        },
+        {
+          "BJD_DRS": 2454197.80473,
+          "SNR_DRS": 358.2
+        },
+        {
+          "BJD_DRS": 2457143.9229,
+          "SNR_DRS": 605.3
+        }
+      ]
+    },
+    {
+      "case_id": "G07",
+      "catalogue_rows": 132,
+      "identity": {
+        "DEJ2000": "-33 34 37.286",
+        "Name": "GJ1137         ",
+        "RAJ2000": "10 44 20.9151",
+        "SimbadName": "GJ1137"
+      },
+      "native_records": [
+        "GJ1137"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "reference_rows": 132,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-supplement-alias/G07/identity",
+          "receipt_sha256": "d16228051515e6b682dba6466c2f2d9d682b0a885d78bd1b171442b771956cc9",
+          "response_bytes": 2161,
+          "response_sha256": "50c716f9f26e916726a4dbe0df037aa3d72c0c3ec54f2e6ad01153feec6e25f4"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-supplement-alias/G07/record",
+          "receipt_sha256": "926ac0549a74834600fc5af83f6e3a415f6bcc984639dbcc4df02ee8d576b762",
+          "response_bytes": 6617,
+          "response_sha256": "941bb4af63ef5f56511320f64c231f4682dfefd6b5cb6892bac541dddbdd6a79"
+        }
+      ],
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453151.57386,
+          "SNR_DRS": 111.0
+        },
+        {
+          "BJD_DRS": 2454447.85828,
+          "SNR_DRS": 193.2
+        },
+        {
+          "BJD_DRS": 2457138.62426,
+          "SNR_DRS": 129.3
+        }
+      ]
+    },
+    {
+      "case_id": "G04",
+      "catalogue_rows": 83,
+      "native_records": [
+        "HD216770"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "receipt": "cache/preflight/until-done/reference/G04",
+      "receipt_sha256": "2bbfdd7c7ddc757b80cfffc3025c0a22cca01a1adf3d13ef5188310b5ea1b446",
+      "reference_rows": 83,
+      "response_bytes": 4907,
+      "response_sha256": "587e49fde175fe86da547ff6f057a455927ef0f2ec29cd7f7d4389c2f0a27386",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453263.74055,
+          "SNR_DRS": 191.8
+        },
+        {
+          "BJD_DRS": 2455111.72331,
+          "SNR_DRS": 158.2
+        },
+        {
+          "BJD_DRS": 2456094.91489,
+          "SNR_DRS": 105.1
+        }
+      ]
+    },
+    {
+      "case_id": "G05",
+      "catalogue_rows": 52,
+      "identity": {
+        "DEJ2000": "-49 04 30.681",
+        "Name": "HD142A         ",
+        "RAJ2000": "00 06 19.1754",
+        "SimbadName": "HD142A"
+      },
+      "native_records": [
+        "HD142A"
+      ],
+      "reason": "specified sub-day clock window cannot attain a 30-day baseline",
+      "reference_rows": 52,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/G05/identity",
+          "receipt_sha256": "9164251c228df111566ca331abd67cd14c6bee0cb806c9b97b5176086e600f36",
+          "response_bytes": 2159,
+          "response_sha256": "9598659547916d29116c2a727b2ac968da60c3c8e9c56ce9a7a9a41aaaa2afb9"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/G05/record",
+          "receipt_sha256": "1a9539965f9ea165be0de894e8b0a02b19548af8f544351718dcd6a9787dcf1f",
+          "response_bytes": 3817,
+          "response_sha256": "83f9c696a07b5ffd839d4bfe4b0e61ea4e33db915c8394eb68dbc3bc25d6622a"
+        }
+      ],
+      "verdict": "no coverage",
+      "witnesses": []
+    },
+    {
+      "case_id": "G06",
+      "catalogue_rows": 17,
+      "native_records": [
+        "HD114386"
+      ],
+      "reason": "specified clock window predates HARPS first light",
+      "receipt": "cache/preflight/until-done/reference/G06",
+      "receipt_sha256": "57d6a0d48ecf824b64d6a2110ddc456f10522a8d3d401a1846c48cdb5ceb2665",
+      "reference_rows": 17,
+      "response_bytes": 2597,
+      "response_sha256": "cacb6a13016cb2f8e3eb790e972e13a7f47a865681876d947cf2d1e5112e0973",
+      "verdict": "no coverage",
+      "witnesses": []
+    },
+    {
+      "case_id": "N01",
+      "catalogue_rows": 466,
+      "identity": {
+        "DEJ2000": "-60 01 24.491",
+        "Name": "GJ2046         ",
+        "RAJ2000": "05 54 04.2409",
+        "SimbadName": "GJ2046"
+      },
+      "native_records": [
+        "GJ2046"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "reference_rows": 466,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N01/identity",
+          "receipt_sha256": "6ce4460c9be8681f130d06c138249e69da9bca27301040a59fc376471fab84dc",
+          "response_bytes": 2161,
+          "response_sha256": "1cdd8c90e4948ec40d5848dcdee998fd2d7b16905fe6b9648558a161300ed709"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N01/record",
+          "receipt_sha256": "542b4cf7e0ad5faaa88f23574ffa2a90b779e94cc35c9adf1b4486941a5c6187",
+          "response_bytes": 18307,
+          "response_sha256": "b1c005321a7405b8ad767b1472eec84af689e779d1f112c482c79b334043e31d"
+        }
+      ],
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453054.59115,
+          "SNR_DRS": 127.5
+        },
+        {
+          "BJD_DRS": 2454429.72905,
+          "SNR_DRS": 269.1
+        },
+        {
+          "BJD_DRS": 2457080.58352,
+          "SNR_DRS": 166.4
+        }
+      ]
+    },
+    {
+      "case_id": "N07",
+      "catalogue_rows": 659,
+      "identity": {
+        "DEJ2000": "-67 19 15.228",
+        "Name": "GJ776          ",
+        "RAJ2000": "20 05 32.7652",
+        "SimbadName": "GJ776"
+      },
+      "native_records": [
+        "GJ776"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "reference_rows": 659,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-supplement-alias/N07/identity",
+          "receipt_sha256": "242e2435870ec5f9eddf47570f0669ccc785e03bf6b7855446edbb1ea3d11cda",
+          "response_bytes": 2161,
+          "response_sha256": "3c75612b1bca67a4acfc058258c186787b6cfa46f9ad80e7ac51bf4712de8522"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-supplement-alias/N07/record",
+          "receipt_sha256": "d58b6ac1798d4b0dbd327c567fd207bd4b413a560153e629a6422c11d74dc25d",
+          "response_bytes": 25061,
+          "response_sha256": "ad03275e80bbbc158b6d9f0f0e29f4f42e2220a8a73d770cb8d39746ac4f4ac4"
+        }
+      ],
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453149.83842,
+          "SNR_DRS": 151.9
+        },
+        {
+          "BJD_DRS": 2455438.70836,
+          "SNR_DRS": 317.6
+        },
+        {
+          "BJD_DRS": 2457146.91989,
+          "SNR_DRS": 377.3
+        }
+      ]
+    },
+    {
+      "case_id": "N03",
+      "catalogue_rows": 1175,
+      "native_records": [
+        "HD85512"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "receipt": "cache/preflight/until-done/reference/N03",
+      "receipt_sha256": "2c59d1b4ac0724925cfa4b0b392283d5db0f1674a8e59d7ed057cc250999b97a",
+      "reference_rows": 1175,
+      "response_bytes": 43126,
+      "response_sha256": "ba2cff9004eeb2364375ffd087c6c23966103e3e583bbdf0d6b2f6a3ac1e1276",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453051.74927,
+          "SNR_DRS": 120.7
+        },
+        {
+          "BJD_DRS": 2455988.62078,
+          "SNR_DRS": 210.9
+        },
+        {
+          "BJD_DRS": 2457158.59863,
+          "SNR_DRS": 97.1
+        }
+      ]
+    },
+    {
+      "case_id": "N04",
+      "catalogue_rows": 719,
+      "identity": {
+        "DEJ2000": "-12 37 55.810",
+        "Name": "GJ302          ",
+        "RAJ2000": "08 18 23.9469",
+        "SimbadName": "GJ302"
+      },
+      "native_records": [
+        "GJ302"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "reference_rows": 719,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N04/identity",
+          "receipt_sha256": "561d2916eefe4f9491185d7b9bf38f0f2fbcdf6c2884acbc0f6e6801a568f4e3",
+          "response_bytes": 2160,
+          "response_sha256": "ccb38ccf6b0e9071ba7eeea9d271a67dc7a0365bbae85dba9fd0bc028bd73f3f"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N04/record",
+          "receipt_sha256": "35abacde12f928ff37e08274c1aa5812b344b27fc2c50b77d4c11afd86fd4fc7",
+          "response_bytes": 27161,
+          "response_sha256": "56f1cc0d0290fa333bf778c33527a5d4e75893b16cb189f98d3b3300449da9d2"
+        }
+      ],
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453035.77971,
+          "SNR_DRS": 225.7
+        },
+        {
+          "BJD_DRS": 2454114.78726,
+          "SNR_DRS": 199.5
+        },
+        {
+          "BJD_DRS": 2457102.62397,
+          "SNR_DRS": 285.2
+        }
+      ]
+    },
+    {
+      "case_id": "N05",
+      "catalogue_rows": 1834,
+      "identity": {
+        "DEJ2000": "-27 01 58.713",
+        "Name": "GJ785          ",
+        "RAJ2000": "20 15 17.3916",
+        "SimbadName": "GJ785"
+      },
+      "native_records": [
+        "GJ785"
+      ],
+      "reason": "specified sub-day clock window cannot attain a 30-day baseline",
+      "reference_rows": 1834,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N05/identity",
+          "receipt_sha256": "5ba653061cfbe7f77f894ac2a245f635c01ecb58fc239834c6c8f8d5042798bb",
+          "response_bytes": 2161,
+          "response_sha256": "5c3a170e01c02546634942e08a6a5f271310f08b71ff1b7fff6b2843894434c2"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N05/record",
+          "receipt_sha256": "f3f123dc9801f5343bfed3c67c8f5556de66b404a5e0a44a836643b7a3bb62e6",
+          "response_bytes": 66186,
+          "response_sha256": "a7a58de7198e736a991705196c935143618da51722cad1fc071b3791c6c83e63"
+        }
+      ],
+      "verdict": "no coverage",
+      "witnesses": []
+    },
+    {
+      "case_id": "N06",
+      "catalogue_rows": 224,
+      "identity": {
+        "DEJ2000": "-04 05 40.719",
+        "Name": "GJ1085         ",
+        "RAJ2000": "05 48 34.9401",
+        "SimbadName": "GJ1085"
+      },
+      "native_records": [
+        "GJ1085"
+      ],
+      "reason": "specified clock window predates HARPS first light",
+      "reference_rows": 224,
+      "repairs": [
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N06/identity",
+          "receipt_sha256": "2bf53512b5f95381f59db42c76cf6b56fac1f24783892404e29a4a6ac23dbd97",
+          "response_bytes": 2161,
+          "response_sha256": "75868200e3cd3d03db8b4663f6eda4a5d9a6c22050a8803c99641e37d7d885de"
+        },
+        {
+          "receipt": "cache/preflight/until-done/reference-repair/N06/record",
+          "receipt_sha256": "fca74e44543e779a2af48459a38da1f19dd9843ab8efcbd601a87c2dd88c7a26",
+          "response_bytes": 9837,
+          "response_sha256": "9311321c9593629522c947da5a5376866b6791099ac9b539b7838455d25dcc83"
+        }
+      ],
+      "verdict": "no coverage",
+      "witnesses": []
+    },
+    {
+      "case_id": "T01",
+      "native_records": [
+        "11446443",
+        "K00001.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T01",
+      "receipt_sha256": "d76be65553aaa5cade7e77bb39e0597e113d79254182a4672a99e2f980599aa9",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "f9b938f6820143026166363ffa174df0d1f37ba3d7ae0e49116b58fea1cbe67b",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-1 b",
+          "koi_quarters": "11111110111011101000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T02",
+      "native_records": [
+        "10666592",
+        "K00002.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T02",
+      "receipt_sha256": "6cfc93b2deaf41ea923b3d8f827748cf196d410228d195ad538df631b924df38",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "96cd38bebf85f4ac75236af0c25c09cdb31cbb4fbe71e059c97c2856b6f795c6",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-2 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T03",
+      "native_records": [
+        "10748390",
+        "K00003.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T03",
+      "receipt_sha256": "6233c037d916c44d40c87a5e91322de26d8f28cfc5cc4330f5ace6ba9fb0bd43",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "d40bea1374b67409ba3b2bca63523aa977d511eff389af99dd01ff82e398574b",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-3 b",
+          "koi_quarters": "11111101110111011000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T04",
+      "native_records": [
+        "11853905",
+        "K00007.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T04",
+      "receipt_sha256": "bae19455070c459dcb2a0a862c88faadcffb0484510116ad6d4f7811b6ff1872",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "f030ca150b34a9ccbff5cd56d4b40d0eed8b98e4e370c22d89670bc5e8288074",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-4 b",
+          "koi_quarters": "11111110111011101000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T05",
+      "native_records": [
+        "8191672",
+        "K00018.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T05",
+      "receipt_sha256": "29ac43916692b4d2c1b585ef037d302137949aff1753ad9f387bad1c490a0fbe",
+      "reference_rows": 1,
+      "response_bytes": 138,
+      "response_sha256": "2018aa72372f59fb169bf5f76007f1cb32428df3e1e3def7f4d9382fbfb8ab1a",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-5 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T06",
+      "native_records": [
+        "10874614",
+        "K00017.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T06",
+      "receipt_sha256": "e57a8323cff23d0afbef9850880b1c7f6d7d2443755d0279c2b8f084e61844ef",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "3563967d45d17d10557d5410f063ac7d83e0384bf72e7006d300d73161b8f8b7",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-6 b",
+          "koi_quarters": "11111101110111011000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T07",
+      "native_records": [
+        "5780885",
+        "K00097.01"
+      ],
+      "reason": "specified 2014 release stamps are outside the prime Kepler mission",
+      "receipt": "cache/preflight/until-done/reference/T07",
+      "receipt_sha256": "3e173d59807276fa26861a43ead29d66bfcb9a931cfc71212c3ff31319453cac",
+      "reference_rows": 1,
+      "response_bytes": 138,
+      "response_sha256": "3c15186a50b5dfc5e120e03004072acd403afb3a950b9766582a5259139f02be",
+      "verdict": "no coverage",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-7 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T08",
+      "native_records": [
+        "6922244",
+        "K00010.01"
+      ],
+      "reason": "specified 2014 release stamps are outside the prime Kepler mission",
+      "receipt": "cache/preflight/until-done/reference/T08",
+      "receipt_sha256": "e9b03f76ba4c49e6be28eef918eed0bf43d4c32ad8d406287423870efb4db5a4",
+      "reference_rows": 1,
+      "response_bytes": 138,
+      "response_sha256": "a5d7e0b46b483be1c5190c16e9cf44d1493dd60538968cfb6b127c7cd9a6fded",
+      "verdict": "no coverage",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-8 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    }
+  ],
+  "row_count": 20,
+  "supplement_freeze_sha256": "bc795285306e283e1f0bcf7fc16ade4bf53dcf51780d5c18b2e7f86c40096287"
+}

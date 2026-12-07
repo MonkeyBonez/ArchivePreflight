@@ -1,0 +1,16 @@
+{
+  "early": [
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2009166043257_llc.fits",
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2009259160929_llc.fits",
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2009350155506_llc.fits"
+  ],
+  "late": [
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2012179063303_llc.fits",
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2012277125453_llc.fits",
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2013011073258_llc.fits",
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2013098041711_llc.fits",
+    "kepler/public/lightcurves/0081/008191672/kplr008191672-2013131215648_llc.fits"
+  ],
+  "rows": 53,
+  "verdict": "usable"
+}

@@ -1,0 +1,52 @@
+{
+  "version": "until-done-preflight-v1",
+  "criterion_source": "handoff-until-done/FLEET-TOOL-SURVEY-2026-12-05.md, Q1/Q2 for giant-exoplanets, nearby-small-planets, transiting-planets",
+  "scope": "Prospective metadata acceptance controls, not fresh candidate science verdicts. The independent record and automated archive view must support the same narrow product-level eligibility; neither verifies astrophysical precision, valid cadence at an individual transit, or matched field controls. No scientific measurements are requested.",
+  "harps": {
+    "criterion": "Exact frozen HD alias set; public, single-observation, reduced HARPS spectrum, resolving power at least 100000 and reported S/N at least 20. Three distinct UTC observing dates spanning at least 30 days in the requested window and pre-June-2015 instrument setup. Count observing dates, not product IDs or reprocessings. No RV or companion claim.",
+    "independent_truth": "Trifonov et al. 2020 (A&A 636 A74), HARPS RVBank, CDS J/A+A/636/A74/rvbank. Query only Name, BJDDRS and SNRDRS; finite pre-upgrade BJD records with SNRDRS >= 50 on three nights separated from date edges and spanning >= 32 days establish a conservative witness. BJD clock boundaries are not interpreted as UTC: witnesses must be > 1 day inside the UTC search window and >= 1 hour from UTC date boundaries even under a 15 minute BJD correction. A fixed sub-day negative window cannot meet the 30-day baseline regardless of whether it contains visits; the independent catalogue must still establish identity. Pre-operation negatives use the first-light date and exact source identity in the independent catalogue.",
+    "commissioning_reference": "ESO HARPS first light: https://www.eso.org/public/news/eso0308/ (February 2003); fibre change June 2015, Trifonov et al. 2020, https://www.aanda.org/articles/aa/full_html/2020/04/aa36629-19/aa36629-19.html.",
+    "normal_window_mjd": [53010, 57170],
+    "pre_operation_window_mjd": [51545, 51900],
+    "short_window_mjd": [55200.2, 55200.8]
+  },
+  "kepler": {
+    "criterion": "Exact zero-padded KIC and public calibrated Kepler long-cadence product filenames for at least one quarter in each frozen bracket group (Q1–Q3 and Q13–Q17, or the negative window groups). This is a quarter-scale baseline for a proposed timing investigation, not proof of coverage during individual transit, a resolved blend, or qualified comparison stars.",
+    "independent_truth": "NExScI Kepler DR25 published q1_q17_dr25_koi catalogue, separate from the STScI S3 product inventory. Native KIC and KOI, koi_disposition=CONFIRMED and koi_quarters (whether the Kepler pipeline actually searched that quarter) identify targets with data in both bracket groups. Mission chronology supplies exact out-of-mission negative groups; not a claim of absence in the prime mission. No lamp/calibration or pixel claim beyond the existence of calibrated pipeline light-curve products.",
+    "mission_reference": "https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html#koi_quarters and https://archive.stsci.edu/kepler/ (prime mission 2009-2013); native delivery stamps frozen below.",
+    "early_quarters": ["2009166043257", "2009259160929", "2009350155506"],
+    "late_quarters": ["2012179063303", "2012277125453", "2013011073258", "2013098041711", "2013131215648"],
+    "out_of_mission_stamps": ["2014098041711", "2014131215648"]
+  },
+  "gates": {
+    "fresh_total": 20,
+    "pass_agreement": 0.9,
+    "kill_agreement_below": 0.7,
+    "required_core_failures": 5,
+    "strict_median_seconds_below": 120,
+    "pass_median": "unattended live query through persisted verdict and receipts per source; report the offline check separately. Compare to reported survey baseline but do not claim timed tool-assisted human review.",
+    "kill_other": ["any false usable", "any injected failure returning no coverage"]
+  },
+  "cases": [
+    {"id":"G01","lane":"giant-exoplanets","source":"HD 82943","native":"HD82943","window":"normal"},
+    {"id":"G02","lane":"giant-exoplanets","source":"HD 160691","native":"HD160691","window":"normal"},
+    {"id":"G03","lane":"giant-exoplanets","source":"HD 154857","native":"HD154857","window":"normal"},
+    {"id":"G04","lane":"giant-exoplanets","source":"HD 216770","native":"HD216770","window":"normal"},
+    {"id":"G05","lane":"giant-exoplanets","source":"HD 142","native":"HD000142","window":"short"},
+    {"id":"G06","lane":"giant-exoplanets","source":"HD 114386","native":"HD114386","window":"pre_operation"},
+    {"id":"N01","lane":"nearby-small-planets","source":"HD 40307","native":"HD040307","window":"normal"},
+    {"id":"N02","lane":"nearby-small-planets","source":"HD 20794","native":"HD020794","window":"normal"},
+    {"id":"N03","lane":"nearby-small-planets","source":"HD 85512","native":"HD085512","window":"normal"},
+    {"id":"N04","lane":"nearby-small-planets","source":"HD 69830","native":"HD069830","window":"normal"},
+    {"id":"N05","lane":"nearby-small-planets","source":"HD 192310","native":"HD192310","window":"short"},
+    {"id":"N06","lane":"nearby-small-planets","source":"HD 38858","native":"HD038858","window":"pre_operation"},
+    {"id":"T01","lane":"transiting-planets","source":"Kepler-1","native":"11446443","window":"normal"},
+    {"id":"T02","lane":"transiting-planets","source":"Kepler-2","native":"10666592","window":"normal"},
+    {"id":"T03","lane":"transiting-planets","source":"Kepler-3","native":"10748390","window":"normal"},
+    {"id":"T04","lane":"transiting-planets","source":"Kepler-4","native":"11853905","window":"normal"},
+    {"id":"T05","lane":"transiting-planets","source":"Kepler-5","native":"8191672","window":"normal"},
+    {"id":"T06","lane":"transiting-planets","source":"Kepler-6","native":"10874614","window":"normal"},
+    {"id":"T07","lane":"transiting-planets","source":"Kepler-7","native":"5780885","window":"out_of_mission"},
+    {"id":"T08","lane":"transiting-planets","source":"Kepler-8","native":"6922244","window":"out_of_mission"}
+  ]
+}

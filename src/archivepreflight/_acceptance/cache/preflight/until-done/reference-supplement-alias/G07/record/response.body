@@ -1,0 +1,169 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T06:57:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T06:57:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F636%2FA74%2Frvbank&-out=Name%2CBJDDRS%2CSNRDRS&-out.max=3500&Name=GJ1137	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_36360074
+#Name: J/A+A/636/A74
+#Title: HARPS radial velocity database (Trifonov+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/636/a74	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/636/a74	    IVOID of underlying data collection
+#INFO	creator=Trifonov T.	    First author or institution
+#INFO	cites=bibcode:2020A&A...636A..74T	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/636/A74	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36360074	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-11-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_636_A74_rvbank:
+#Name: J/A+A/636/A74/rvbank
+#Title: Individual radial velocity measurements and auxiliary data for all targets
+#Column	Name	(a14)	Target name	[ucd=meta.id;meta.main]
+#Column	BJDDRS	(F13.5)	Barycentric Julian date from DRS	[ucd=time.epoch]
+#Column	SNRDRS	(F5.1)	Signal-to-noise ratio in order 55 from DRS	[ucd=stat.snr]
+Name	BJDDRS	SNRDRS
+ 	d	m/s.km/s
+--------------	-------------	-----
+GJ1137        	2453145.55159	 94.7
+GJ1137        	2453151.57386	111.0
+GJ1137        	2453202.47615	143.0
+GJ1137        	2453205.45340	153.0
+GJ1137        	2453310.85554	170.9
+GJ1137        	2453343.85438	155.5
+GJ1137        	2453377.84194	184.2
+GJ1137        	2453400.79648	 68.6
+GJ1137        	2453410.80634	152.8
+GJ1137        	2453465.67685	158.7
+GJ1137        	2453468.54112	130.8
+GJ1137        	2453542.52151	144.0
+GJ1137        	2453671.86877	135.6
+GJ1137        	2453699.84332	 96.7
+GJ1137        	2453699.84678	 93.8
+GJ1137        	2453699.85029	 92.5
+GJ1137        	2453757.80215	182.6
+GJ1137        	2453762.78328	144.1
+GJ1137        	2453784.70690	151.2
+GJ1137        	2453862.58389	166.7
+GJ1137        	2453864.58627	167.6
+GJ1137        	2453883.52672	219.8
+GJ1137        	2454139.79301	198.3
+GJ1137        	2454199.61217	136.4
+GJ1137        	2454228.65784	145.8
+GJ1137        	2454229.58161	111.6
+GJ1137        	2454230.66881	190.6
+GJ1137        	2454231.59487	136.2
+GJ1137        	2454232.57435	120.0
+GJ1137        	2454233.57734	124.1
+GJ1137        	2454234.52694	153.7
+GJ1137        	2454295.48737	108.5
+GJ1137        	2454297.50691	155.9
+GJ1137        	2454299.52115	 99.0
+GJ1137        	2454420.85168	142.2
+GJ1137        	2454421.84793	171.1
+GJ1137        	2454422.83900	154.2
+GJ1137        	2454424.85274	181.8
+GJ1137        	2454425.83111	148.5
+GJ1137        	2454426.84100	182.7
+GJ1137        	2454427.83920	189.4
+GJ1137        	2454428.85051	148.3
+GJ1137        	2454429.82919	133.1
+GJ1137        	2454445.85346	172.6
+GJ1137        	2454446.84302	181.3
+GJ1137        	2454447.85828	193.2
+GJ1137        	2454448.84435	155.2
+GJ1137        	2454453.84509	175.2
+GJ1137        	2454479.83876	190.7
+GJ1137        	2454480.78176	160.2
+GJ1137        	2454481.81996	172.8
+GJ1137        	2454482.80387	181.0
+GJ1137        	2454483.76732	193.4
+GJ1137        	2454484.76682	177.6
+GJ1137        	2454486.76069	156.9
+GJ1137        	2454529.74890	213.2
+GJ1137        	2454570.59611	140.0
+GJ1137        	2455288.66097	195.4
+GJ1137        	2455296.59001	142.6
+GJ1137        	2455923.83438	192.9
+GJ1137        	2455956.80741	163.2
+GJ1137        	2456004.67375	161.6
+GJ1137        	2456022.74176	133.9
+GJ1137        	2456083.56472	104.5
+GJ1137        	2456291.81826	144.6
+GJ1137        	2456326.81590	131.0
+GJ1137        	2456361.79689	100.5
+GJ1137        	2456409.68572	 56.9
+GJ1137        	2456451.52961	128.4
+GJ1137        	2456739.64928	133.0
+GJ1137        	2456742.73545	146.5
+GJ1137        	2456746.74951	148.3
+GJ1137        	2457037.71706	134.9
+GJ1137        	2457038.72525	152.2
+GJ1137        	2457046.80182	159.8
+GJ1137        	2457050.77585	145.0
+GJ1137        	2457100.74696	113.3
+GJ1137        	2457102.75442	 56.6
+GJ1137        	2457138.62426	129.3
+GJ1137        	2457141.53532	161.5
+GJ1137        	2457395.79419	 85.9
+GJ1137        	2457399.77337	 94.7
+GJ1137        	2457424.65871	195.7
+GJ1137        	2457429.71770	113.6
+GJ1137        	2457433.64218	182.7
+GJ1137        	2457460.57955	137.7
+GJ1137        	2457464.55604	146.5
+GJ1137        	2457695.87252	159.2
+GJ1137        	2457780.84017	133.3
+GJ1137        	2457781.80891	110.7
+GJ1137        	2457782.72015	176.4
+GJ1137        	2457783.82489	194.4
+GJ1137        	2457784.88467	209.7
+GJ1137        	2457795.77846	148.5
+GJ1137        	2457796.79431	163.1
+GJ1137        	2457797.79293	168.5
+GJ1137        	2457798.74868	141.2
+GJ1137        	2457799.66087	139.6
+GJ1137        	2457801.85141	180.9
+GJ1137        	2457802.61521	147.1
+GJ1137        	2457803.59759	164.2
+GJ1137        	2457810.66897	169.6
+GJ1137        	2457815.67038	198.3
+GJ1137        	2457817.67115	184.2
+GJ1137        	2457818.64508	159.1
+GJ1137        	2457820.80481	184.7
+GJ1137        	2457822.64175	150.7
+GJ1137        	2457823.60659	153.6
+GJ1137        	2457824.60774	171.7
+GJ1137        	2457846.53288	175.3
+GJ1137        	2457847.51877	 99.9
+GJ1137        	2457847.76963	163.7
+GJ1137        	2457850.67016	168.3
+GJ1137        	2457851.73453	150.4
+GJ1137        	2457852.67812	140.8
+GJ1137        	2457854.74411	138.3
+GJ1137        	2457855.70134	160.8
+GJ1137        	2457858.49467	175.5
+GJ1137        	2457859.63556	128.7
+GJ1137        	2457864.62814	150.3
+GJ1137        	2457865.60490	173.3
+GJ1137        	2457878.50647	186.7
+GJ1137        	2457879.61464	139.5
+GJ1137        	2457882.47703	129.3
+GJ1137        	2457883.56795	100.8
+GJ1137        	2457923.54384	130.4
+GJ1137        	2457925.55422	131.8
+GJ1137        	2457943.50201	134.8
+GJ1137        	2457944.50315	145.8
+GJ1137        	2457946.46065	173.7
+GJ1137        	2457952.46597	124.3
+GJ1137        	2457954.47039	121.5
+

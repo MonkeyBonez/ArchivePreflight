@@ -1,0 +1,15 @@
+{
+  "baseline_days": 0,
+  "case_id": "G06",
+  "e2e_seconds": 0.7597659999737516,
+  "http_status": 200,
+  "missing_quality_rows": 0,
+  "night_witnesses": {},
+  "offline_check_seconds": 0.0006354170036502182,
+  "qualifying_nights": 0,
+  "receipt_sha256": "a6f3b3f9f4a836b74768675e8372c490f8fed983a9b42a378d9abef1d9590ca2",
+  "request_seconds": 0.7576308750140015,
+  "rows": 0,
+  "started_at": "2026-12-07T06:58:14.346187+00:00",
+  "verdict": "no coverage"
+}

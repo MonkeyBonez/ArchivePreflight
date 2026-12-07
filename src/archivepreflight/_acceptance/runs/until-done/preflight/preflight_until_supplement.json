@@ -1,0 +1,8 @@
+{
+  "prior_to_any_checker_case_request": true,
+  "original_source_withdrawn_for_missing_independent_truth": "G03",
+  "replacement": {"id":"G07","lane":"giant-exoplanets","source":"HD 93083","native":"HD093083","window":"normal"},
+  "fallback_if_n02_alias_cannot_establish_label": {"id":"N07","lane":"nearby-small-planets","source":"HD 189567","native":"HD189567","window":"normal"},
+  "unchanged_selector_rule": "Same HARPS public single-observation, resolution, S/N and date gates; seed HD identity plus exact case variants of independently cross-identified RVBank aliases, resolved and frozen before the live pass. A typed alias is not a fiber-centering certificate.",
+  "n02_correction": "The exact HD20794 RVBank label opens at the post-upgrade epoch. Test the independently documented GJ 139 alternate by querying the list table under that exact native ID, comparing its published coordinates within three arcseconds of the HD20794 listing, then use only the published GJ139 DRS dates and order-55 S/N. Do not choose labels from ESO."
+}

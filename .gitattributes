@@ -1,0 +1,4 @@
+* text=auto eol=lf
+src/archivepreflight/_acceptance/** -text
+*.body -diff
+*.sqlite3 binary

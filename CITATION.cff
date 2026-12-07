@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use ArchivePreflight, please cite this software."
+title: "ArchivePreflight"
+type: software
+authors:
+  - given-names: Snehal
+    family-names: Mulchandani
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/MonkeyBonez/ArchivePreflight"
+url: "https://github.com/MonkeyBonez/ArchivePreflight"
+license: MIT

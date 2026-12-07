@@ -1,0 +1,346 @@
+{
+  "frozen_at": "2026-12-07T06:56:20.598013+00:00",
+  "labels": [
+    {
+      "case_id": "G01",
+      "catalogue_rows": 255,
+      "native_records": [
+        "HD82943"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "receipt": "cache/preflight/until-done/reference/G01",
+      "receipt_sha256": "477888fc7a8b5b54917764c2aad9c55771ebca4f47136114dc1da01a0f4c31c6",
+      "reference_rows": 255,
+      "response_bytes": 10926,
+      "response_sha256": "51bedf6649be2870904cd8c95c090bfb6d7f53e35e5cbe852a6ab859f2627a49",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453015.79493,
+          "SNR_DRS": 172.6
+        },
+        {
+          "BJD_DRS": 2454117.72971,
+          "SNR_DRS": 168.7
+        },
+        {
+          "BJD_DRS": 2457148.6084,
+          "SNR_DRS": 254.9
+        }
+      ]
+    },
+    {
+      "case_id": "G02",
+      "reason": "unexpected HARPS RVBank metadata schema",
+      "receipt": "cache/preflight/until-done/reference/G02",
+      "receipt_sha256": "e06bb693154f05317b3d829530a8bb983ed67fd6b63f8de6cb37ef0b33abb024",
+      "reference_rows": null,
+      "response_bytes": 1934,
+      "response_sha256": "c2c0cc5cfdcd135c73b9bef035a9429827b9c939942cd97db97a178207b18ea6",
+      "verdict": null
+    },
+    {
+      "case_id": "G03",
+      "reason": "unexpected HARPS RVBank metadata schema",
+      "receipt": "cache/preflight/until-done/reference/G03",
+      "receipt_sha256": "b8eb9d458c8028410ef6a60e1e46206b24c9d19fff53d662534f28c2f3fd98b4",
+      "reference_rows": null,
+      "response_bytes": 1934,
+      "response_sha256": "c4554cdb8f6d9b48db751934a7b47f1cff6f337b41caa3354e3597c7415ff875",
+      "verdict": null
+    },
+    {
+      "case_id": "G04",
+      "catalogue_rows": 83,
+      "native_records": [
+        "HD216770"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "receipt": "cache/preflight/until-done/reference/G04",
+      "receipt_sha256": "2bbfdd7c7ddc757b80cfffc3025c0a22cca01a1adf3d13ef5188310b5ea1b446",
+      "reference_rows": 83,
+      "response_bytes": 4907,
+      "response_sha256": "587e49fde175fe86da547ff6f057a455927ef0f2ec29cd7f7d4389c2f0a27386",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453263.74055,
+          "SNR_DRS": 191.8
+        },
+        {
+          "BJD_DRS": 2455111.72331,
+          "SNR_DRS": 158.2
+        },
+        {
+          "BJD_DRS": 2456094.91489,
+          "SNR_DRS": 105.1
+        }
+      ]
+    },
+    {
+      "case_id": "G05",
+      "reason": "source wasn't independently identified by published RVBank",
+      "receipt": "cache/preflight/until-done/reference/G05",
+      "receipt_sha256": "325c189a734dfe5d9d3b66ce601bad626622e32ec81b77408b62db72bbe110df",
+      "reference_rows": null,
+      "response_bytes": 3819,
+      "response_sha256": "dc2aaebed98be1bbdb0157d8c7f91ff264868e822b9526782a730f4bce9b9853",
+      "verdict": null
+    },
+    {
+      "case_id": "G06",
+      "catalogue_rows": 17,
+      "native_records": [
+        "HD114386"
+      ],
+      "reason": "specified clock window predates HARPS first light",
+      "receipt": "cache/preflight/until-done/reference/G06",
+      "receipt_sha256": "57d6a0d48ecf824b64d6a2110ddc456f10522a8d3d401a1846c48cdb5ceb2665",
+      "reference_rows": 17,
+      "response_bytes": 2597,
+      "response_sha256": "cacb6a13016cb2f8e3eb790e972e13a7f47a865681876d947cf2d1e5112e0973",
+      "verdict": "no coverage",
+      "witnesses": []
+    },
+    {
+      "case_id": "N01",
+      "reason": "unexpected HARPS RVBank metadata schema",
+      "receipt": "cache/preflight/until-done/reference/N01",
+      "receipt_sha256": "fbe5b787712c29f39a3877c50a1820afa8326df5f0c69968c26e5b22deda5e37",
+      "reference_rows": null,
+      "response_bytes": 1933,
+      "response_sha256": "132f879afca388f7f18f1f66035942f9f8d5f61ec1c6ba78e20df3981d6bf41c",
+      "verdict": null
+    },
+    {
+      "case_id": "N02",
+      "reason": "published records do not establish the required HARPS baseline",
+      "receipt": "cache/preflight/until-done/reference/N02",
+      "receipt_sha256": "45c0e01c195d64df98de7e92ce0b6678244a1994e693cf3a2b3ccd1e75296e27",
+      "reference_rows": null,
+      "response_bytes": 22161,
+      "response_sha256": "8d1b8f65a99f2d780b435c9a6a3839d5d145b0aa42583791ba127f4ea950b836",
+      "verdict": null
+    },
+    {
+      "case_id": "N03",
+      "catalogue_rows": 1175,
+      "native_records": [
+        "HD85512"
+      ],
+      "reason": "independent high-S/N reduced-exposure dates cover both ends of baseline",
+      "receipt": "cache/preflight/until-done/reference/N03",
+      "receipt_sha256": "2c59d1b4ac0724925cfa4b0b392283d5db0f1674a8e59d7ed057cc250999b97a",
+      "reference_rows": 1175,
+      "response_bytes": 43126,
+      "response_sha256": "ba2cff9004eeb2364375ffd087c6c23966103e3e583bbdf0d6b2f6a3ac1e1276",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "BJD_DRS": 2453051.74927,
+          "SNR_DRS": 120.7
+        },
+        {
+          "BJD_DRS": 2455988.62078,
+          "SNR_DRS": 210.9
+        },
+        {
+          "BJD_DRS": 2457158.59863,
+          "SNR_DRS": 97.1
+        }
+      ]
+    },
+    {
+      "case_id": "N04",
+      "reason": "source wasn't independently identified by published RVBank",
+      "receipt": "cache/preflight/until-done/reference/N04",
+      "receipt_sha256": "e59ecd3aab3737332e548ef38f2e1d0bb07bdde164c16ff8edc3b1c89c9f313b",
+      "reference_rows": null,
+      "response_bytes": 5011,
+      "response_sha256": "e0175302c5a39998e592e003299d0a8e16154f46d2730fda453b655ea101b230",
+      "verdict": null
+    },
+    {
+      "case_id": "N05",
+      "reason": "unexpected HARPS RVBank metadata schema",
+      "receipt": "cache/preflight/until-done/reference/N05",
+      "receipt_sha256": "cdecb5088b144d724d768d39847b38e332e7ecbd034750e7b2b0a450208c5b88",
+      "reference_rows": null,
+      "response_bytes": 1934,
+      "response_sha256": "4b7998af3354c690e6acfaeb99159fa572849828760f49603e8b19bec2b39023",
+      "verdict": null
+    },
+    {
+      "case_id": "N06",
+      "reason": "unexpected HARPS RVBank metadata schema",
+      "receipt": "cache/preflight/until-done/reference/N06",
+      "receipt_sha256": "4d69833d24ca4a61f005c58de4fe9c686588bdde20db9bde84a9622c453adc68",
+      "reference_rows": null,
+      "response_bytes": 1933,
+      "response_sha256": "9134d1783d7b4b5c214217e8c8683b0744f3cf23dcb4f1a4964c052c526d1d27",
+      "verdict": null
+    },
+    {
+      "case_id": "T01",
+      "native_records": [
+        "11446443",
+        "K00001.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T01",
+      "receipt_sha256": "d76be65553aaa5cade7e77bb39e0597e113d79254182a4672a99e2f980599aa9",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "f9b938f6820143026166363ffa174df0d1f37ba3d7ae0e49116b58fea1cbe67b",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-1 b",
+          "koi_quarters": "11111110111011101000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T02",
+      "native_records": [
+        "10666592",
+        "K00002.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T02",
+      "receipt_sha256": "6cfc93b2deaf41ea923b3d8f827748cf196d410228d195ad538df631b924df38",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "96cd38bebf85f4ac75236af0c25c09cdb31cbb4fbe71e059c97c2856b6f795c6",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-2 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T03",
+      "native_records": [
+        "10748390",
+        "K00003.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T03",
+      "receipt_sha256": "6233c037d916c44d40c87a5e91322de26d8f28cfc5cc4330f5ace6ba9fb0bd43",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "d40bea1374b67409ba3b2bca63523aa977d511eff389af99dd01ff82e398574b",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-3 b",
+          "koi_quarters": "11111101110111011000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T04",
+      "native_records": [
+        "11853905",
+        "K00007.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T04",
+      "receipt_sha256": "bae19455070c459dcb2a0a862c88faadcffb0484510116ad6d4f7811b6ff1872",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "f030ca150b34a9ccbff5cd56d4b40d0eed8b98e4e370c22d89670bc5e8288074",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-4 b",
+          "koi_quarters": "11111110111011101000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T05",
+      "native_records": [
+        "8191672",
+        "K00018.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T05",
+      "receipt_sha256": "29ac43916692b4d2c1b585ef037d302137949aff1753ad9f387bad1c490a0fbe",
+      "reference_rows": 1,
+      "response_bytes": 138,
+      "response_sha256": "2018aa72372f59fb169bf5f76007f1cb32428df3e1e3def7f4d9382fbfb8ab1a",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-5 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T06",
+      "native_records": [
+        "10874614",
+        "K00017.01"
+      ],
+      "reason": "native DR25 pipeline searched data in both quarter groups",
+      "receipt": "cache/preflight/until-done/reference/T06",
+      "receipt_sha256": "e57a8323cff23d0afbef9850880b1c7f6d7d2443755d0279c2b8f084e61844ef",
+      "reference_rows": 1,
+      "response_bytes": 139,
+      "response_sha256": "3563967d45d17d10557d5410f063ac7d83e0384bf72e7006d300d73161b8f8b7",
+      "verdict": "usable",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-6 b",
+          "koi_quarters": "11111101110111011000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T07",
+      "native_records": [
+        "5780885",
+        "K00097.01"
+      ],
+      "reason": "specified 2014 release stamps are outside the prime Kepler mission",
+      "receipt": "cache/preflight/until-done/reference/T07",
+      "receipt_sha256": "3e173d59807276fa26861a43ead29d66bfcb9a931cfc71212c3ff31319453cac",
+      "reference_rows": 1,
+      "response_bytes": 138,
+      "response_sha256": "3c15186a50b5dfc5e120e03004072acd403afb3a950b9766582a5259139f02be",
+      "verdict": "no coverage",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-7 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    },
+    {
+      "case_id": "T08",
+      "native_records": [
+        "6922244",
+        "K00010.01"
+      ],
+      "reason": "specified 2014 release stamps are outside the prime Kepler mission",
+      "receipt": "cache/preflight/until-done/reference/T08",
+      "receipt_sha256": "e9b03f76ba4c49e6be28eef918eed0bf43d4c32ad8d406287423870efb4db5a4",
+      "reference_rows": 1,
+      "response_bytes": 138,
+      "response_sha256": "a5d7e0b46b483be1c5190c16e9cf44d1493dd60538968cfb6b127c7cd9a6fded",
+      "verdict": "no coverage",
+      "witnesses": [
+        {
+          "kepler_name": "Kepler-8 b",
+          "koi_quarters": "11111111111111111000000000000000"
+        }
+      ]
+    }
+  ],
+  "preregistration_sha256": "1bed7566bc6dedbfda9b1a06597f73924513d98ab595a436bf533cab5a5a83a1",
+  "row_count": 20
+}

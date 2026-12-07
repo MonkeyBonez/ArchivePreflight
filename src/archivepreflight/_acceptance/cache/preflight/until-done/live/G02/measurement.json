@@ -1,0 +1,12 @@
+{
+  "case_id": "G02",
+  "e2e_seconds": 5.282968042010907,
+  "http_status": 200,
+  "offline_check_seconds": 0.0007041659846436232,
+  "reason": "response byte limit exceeded",
+  "receipt_sha256": "1059d72c613d0c35ecc0f209d0a3472be8ef768853b85953b7d120e7f000a973",
+  "request_seconds": 5.28028062498197,
+  "rows": null,
+  "started_at": "2026-12-07T06:58:13.213133+00:00",
+  "verdict": "query failed"
+}

@@ -1,0 +1,20 @@
+{
+  "bytes": 14903,
+  "elapsed_seconds": 0.28226629199343733,
+  "endpoint": "https://stpubdata.s3.amazonaws.com/",
+  "http_headers": {
+    "Content-Type": "application/xml",
+    "Date": "Mon, 07 Dec 2026 06:58:20 GMT"
+  },
+  "http_status": 200,
+  "params": {
+    "list-type": 2,
+    "max-keys": 256,
+    "prefix": "kepler/public/lightcurves/0081/008191672/"
+  },
+  "received_at": "2026-12-07T06:58:19.310830+00:00",
+  "requested_at": "2026-12-07T06:58:19.028568+00:00",
+  "sha256": "8cb3b7c5a841fd88c503d279d634ae8c55cabe99f313a6102f6e62c655b0799e",
+  "transport_error": null,
+  "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0081%2F008191672%2F&max-keys=256"
+}

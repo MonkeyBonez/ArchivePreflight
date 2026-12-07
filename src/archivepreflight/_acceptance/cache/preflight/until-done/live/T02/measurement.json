@@ -1,0 +1,23 @@
+{
+  "case_id": "T02",
+  "e2e_seconds": 0.2566816249745898,
+  "early": [
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2009166043257_llc.fits",
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2009350155506_llc.fits"
+  ],
+  "http_status": 200,
+  "late": [
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2012179063303_llc.fits",
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2012277125453_llc.fits",
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2013011073258_llc.fits",
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2013098041711_llc.fits",
+    "kepler/public/lightcurves/0106/010666592/kplr010666592-2013131215648_llc.fits"
+  ],
+  "offline_check_seconds": 0.000993624998955056,
+  "receipt_sha256": "5b1cad6886d90e738ed03eb85dd853f076d0c64ecc30107360d25f2a9863e933",
+  "request_seconds": 0.25125212501734495,
+  "rows": 69,
+  "started_at": "2026-12-07T06:58:18.766163+00:00",
+  "verdict": "usable"
+}

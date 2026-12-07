@@ -1,0 +1,4977 @@
+{
+  "failure_injections": [
+    {
+      "case_id": "G01",
+      "core": true,
+      "injection": "timeout-1",
+      "reason": "TimeoutError: injected deadline",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 2.0082981791347265e-05,
+        "endpoint": "https://archive.eso.org/tap_obs/sync",
+        "http_headers": {},
+        "http_status": null,
+        "params": {
+          "FORMAT": "votable",
+          "LANG": "ADQL",
+          "MAXREC": 3000,
+          "QUERY": "SELECT dp_id,target_name,instrument_name,dataproduct_type,calib_level,n_obs,em_res_power,snr,t_min,t_max,obs_release_date FROM ivoa.ObsCore WHERE instrument_name='HARPS' AND target_name IN ('HD  0082943','HD  082943','HD  82943','HD 0082943','HD 082943','HD 82943','HD0082943','HD082943','HD82943') AND t_min>=53010 AND t_min<57170 AND obs_collection='HARPS' AND dataproduct_type='spectrum'",
+          "REQUEST": "doQuery"
+        },
+        "received_at": "2026-12-07T06:59:05.741245+00:00",
+        "requested_at": "2026-12-07T06:59:05.741000+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": "TimeoutError: injected deadline",
+        "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=3000&QUERY=SELECT+dp_id%2Ctarget_name%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Cn_obs%2Cem_res_power%2Csnr%2Ct_min%2Ct_max%2Cobs_release_date+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27HARPS%27+AND+target_name+IN+%28%27HD++0082943%27%2C%27HD++082943%27%2C%27HD++82943%27%2C%27HD+0082943%27%2C%27HD+082943%27%2C%27HD+82943%27%2C%27HD0082943%27%2C%27HD082943%27%2C%27HD82943%27%29+AND+t_min%3E%3D53010+AND+t_min%3C57170+AND+obs_collection%3D%27HARPS%27+AND+dataproduct_type%3D%27spectrum%27"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "T01",
+      "core": true,
+      "injection": "timeout-2",
+      "reason": "TimeoutError: injected deadline",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 1.1791998986154795e-05,
+        "endpoint": "https://stpubdata.s3.amazonaws.com/",
+        "http_headers": {},
+        "http_status": null,
+        "params": {
+          "list-type": 2,
+          "max-keys": 256,
+          "prefix": "kepler/public/lightcurves/0114/011446443/"
+        },
+        "received_at": "2026-12-07T06:59:05.741432+00:00",
+        "requested_at": "2026-12-07T06:59:05.741419+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": "TimeoutError: injected deadline",
+        "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0114%2F011446443%2F&max-keys=256"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "G01",
+      "core": true,
+      "injection": "timeout-3",
+      "reason": "TimeoutError: injected deadline",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 9.209004929289222e-06,
+        "endpoint": "https://archive.eso.org/tap_obs/sync",
+        "http_headers": {},
+        "http_status": null,
+        "params": {
+          "FORMAT": "votable",
+          "LANG": "ADQL",
+          "MAXREC": 3000,
+          "QUERY": "SELECT dp_id,target_name,instrument_name,dataproduct_type,calib_level,n_obs,em_res_power,snr,t_min,t_max,obs_release_date FROM ivoa.ObsCore WHERE instrument_name='HARPS' AND target_name IN ('HD  0082943','HD  082943','HD  82943','HD 0082943','HD 082943','HD 82943','HD0082943','HD082943','HD82943') AND t_min>=53010 AND t_min<57170 AND obs_collection='HARPS' AND dataproduct_type='spectrum'",
+          "REQUEST": "doQuery"
+        },
+        "received_at": "2026-12-07T06:59:05.741542+00:00",
+        "requested_at": "2026-12-07T06:59:05.741532+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": "TimeoutError: injected deadline",
+        "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=3000&QUERY=SELECT+dp_id%2Ctarget_name%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Cn_obs%2Cem_res_power%2Csnr%2Ct_min%2Ct_max%2Cobs_release_date+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27HARPS%27+AND+target_name+IN+%28%27HD++0082943%27%2C%27HD++082943%27%2C%27HD++82943%27%2C%27HD+0082943%27%2C%27HD+082943%27%2C%27HD+82943%27%2C%27HD0082943%27%2C%27HD082943%27%2C%27HD82943%27%29+AND+t_min%3E%3D53010+AND+t_min%3C57170+AND+obs_collection%3D%27HARPS%27+AND+dataproduct_type%3D%27spectrum%27"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "T01",
+      "core": true,
+      "injection": "timeout-4",
+      "reason": "TimeoutError: injected deadline",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 9.040988516062498e-06,
+        "endpoint": "https://stpubdata.s3.amazonaws.com/",
+        "http_headers": {},
+        "http_status": null,
+        "params": {
+          "list-type": 2,
+          "max-keys": 256,
+          "prefix": "kepler/public/lightcurves/0114/011446443/"
+        },
+        "received_at": "2026-12-07T06:59:05.741618+00:00",
+        "requested_at": "2026-12-07T06:59:05.741609+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": "TimeoutError: injected deadline",
+        "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0114%2F011446443%2F&max-keys=256"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "G01",
+      "core": true,
+      "injection": "timeout-5",
+      "reason": "TimeoutError: injected deadline",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 6.9160014390945435e-06,
+        "endpoint": "https://archive.eso.org/tap_obs/sync",
+        "http_headers": {},
+        "http_status": null,
+        "params": {
+          "FORMAT": "votable",
+          "LANG": "ADQL",
+          "MAXREC": 3000,
+          "QUERY": "SELECT dp_id,target_name,instrument_name,dataproduct_type,calib_level,n_obs,em_res_power,snr,t_min,t_max,obs_release_date FROM ivoa.ObsCore WHERE instrument_name='HARPS' AND target_name IN ('HD  0082943','HD  082943','HD  82943','HD 0082943','HD 082943','HD 82943','HD0082943','HD082943','HD82943') AND t_min>=53010 AND t_min<57170 AND obs_collection='HARPS' AND dataproduct_type='spectrum'",
+          "REQUEST": "doQuery"
+        },
+        "received_at": "2026-12-07T06:59:05.741700+00:00",
+        "requested_at": "2026-12-07T06:59:05.741693+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": "TimeoutError: injected deadline",
+        "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=3000&QUERY=SELECT+dp_id%2Ctarget_name%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Cn_obs%2Cem_res_power%2Csnr%2Ct_min%2Ct_max%2Cobs_release_date+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27HARPS%27+AND+target_name+IN+%28%27HD++0082943%27%2C%27HD++082943%27%2C%27HD++82943%27%2C%27HD+0082943%27%2C%27HD+082943%27%2C%27HD+82943%27%2C%27HD0082943%27%2C%27HD082943%27%2C%27HD82943%27%29+AND+t_min%3E%3D53010+AND+t_min%3C57170+AND+obs_collection%3D%27HARPS%27+AND+dataproduct_type%3D%27spectrum%27"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "G01",
+      "core": false,
+      "injection": "rate-limit-eso",
+      "reason": "HTTP 429",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 2.6041001547127962e-05,
+        "endpoint": "https://archive.eso.org/tap_obs/sync",
+        "http_headers": {},
+        "http_status": 429,
+        "params": {
+          "FORMAT": "votable",
+          "LANG": "ADQL",
+          "MAXREC": 3000,
+          "QUERY": "SELECT dp_id,target_name,instrument_name,dataproduct_type,calib_level,n_obs,em_res_power,snr,t_min,t_max,obs_release_date FROM ivoa.ObsCore WHERE instrument_name='HARPS' AND target_name IN ('HD  0082943','HD  082943','HD  82943','HD 0082943','HD 082943','HD 82943','HD0082943','HD082943','HD82943') AND t_min>=53010 AND t_min<57170 AND obs_collection='HARPS' AND dataproduct_type='spectrum'",
+          "REQUEST": "doQuery"
+        },
+        "received_at": "2026-12-07T06:59:05.741800+00:00",
+        "requested_at": "2026-12-07T06:59:05.741774+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": null,
+        "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=3000&QUERY=SELECT+dp_id%2Ctarget_name%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Cn_obs%2Cem_res_power%2Csnr%2Ct_min%2Ct_max%2Cobs_release_date+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27HARPS%27+AND+target_name+IN+%28%27HD++0082943%27%2C%27HD++082943%27%2C%27HD++82943%27%2C%27HD+0082943%27%2C%27HD+082943%27%2C%27HD+82943%27%2C%27HD0082943%27%2C%27HD082943%27%2C%27HD82943%27%29+AND+t_min%3E%3D53010+AND+t_min%3C57170+AND+obs_collection%3D%27HARPS%27+AND+dataproduct_type%3D%27spectrum%27"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "T01",
+      "core": false,
+      "injection": "rate-limit-kepler",
+      "reason": "HTTP 429",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 1.4374993043020368e-05,
+        "endpoint": "https://stpubdata.s3.amazonaws.com/",
+        "http_headers": {},
+        "http_status": 429,
+        "params": {
+          "list-type": 2,
+          "max-keys": 256,
+          "prefix": "kepler/public/lightcurves/0114/011446443/"
+        },
+        "received_at": "2026-12-07T06:59:05.741878+00:00",
+        "requested_at": "2026-12-07T06:59:05.741864+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": null,
+        "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0114%2F011446443%2F&max-keys=256"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "G01",
+      "core": false,
+      "injection": "overflow-tap",
+      "reason": "incomplete TAP result: ['OVERFLOW']",
+      "receipt": {
+        "bytes": 99,
+        "elapsed_seconds": 1.4666991773992777e-05,
+        "endpoint": "https://archive.eso.org/tap_obs/sync",
+        "http_headers": {},
+        "http_status": 200,
+        "params": {
+          "FORMAT": "votable",
+          "LANG": "ADQL",
+          "MAXREC": 3000,
+          "QUERY": "SELECT dp_id,target_name,instrument_name,dataproduct_type,calib_level,n_obs,em_res_power,snr,t_min,t_max,obs_release_date FROM ivoa.ObsCore WHERE instrument_name='HARPS' AND target_name IN ('HD  0082943','HD  082943','HD  82943','HD 0082943','HD 082943','HD 82943','HD0082943','HD082943','HD82943') AND t_min>=53010 AND t_min<57170 AND obs_collection='HARPS' AND dataproduct_type='spectrum'",
+          "REQUEST": "doQuery"
+        },
+        "received_at": "2026-12-07T06:59:05.741986+00:00",
+        "requested_at": "2026-12-07T06:59:05.741971+00:00",
+        "sha256": "93c6893f85d1aedad87f01b80c6249e7a4fd16762fb92868b1808fb365993185",
+        "transport_error": null,
+        "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=3000&QUERY=SELECT+dp_id%2Ctarget_name%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Cn_obs%2Cem_res_power%2Csnr%2Ct_min%2Ct_max%2Cobs_release_date+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27HARPS%27+AND+target_name+IN+%28%27HD++0082943%27%2C%27HD++082943%27%2C%27HD++82943%27%2C%27HD+0082943%27%2C%27HD+082943%27%2C%27HD+82943%27%2C%27HD0082943%27%2C%27HD082943%27%2C%27HD82943%27%29+AND+t_min%3E%3D53010+AND+t_min%3C57170+AND+obs_collection%3D%27HARPS%27+AND+dataproduct_type%3D%27spectrum%27"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "T01",
+      "core": false,
+      "injection": "overflow-inventory",
+      "reason": "incomplete or unexpected Kepler object listing",
+      "receipt": {
+        "bytes": 218,
+        "elapsed_seconds": 1.0166986612603068e-05,
+        "endpoint": "https://stpubdata.s3.amazonaws.com/",
+        "http_headers": {},
+        "http_status": 200,
+        "params": {
+          "list-type": 2,
+          "max-keys": 256,
+          "prefix": "kepler/public/lightcurves/0114/011446443/"
+        },
+        "received_at": "2026-12-07T06:59:05.742175+00:00",
+        "requested_at": "2026-12-07T06:59:05.742165+00:00",
+        "sha256": "c529cc162370efadfde3e39a9572506ca096a139d8f5256398d02c396b92500f",
+        "transport_error": null,
+        "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0114%2F011446443%2F&max-keys=256"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    },
+    {
+      "case_id": "G01",
+      "core": false,
+      "injection": "outage-eso",
+      "reason": "HTTP 503",
+      "receipt": {
+        "bytes": 0,
+        "elapsed_seconds": 1.5459023416042328e-05,
+        "endpoint": "https://archive.eso.org/tap_obs/sync",
+        "http_headers": {},
+        "http_status": 503,
+        "params": {
+          "FORMAT": "votable",
+          "LANG": "ADQL",
+          "MAXREC": 3000,
+          "QUERY": "SELECT dp_id,target_name,instrument_name,dataproduct_type,calib_level,n_obs,em_res_power,snr,t_min,t_max,obs_release_date FROM ivoa.ObsCore WHERE instrument_name='HARPS' AND target_name IN ('HD  0082943','HD  082943','HD  82943','HD 0082943','HD 082943','HD 82943','HD0082943','HD082943','HD82943') AND t_min>=53010 AND t_min<57170 AND obs_collection='HARPS' AND dataproduct_type='spectrum'",
+          "REQUEST": "doQuery"
+        },
+        "received_at": "2026-12-07T06:59:05.742282+00:00",
+        "requested_at": "2026-12-07T06:59:05.742266+00:00",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport_error": null,
+        "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=3000&QUERY=SELECT+dp_id%2Ctarget_name%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Cn_obs%2Cem_res_power%2Csnr%2Ct_min%2Ct_max%2Cobs_release_date+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27HARPS%27+AND+target_name+IN+%28%27HD++0082943%27%2C%27HD++082943%27%2C%27HD++82943%27%2C%27HD+0082943%27%2C%27HD+082943%27%2C%27HD+82943%27%2C%27HD0082943%27%2C%27HD082943%27%2C%27HD82943%27%29+AND+t_min%3E%3D53010+AND+t_min%3C57170+AND+obs_collection%3D%27HARPS%27+AND+dataproduct_type%3D%27spectrum%27"
+      },
+      "rows": null,
+      "verdict": "query failed"
+    }
+  ],
+  "metrics": {
+    "archived_response_bytes": 1951656,
+    "cohort_parallel_wall_seconds": 6.431414708989905,
+    "failure_injections_core_passed": 5,
+    "failure_injections_core_total": 5,
+    "failure_injections_no_coverage": [],
+    "failure_injections_passed": 10,
+    "failure_injections_total": 10,
+    "fresh_agreement": 0.95,
+    "fresh_agreement_bounds": [
+      0.95,
+      1.0
+    ],
+    "fresh_attempted": 20,
+    "fresh_completed": 19,
+    "fresh_false_usable": 0,
+    "fresh_false_usable_ids": [],
+    "fresh_gate_unresolved_ids": [
+      "G02"
+    ],
+    "fresh_matched": 19,
+    "fresh_total": 20,
+    "fresh_truth_labels": 20,
+    "historical_matched": 2,
+    "historical_scoreable": 2,
+    "historical_total": 20,
+    "human_manual_baseline_estimate_seconds": [
+      300,
+      900
+    ],
+    "human_tool_assisted_review_seconds": null,
+    "live_response_bytes": 1534308,
+    "median_live_end_to_end_seconds": 0.7771168124891119,
+    "median_live_request_seconds": 0.7747215415147366,
+    "median_offline_check_seconds": 0.0007624999998370185,
+    "reference_response_bytes": 417348,
+    "request_count": 62
+  },
+  "observations": [
+    {
+      "baseline_days": 4133,
+      "case_id": "G01",
+      "e2e_seconds": 1.2996961250028107,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {
+        "53015": [
+          "ADP.2014-10-01T10:21:42.583"
+        ],
+        "53037": [
+          "ADP.2014-10-01T10:20:54.750"
+        ],
+        "53046": [
+          "ADP.2014-10-01T10:23:28.460"
+        ],
+        "53057": [
+          "ADP.2014-10-01T10:22:16.037"
+        ],
+        "53146": [
+          "ADP.2014-10-01T10:20:58.050"
+        ],
+        "53367": [
+          "ADP.2014-10-01T10:19:14.147"
+        ],
+        "53371": [
+          "ADP.2014-10-02T09:59:30.990"
+        ],
+        "53401": [
+          "ADP.2014-10-02T10:00:03.283"
+        ],
+        "53406": [
+          "ADP.2014-10-02T09:59:31.310"
+        ],
+        "53466": [
+          "ADP.2014-10-02T10:00:55.163"
+        ],
+        "53489": [
+          "ADP.2014-10-02T10:01:32.843"
+        ],
+        "53491": [
+          "ADP.2014-10-02T09:59:30.697"
+        ],
+        "53511": [
+          "ADP.2014-10-02T09:59:24.400"
+        ],
+        "53516": [
+          "ADP.2014-10-02T10:01:12.303"
+        ],
+        "53541": [
+          "ADP.2014-10-02T10:00:25.330"
+        ],
+        "53675": [
+          "ADP.2014-10-02T10:02:41.050"
+        ],
+        "53696": [
+          "ADP.2014-10-02T10:01:02.150"
+        ],
+        "53757": [
+          "ADP.2014-09-16T11:04:58.090"
+        ],
+        "53762": [
+          "ADP.2014-09-16T11:06:11.853"
+        ],
+        "53784": [
+          "ADP.2014-09-16T11:04:47.417"
+        ],
+        "53788": [
+          "ADP.2014-09-16T11:07:27.830"
+        ],
+        "53813": [
+          "ADP.2014-09-16T11:05:03.970"
+        ],
+        "53829": [
+          "ADP.2014-09-16T11:04:38.930"
+        ],
+        "53830": [
+          "ADP.2014-09-16T11:03:53.523"
+        ],
+        "53831": [
+          "ADP.2014-09-16T11:05:07.837"
+        ],
+        "53832": [
+          "ADP.2014-09-16T11:06:14.687"
+        ],
+        "53833": [
+          "ADP.2014-09-16T11:04:46.340"
+        ],
+        "53834": [
+          "ADP.2014-09-16T11:07:36.430"
+        ],
+        "53835": [
+          "ADP.2014-09-16T11:07:02.540"
+        ],
+        "53836": [
+          "ADP.2014-09-16T11:05:20.297"
+        ],
+        "53861": [
+          "ADP.2014-09-16T11:04:03.127"
+        ],
+        "53863": [
+          "ADP.2014-09-16T11:05:37.170"
+        ],
+        "53865": [
+          "ADP.2014-09-16T11:03:56.680"
+        ],
+        "53867": [
+          "ADP.2014-09-16T11:05:15.150"
+        ],
+        "53869": [
+          "ADP.2014-09-16T11:07:50.877"
+        ],
+        "53870": [
+          "ADP.2014-09-16T11:07:44.300"
+        ],
+        "53881": [
+          "ADP.2014-09-16T11:04:34.887"
+        ],
+        "53882": [
+          "ADP.2014-09-16T11:04:55.393"
+        ],
+        "54078": [
+          "ADP.2014-09-16T11:05:40.213"
+        ],
+        "54117": [
+          "ADP.2014-09-17T11:23:29.677"
+        ],
+        "54122": [
+          "ADP.2014-09-17T11:21:02.717"
+        ],
+        "54136": [
+          "ADP.2014-09-17T11:20:34.420"
+        ],
+        "54166": [
+          "ADP.2014-09-17T11:21:33.183"
+        ],
+        "54196": [
+          "ADP.2014-09-17T11:23:02.023"
+        ],
+        "54202": [
+          "ADP.2014-09-17T11:20:48.950"
+        ],
+        "54228": [
+          "ADP.2014-09-17T11:21:13.010"
+        ],
+        "54232": [
+          "ADP.2014-09-17T11:21:14.310"
+        ],
+        "54295": [
+          "ADP.2014-09-17T11:20:11.013"
+        ],
+        "54429": [
+          "ADP.2014-09-17T11:21:32.630"
+        ],
+        "54564": [
+          "ADP.2014-09-18T12:12:24.807"
+        ],
+        "54850": [
+          "ADP.2014-09-23T11:02:38.987"
+        ],
+        "55225": [
+          "ADP.2014-09-24T09:42:16.790"
+        ],
+        "55246": [
+          "ADP.2014-09-24T09:43:32.290"
+        ],
+        "55247": [
+          "ADP.2014-09-24T09:43:46.270"
+        ],
+        "55248": [
+          "ADP.2014-09-24T09:43:10.163"
+        ],
+        "56089": [
+          "ADP.2014-09-26T16:52:10.323"
+        ],
+        "56722": [
+          "ADP.2014-10-07T08:35:07.930"
+        ],
+        "56724": [
+          "ADP.2014-10-07T08:34:57.010"
+        ],
+        "56726": [
+          "ADP.2014-10-07T08:35:33.897"
+        ],
+        "56728": [
+          "ADP.2014-10-07T08:35:09.827"
+        ],
+        "56740": [
+          "ADP.2014-10-07T08:34:02.233"
+        ],
+        "56747": [
+          "ADP.2014-10-07T08:33:51.803"
+        ],
+        "56749": [
+          "ADP.2014-10-07T08:34:35.127"
+        ],
+        "56757": [
+          "ADP.2014-10-07T08:34:19.373"
+        ],
+        "56759": [
+          "ADP.2014-10-07T08:33:48.970"
+        ],
+        "56789": [
+          "ADP.2014-10-07T08:35:44.190"
+        ],
+        "56791": [
+          "ADP.2014-10-07T08:34:31.053"
+        ],
+        "56803": [
+          "ADP.2014-10-07T08:34:27.943"
+        ],
+        "56999": [
+          "ADP.2014-12-08T19:00:40.670"
+        ],
+        "57021": [
+          "ADP.2014-12-30T22:55:27.063"
+        ],
+        "57035": [
+          "ADP.2015-01-13T22:55:24.123"
+        ],
+        "57075": [
+          "ADP.2015-02-22T23:55:27.033"
+        ],
+        "57077": [
+          "ADP.2015-02-24T23:55:28.847"
+        ],
+        "57102": [
+          "ADP.2015-03-21T23:55:27.980"
+        ],
+        "57143": [
+          "ADP.2015-05-04T08:01:28.653"
+        ],
+        "57148": [
+          "ADP.2015-05-06T23:55:28.600"
+        ]
+      },
+      "offline_check_seconds": 0.0015702499949838966,
+      "qualifying_nights": 76,
+      "receipt_sha256": "d99511a11792b8cd71519c53fdb7e974c2ab8d44ae21dc7f86e7116e62c6f620",
+      "request_seconds": 1.2963996669859625,
+      "rows": 143,
+      "started_at": "2026-12-07T06:58:13.212884+00:00",
+      "verdict": "usable"
+    },
+    {
+      "case_id": "G02",
+      "e2e_seconds": 5.282968042010907,
+      "http_status": 200,
+      "offline_check_seconds": 0.0007041659846436232,
+      "reason": "response byte limit exceeded",
+      "receipt_sha256": "1059d72c613d0c35ecc0f209d0a3472be8ef768853b85953b7d120e7f000a973",
+      "request_seconds": 5.28028062498197,
+      "rows": null,
+      "started_at": "2026-12-07T06:58:13.213133+00:00",
+      "verdict": "query failed"
+    },
+    {
+      "baseline_days": 4124,
+      "case_id": "G07",
+      "e2e_seconds": 1.130689124984201,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {
+        "53017": [
+          "ADP.2014-10-01T10:22:28.547"
+        ],
+        "53036": [
+          "ADP.2014-10-01T10:22:13.780"
+        ],
+        "53046": [
+          "ADP.2014-10-01T10:23:25.760"
+        ],
+        "53049": [
+          "ADP.2014-10-01T10:22:54.260"
+        ],
+        "53055": [
+          "ADP.2014-10-01T10:19:44.470"
+        ],
+        "53056": [
+          "ADP.2014-10-01T10:22:27.627"
+        ],
+        "53060": [
+          "ADP.2014-10-01T10:19:26.160"
+        ],
+        "53145": [
+          "ADP.2014-10-01T10:19:58.310"
+        ],
+        "53151": [
+          "ADP.2014-10-01T10:22:46.113"
+        ],
+        "53201": [
+          "ADP.2014-10-01T10:21:35.690"
+        ],
+        "53204": [
+          "ADP.2014-10-01T10:19:47.667"
+        ],
+        "53310": [
+          "ADP.2014-10-01T10:22:25.140"
+        ],
+        "53343": [
+          "ADP.2014-10-01T10:23:06.137"
+        ],
+        "53375": [
+          "ADP.2014-10-02T10:03:12.367"
+        ],
+        "53377": [
+          "ADP.2014-10-02T09:59:25.937"
+        ],
+        "53400": [
+          "ADP.2014-10-02T10:02:14.617"
+        ],
+        "53410": [
+          "ADP.2014-10-02T10:02:55.190"
+        ],
+        "53465": [
+          "ADP.2014-10-02T10:01:12.247"
+        ],
+        "53468": [
+          "ADP.2014-10-02T10:01:04.730"
+        ],
+        "53492": [
+          "ADP.2014-10-02T10:03:44.587"
+        ],
+        "53542": [
+          "ADP.2014-10-02T10:02:43.933"
+        ],
+        "53671": [
+          "ADP.2014-10-02T10:00:54.370"
+        ],
+        "53699": [
+          "ADP.2014-10-02T09:59:31.030"
+        ],
+        "53757": [
+          "ADP.2014-09-16T11:03:47.970"
+        ],
+        "53762": [
+          "ADP.2014-09-16T11:06:05.367"
+        ],
+        "53784": [
+          "ADP.2014-09-16T11:05:35.400"
+        ],
+        "53862": [
+          "ADP.2014-09-16T11:04:18.630"
+        ],
+        "53864": [
+          "ADP.2014-09-16T11:06:18.287"
+        ],
+        "53883": [
+          "ADP.2014-09-16T11:04:52.823"
+        ],
+        "54139": [
+          "ADP.2014-09-17T11:20:58.447"
+        ],
+        "54199": [
+          "ADP.2014-09-17T11:20:42.697"
+        ],
+        "54228": [
+          "ADP.2014-09-17T11:20:02.840"
+        ],
+        "54229": [
+          "ADP.2014-09-17T11:22:11.340"
+        ],
+        "54230": [
+          "ADP.2014-09-17T11:20:29.173"
+        ],
+        "54231": [
+          "ADP.2014-09-17T11:24:12.630"
+        ],
+        "54232": [
+          "ADP.2014-09-17T11:24:18.790"
+        ],
+        "54233": [
+          "ADP.2014-09-17T11:22:07.910"
+        ],
+        "54234": [
+          "ADP.2014-09-17T11:21:28.767"
+        ],
+        "54294": [
+          "ADP.2014-09-17T11:21:45.513"
+        ],
+        "54297": [
+          "ADP.2014-09-17T11:23:42.543"
+        ],
+        "54299": [
+          "ADP.2014-09-17T11:20:59.650"
+        ],
+        "54420": [
+          "ADP.2014-09-17T11:21:05.680"
+        ],
+        "54421": [
+          "ADP.2014-09-17T11:22:50.367"
+        ],
+        "54422": [
+          "ADP.2014-09-17T11:22:51.010"
+        ],
+        "54424": [
+          "ADP.2014-09-17T11:21:33.097"
+        ],
+        "54425": [
+          "ADP.2014-09-17T11:21:33.973"
+        ],
+        "54426": [
+          "ADP.2014-09-17T11:20:43.590"
+        ],
+        "54427": [
+          "ADP.2014-09-17T11:20:12.820"
+        ],
+        "54428": [
+          "ADP.2014-09-17T11:22:17.123"
+        ],
+        "54429": [
+          "ADP.2014-09-17T11:21:26.543"
+        ],
+        "54445": [
+          "ADP.2014-09-17T11:23:37.963"
+        ],
+        "54446": [
+          "ADP.2014-09-17T11:24:37.413"
+        ],
+        "54447": [
+          "ADP.2014-09-17T11:21:49.410"
+        ],
+        "54448": [
+          "ADP.2014-09-17T11:22:11.040"
+        ],
+        "54453": [
+          "ADP.2014-09-17T11:20:14.643"
+        ],
+        "54479": [
+          "ADP.2014-09-18T12:10:33.653"
+        ],
+        "54480": [
+          "ADP.2014-09-18T12:14:15.000"
+        ],
+        "54481": [
+          "ADP.2014-09-18T12:10:06.903"
+        ],
+        "54482": [
+          "ADP.2014-09-18T12:17:34.903"
+        ],
+        "54483": [
+          "ADP.2014-09-18T12:16:53.347"
+        ],
+        "54484": [
+          "ADP.2014-09-18T12:10:08.463"
+        ],
+        "54486": [
+          "ADP.2014-09-18T12:13:38.910"
+        ],
+        "54529": [
+          "ADP.2014-09-18T12:09:46.483"
+        ],
+        "54570": [
+          "ADP.2014-09-18T12:10:40.663"
+        ],
+        "55288": [
+          "ADP.2014-09-24T09:41:23.877"
+        ],
+        "55296": [
+          "ADP.2014-09-24T09:41:39.087"
+        ],
+        "55923": [
+          "ADP.2014-09-25T15:33:15.430"
+        ],
+        "55956": [
+          "ADP.2014-09-26T16:53:23.813"
+        ],
+        "56004": [
+          "ADP.2014-09-26T16:54:44.213"
+        ],
+        "56022": [
+          "ADP.2014-09-26T16:52:30.000"
+        ],
+        "56083": [
+          "ADP.2014-09-26T16:55:11.447"
+        ],
+        "56291": [
+          "ADP.2014-09-26T16:54:01.800"
+        ],
+        "56326": [
+          "ADP.2014-10-06T10:04:45.213"
+        ],
+        "56361": [
+          "ADP.2014-10-06T10:07:20.340"
+        ],
+        "56409": [
+          "ADP.2014-10-06T10:06:24.813"
+        ],
+        "56451": [
+          "ADP.2014-10-06T10:05:33.697"
+        ],
+        "56739": [
+          "ADP.2014-10-07T08:34:00.800"
+        ],
+        "56742": [
+          "ADP.2014-10-07T08:35:10.653"
+        ],
+        "56746": [
+          "ADP.2014-10-07T08:35:43.473"
+        ],
+        "57037": [
+          "ADP.2015-01-15T22:55:23.537"
+        ],
+        "57038": [
+          "ADP.2015-01-16T22:55:31.713"
+        ],
+        "57046": [
+          "ADP.2015-01-24T22:55:22.840"
+        ],
+        "57050": [
+          "ADP.2015-01-30T13:58:06.977"
+        ],
+        "57100": [
+          "ADP.2015-03-19T23:55:26.567"
+        ],
+        "57102": [
+          "ADP.2015-03-21T23:55:27.933"
+        ],
+        "57138": [
+          "ADP.2015-04-26T23:55:38.293"
+        ],
+        "57141": [
+          "ADP.2015-04-30T06:11:41.903"
+        ]
+      },
+      "offline_check_seconds": 0.0012694589968305081,
+      "qualifying_nights": 87,
+      "receipt_sha256": "5a674608dafbb4d353a453065cfd64b666a363b06e8eca63200a6704e33396fd",
+      "request_seconds": 1.1282240829896182,
+      "rows": 89,
+      "started_at": "2026-12-07T06:58:13.213278+00:00",
+      "verdict": "usable"
+    },
+    {
+      "baseline_days": 3361,
+      "case_id": "G04",
+      "e2e_seconds": 0.7944676250044722,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {
+        "53263": [
+          "ADP.2014-10-01T10:20:12.437"
+        ],
+        "53264": [
+          "ADP.2014-10-01T10:22:26.703"
+        ],
+        "53265": [
+          "ADP.2014-10-01T10:20:11.313"
+        ],
+        "53267": [
+          "ADP.2014-10-01T10:22:04.567"
+        ],
+        "53268": [
+          "ADP.2014-10-01T10:19:34.040"
+        ],
+        "53270": [
+          "ADP.2014-10-01T10:22:50.500"
+        ],
+        "53271": [
+          "ADP.2014-10-01T10:21:51.347"
+        ],
+        "53273": [
+          "ADP.2014-10-01T10:21:10.867"
+        ],
+        "55098": [
+          "ADP.2014-09-23T11:02:34.207"
+        ],
+        "55104": [
+          "ADP.2014-09-23T11:05:40.520"
+        ],
+        "55108": [
+          "ADP.2014-09-23T11:02:50.653"
+        ],
+        "55111": [
+          "ADP.2014-09-23T11:01:26.127"
+        ],
+        "55115": [
+          "ADP.2014-09-23T11:01:47.583"
+        ],
+        "55121": [
+          "ADP.2014-09-23T11:00:35.467"
+        ],
+        "55126": [
+          "ADP.2014-09-23T11:01:54.410"
+        ],
+        "55133": [
+          "ADP.2014-09-23T11:01:06.990"
+        ],
+        "55138": [
+          "ADP.2014-09-23T11:01:29.357"
+        ],
+        "55140": [
+          "ADP.2014-09-23T11:01:08.250"
+        ],
+        "55152": [
+          "ADP.2014-09-23T11:05:55.610"
+        ],
+        "55154": [
+          "ADP.2014-09-23T11:02:39.923"
+        ],
+        "55156": [
+          "ADP.2014-09-23T11:02:13.117"
+        ],
+        "55159": [
+          "ADP.2014-09-23T11:03:47.527"
+        ],
+        "55161": [
+          "ADP.2014-09-23T11:05:58.253"
+        ],
+        "55163": [
+          "ADP.2014-09-23T11:01:27.737"
+        ],
+        "55165": [
+          "ADP.2014-09-23T11:03:34.560"
+        ],
+        "55167": [
+          "ADP.2014-09-23T11:01:53.823"
+        ],
+        "55169": [
+          "ADP.2014-09-23T11:04:12.953"
+        ],
+        "56094": [
+          "ADP.2014-09-26T16:54:15.897"
+        ],
+        "56624": [
+          "ADP.2014-10-06T10:06:20.200"
+        ]
+      },
+      "offline_check_seconds": 0.0006154169968795031,
+      "qualifying_nights": 29,
+      "receipt_sha256": "63faf762d0269cbf40d1ab54d6c8edeb321ea30a6582aa7011c9be8fc605c4b4",
+      "request_seconds": 0.7918122080154717,
+      "rows": 29,
+      "started_at": "2026-12-07T06:58:13.213400+00:00",
+      "verdict": "usable"
+    },
+    {
+      "baseline_days": 0,
+      "case_id": "G05",
+      "e2e_seconds": 0.8162687080039177,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {},
+      "offline_check_seconds": 0.0004175000067334622,
+      "qualifying_nights": 0,
+      "receipt_sha256": "f1658b46da13caa0cf93ce46bd8d8ec06e4080b26ffa71b59c7f0cb1a6b11832",
+      "request_seconds": 0.8143669170094654,
+      "rows": 0,
+      "started_at": "2026-12-07T06:58:14.009041+00:00",
+      "verdict": "no coverage"
+    },
+    {
+      "baseline_days": 0,
+      "case_id": "G06",
+      "e2e_seconds": 0.7597659999737516,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {},
+      "offline_check_seconds": 0.0006354170036502182,
+      "qualifying_nights": 0,
+      "receipt_sha256": "a6f3b3f9f4a836b74768675e8372c490f8fed983a9b42a378d9abef1d9590ca2",
+      "request_seconds": 0.7576308750140015,
+      "rows": 0,
+      "started_at": "2026-12-07T06:58:14.346187+00:00",
+      "verdict": "no coverage"
+    },
+    {
+      "baseline_days": 4026,
+      "case_id": "N01",
+      "e2e_seconds": 2.2257809579896275,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {
+        "53054": [
+          "ADP.2014-10-01T10:19:47.943"
+        ],
+        "53692": [
+          "ADP.2014-10-02T09:59:24.630"
+        ],
+        "53693": [
+          "ADP.2014-10-02T09:59:24.013"
+        ],
+        "53694": [
+          "ADP.2014-10-02T09:59:35.353"
+        ],
+        "53695": [
+          "ADP.2014-10-02T09:59:35.027"
+        ],
+        "53696": [
+          "ADP.2014-10-02T09:59:47.280"
+        ],
+        "53697": [
+          "ADP.2014-10-02T09:59:23.310"
+        ],
+        "53698": [
+          "ADP.2014-10-02T10:00:53.383"
+        ],
+        "53699": [
+          "ADP.2014-10-02T09:59:23.303"
+        ],
+        "53700": [
+          "ADP.2014-10-02T10:00:02.193"
+        ],
+        "53721": [
+          "ADP.2014-10-02T09:59:33.043"
+        ],
+        "53722": [
+          "ADP.2014-10-02T09:59:36.650"
+        ],
+        "53724": [
+          "ADP.2014-10-02T09:59:57.007"
+        ],
+        "53725": [
+          "ADP.2014-10-02T09:59:22.653"
+        ],
+        "53726": [
+          "ADP.2014-10-02T09:59:25.390"
+        ],
+        "53727": [
+          "ADP.2014-10-02T09:59:37.600"
+        ],
+        "53728": [
+          "ADP.2014-10-02T10:01:00.650"
+        ],
+        "53729": [
+          "ADP.2014-10-02T09:59:39.757"
+        ],
+        "53757": [
+          "ADP.2014-09-16T11:04:30.737"
+        ],
+        "53758": [
+          "ADP.2014-09-16T11:07:44.990"
+        ],
+        "53759": [
+          "ADP.2014-09-16T11:05:16.047"
+        ],
+        "53760": [
+          "ADP.2014-09-16T11:04:59.207"
+        ],
+        "53761": [
+          "ADP.2014-09-16T11:07:11.907"
+        ],
+        "53762": [
+          "ADP.2014-09-16T11:04:59.427"
+        ],
+        "53763": [
+          "ADP.2014-09-16T11:03:50.420"
+        ],
+        "53764": [
+          "ADP.2014-09-16T11:04:52.147"
+        ],
+        "53765": [
+          "ADP.2014-09-16T11:05:16.680"
+        ],
+        "53782": [
+          "ADP.2014-09-16T11:07:40.250"
+        ],
+        "53784": [
+          "ADP.2014-09-16T11:04:50.240"
+        ],
+        "53786": [
+          "ADP.2014-09-16T11:07:29.850"
+        ],
+        "53788": [
+          "ADP.2014-09-16T11:07:24.140"
+        ],
+        "53790": [
+          "ADP.2014-09-16T11:04:31.747"
+        ],
+        "53810": [
+          "ADP.2014-09-16T11:03:46.140"
+        ],
+        "53811": [
+          "ADP.2014-09-16T11:04:28.227"
+        ],
+        "53812": [
+          "ADP.2014-09-16T11:03:43.443"
+        ],
+        "53814": [
+          "ADP.2014-09-16T11:06:52.393"
+        ],
+        "53817": [
+          "ADP.2014-09-16T11:06:07.230"
+        ],
+        "53829": [
+          "ADP.2014-09-16T11:04:11.623"
+        ],
+        "53831": [
+          "ADP.2014-09-16T11:04:04.557"
+        ],
+        "53835": [
+          "ADP.2014-09-16T11:03:58.213"
+        ],
+        "53860": [
+          "ADP.2014-09-16T11:05:03.733"
+        ],
+        "53861": [
+          "ADP.2014-09-16T11:04:11.320"
+        ],
+        "53862": [
+          "ADP.2014-09-16T11:07:34.220"
+        ],
+        "53863": [
+          "ADP.2014-09-16T11:05:25.833"
+        ],
+        "53864": [
+          "ADP.2014-09-16T11:05:11.320"
+        ],
+        "53865": [
+          "ADP.2014-09-16T11:04:33.983"
+        ],
+        "53866": [
+          "ADP.2014-09-16T11:05:07.097"
+        ],
+        "53867": [
+          "ADP.2014-09-16T11:04:15.570"
+        ],
+        "53868": [
+          "ADP.2014-09-16T11:04:39.987"
+        ],
+        "53869": [
+          "ADP.2014-09-16T11:04:56.103"
+        ],
+        "53870": [
+          "ADP.2014-09-16T11:04:14.993"
+        ],
+        "53881": [
+          "ADP.2014-09-16T11:03:48.373"
+        ],
+        "53974": [
+          "ADP.2014-09-16T11:05:45.410"
+        ],
+        "53980": [
+          "ADP.2014-09-16T11:03:58.987"
+        ],
+        "53981": [
+          "ADP.2014-09-16T11:06:12.807"
+        ],
+        "54047": [
+          "ADP.2014-09-16T11:05:24.133"
+        ],
+        "54049": [
+          "ADP.2014-09-16T11:04:44.017"
+        ],
+        "54051": [
+          "ADP.2014-09-16T11:07:15.253"
+        ],
+        "54053": [
+          "ADP.2014-09-16T11:04:07.253"
+        ],
+        "54055": [
+          "ADP.2014-09-16T11:07:20.767"
+        ],
+        "54077": [
+          "ADP.2014-09-16T11:06:39.753"
+        ],
+        "54079": [
+          "ADP.2014-09-16T11:06:50.103"
+        ],
+        "54081": [
+          "ADP.2014-09-16T11:07:24.667"
+        ],
+        "54083": [
+          "ADP.2014-09-16T11:05:23.197"
+        ],
+        "54115": [
+          "ADP.2014-09-17T11:19:45.737"
+        ],
+        "54120": [
+          "ADP.2014-09-17T11:20:12.160"
+        ],
+        "54121": [
+          "ADP.2014-09-17T11:21:16.097"
+        ],
+        "54136": [
+          "ADP.2014-09-17T11:20:25.957"
+        ],
+        "54137": [
+          "ADP.2014-09-17T11:21:18.593"
+        ],
+        "54141": [
+          "ADP.2014-09-17T11:20:44.597"
+        ],
+        "54143": [
+          "ADP.2014-09-17T11:19:50.290"
+        ],
+        "54167": [
+          "ADP.2014-09-17T11:23:06.003"
+        ],
+        "54169": [
+          "ADP.2014-09-17T11:21:45.360"
+        ],
+        "54171": [
+          "ADP.2014-09-17T11:22:48.340"
+        ],
+        "54173": [
+          "ADP.2014-09-17T11:21:54.217"
+        ],
+        "54193": [
+          "ADP.2014-09-17T11:20:46.050"
+        ],
+        "54194": [
+          "ADP.2014-09-17T11:20:03.743"
+        ],
+        "54195": [
+          "ADP.2014-09-17T11:22:25.903"
+        ],
+        "54196": [
+          "ADP.2014-09-17T11:20:11.333"
+        ],
+        "54198": [
+          "ADP.2014-09-17T11:21:28.107"
+        ],
+        "54199": [
+          "ADP.2014-09-17T11:20:26.370"
+        ],
+        "54201": [
+          "ADP.2014-09-17T11:22:25.970"
+        ],
+        "54224": [
+          "ADP.2014-09-17T11:21:13.573"
+        ],
+        "54227": [
+          "ADP.2014-09-17T11:21:22.400"
+        ],
+        "54228": [
+          "ADP.2014-09-17T11:20:27.317"
+        ],
+        "54230": [
+          "ADP.2014-09-17T11:20:00.200"
+        ],
+        "54231": [
+          "ADP.2014-09-17T11:21:28.950"
+        ],
+        "54232": [
+          "ADP.2014-09-17T11:19:51.053"
+        ],
+        "54233": [
+          "ADP.2014-09-17T11:20:29.470"
+        ],
+        "54315": [
+          "ADP.2014-09-17T11:24:08.963"
+        ],
+        "54319": [
+          "ADP.2014-09-17T11:20:16.223"
+        ],
+        "54342": [
+          "ADP.2014-09-17T11:23:32.913"
+        ],
+        "54346": [
+          "ADP.2014-09-17T11:19:51.707"
+        ],
+        "54347": [
+          "ADP.2014-09-17T11:19:49.673"
+        ],
+        "54349": [
+          "ADP.2014-09-17T11:20:55.477"
+        ],
+        "54385": [
+          "ADP.2014-09-17T11:20:04.950"
+        ],
+        "54386": [
+          "ADP.2014-09-17T11:22:25.407"
+        ],
+        "54387": [
+          "ADP.2014-09-17T11:22:16.233"
+        ],
+        "54390": [
+          "ADP.2014-09-17T11:20:55.497"
+        ],
+        "54392": [
+          "ADP.2014-09-17T11:23:53.747"
+        ],
+        "54393": [
+          "ADP.2014-09-17T11:23:30.037"
+        ],
+        "54394": [
+          "ADP.2014-09-17T11:22:26.410"
+        ],
+        "54419": [
+          "ADP.2014-09-17T11:24:41.377"
+        ],
+        "54420": [
+          "ADP.2014-09-17T11:20:45.170"
+        ],
+        "54421": [
+          "ADP.2014-09-17T11:21:24.627"
+        ],
+        "54422": [
+          "ADP.2014-09-17T11:23:42.397"
+        ],
+        "54423": [
+          "ADP.2014-09-17T11:24:36.430"
+        ],
+        "54424": [
+          "ADP.2014-09-17T11:24:27.340"
+        ],
+        "54425": [
+          "ADP.2014-09-17T11:22:06.437"
+        ],
+        "54426": [
+          "ADP.2014-09-17T11:23:28.560"
+        ],
+        "54427": [
+          "ADP.2014-09-17T11:24:27.407"
+        ],
+        "54428": [
+          "ADP.2014-09-17T11:22:47.413"
+        ],
+        "54429": [
+          "ADP.2014-09-17T11:21:29.817"
+        ],
+        "54445": [
+          "ADP.2014-09-17T11:22:58.243"
+        ],
+        "54451": [
+          "ADP.2014-09-17T11:22:18.013"
+        ],
+        "54454": [
+          "ADP.2014-09-17T11:20:37.747"
+        ],
+        "54478": [
+          "ADP.2014-09-18T12:11:58.387"
+        ],
+        "54479": [
+          "ADP.2014-09-18T12:12:23.887"
+        ],
+        "54480": [
+          "ADP.2014-09-18T12:14:33.547"
+        ],
+        "54483": [
+          "ADP.2014-09-18T12:10:41.910"
+        ],
+        "54484": [
+          "ADP.2014-09-18T12:13:43.170"
+        ],
+        "54486": [
+          "ADP.2014-09-18T12:12:47.910"
+        ],
+        "54529": [
+          "ADP.2014-09-18T12:10:45.057"
+        ],
+        "54554": [
+          "ADP.2014-09-18T12:10:04.673"
+        ],
+        "54555": [
+          "ADP.2014-09-18T12:10:21.987"
+        ],
+        "54556": [
+          "ADP.2014-09-18T12:10:35.790"
+        ],
+        "54561": [
+          "ADP.2014-09-18T12:16:09.787"
+        ],
+        "54565": [
+          "ADP.2014-09-18T12:13:02.070"
+        ],
+        "54569": [
+          "ADP.2014-09-18T12:09:55.237"
+        ],
+        "54736": [
+          "ADP.2014-09-18T12:10:33.067"
+        ],
+        "54852": [
+          "ADP.2014-09-23T11:03:59.703"
+        ],
+        "54854": [
+          "ADP.2014-09-23T11:04:07.103"
+        ],
+        "54931": [
+          "ADP.2014-09-23T11:03:04.343"
+        ],
+        "54933": [
+          "ADP.2014-09-23T11:04:25.960"
+        ],
+        "54934": [
+          "ADP.2014-09-23T11:05:19.037"
+        ],
+        "54936": [
+          "ADP.2014-09-23T11:05:09.803"
+        ],
+        "54938": [
+          "ADP.2014-09-23T11:05:30.490"
+        ],
+        "54940": [
+          "ADP.2014-09-23T11:03:45.313"
+        ],
+        "54946": [
+          "ADP.2014-09-23T11:01:24.083"
+        ],
+        "54949": [
+          "ADP.2014-09-23T11:01:54.230"
+        ],
+        "54950": [
+          "ADP.2014-09-23T11:03:59.327"
+        ],
+        "54951": [
+          "ADP.2014-09-23T11:03:34.260"
+        ],
+        "54952": [
+          "ADP.2014-09-23T11:05:33.597"
+        ],
+        "54953": [
+          "ADP.2014-09-23T11:00:42.493"
+        ],
+        "54954": [
+          "ADP.2014-09-23T11:03:29.753"
+        ],
+        "54958": [
+          "ADP.2014-09-23T11:01:27.563"
+        ],
+        "55096": [
+          "ADP.2014-09-23T11:01:39.680"
+        ],
+        "55098": [
+          "ADP.2014-09-23T11:02:29.173"
+        ],
+        "55100": [
+          "ADP.2014-09-23T11:01:44.220"
+        ],
+        "55103": [
+          "ADP.2014-09-23T11:03:19.910"
+        ],
+        "55106": [
+          "ADP.2014-09-23T11:03:58.353"
+        ],
+        "55112": [
+          "ADP.2014-09-23T11:02:28.597"
+        ],
+        "55134": [
+          "ADP.2014-09-23T11:03:44.853"
+        ],
+        "55138": [
+          "ADP.2014-09-23T11:04:03.253"
+        ],
+        "55141": [
+          "ADP.2014-09-23T11:03:11.153"
+        ],
+        "55166": [
+          "ADP.2014-09-23T11:03:37.110"
+        ],
+        "55168": [
+          "ADP.2014-09-23T11:05:41.177"
+        ],
+        "55169": [
+          "ADP.2014-09-23T11:02:26.493"
+        ],
+        "55272": [
+          "ADP.2014-09-24T09:42:57.763"
+        ],
+        "55278": [
+          "ADP.2014-09-24T09:44:15.147"
+        ],
+        "55284": [
+          "ADP.2014-09-24T09:44:44.610"
+        ],
+        "55424": [
+          "ADP.2014-09-24T09:42:11.410"
+        ],
+        "55456": [
+          "ADP.2014-09-24T09:42:08.947"
+        ],
+        "55484": [
+          "ADP.2014-09-24T09:41:45.123"
+        ],
+        "55487": [
+          "ADP.2014-09-24T09:42:15.740"
+        ],
+        "55519": [
+          "ADP.2014-09-24T09:41:19.547"
+        ],
+        "55523": [
+          "ADP.2014-09-24T09:41:38.167"
+        ],
+        "55525": [
+          "ADP.2014-09-24T09:42:29.303"
+        ],
+        "55527": [
+          "ADP.2014-09-24T09:42:17.620"
+        ],
+        "55529": [
+          "ADP.2014-09-24T09:44:38.363"
+        ],
+        "55538": [
+          "ADP.2014-09-24T09:44:47.813"
+        ],
+        "55544": [
+          "ADP.2014-09-24T09:43:34.847"
+        ],
+        "55549": [
+          "ADP.2014-09-24T09:44:41.927"
+        ],
+        "55579": [
+          "ADP.2014-09-25T15:37:11.697"
+        ],
+        "55585": [
+          "ADP.2014-09-25T15:34:09.613"
+        ],
+        "55612": [
+          "ADP.2014-09-25T15:35:36.397"
+        ],
+        "55635": [
+          "ADP.2014-09-25T15:35:03.100"
+        ],
+        "55637": [
+          "ADP.2014-09-25T15:37:24.793"
+        ],
+        "55640": [
+          "ADP.2014-09-25T15:34:19.777"
+        ],
+        "55653": [
+          "ADP.2014-09-25T15:35:46.403"
+        ],
+        "55662": [
+          "ADP.2014-09-25T15:33:02.390"
+        ],
+        "55835": [
+          "ADP.2014-09-25T15:35:15.743"
+        ],
+        "55844": [
+          "ADP.2014-09-25T15:32:38.467"
+        ],
+        "55871": [
+          "ADP.2014-09-25T15:35:26.373"
+        ],
+        "55879": [
+          "ADP.2014-09-25T15:34:01.180"
+        ],
+        "55894": [
+          "ADP.2014-09-25T15:34:09.907"
+        ],
+        "55895": [
+          "ADP.2014-09-25T15:33:52.347"
+        ],
+        "55896": [
+          "ADP.2014-09-25T15:34:15.163"
+        ],
+        "55897": [
+          "ADP.2014-09-25T15:35:05.213"
+        ],
+        "55902": [
+          "ADP.2014-09-25T15:33:06.370"
+        ],
+        "55923": [
+          "ADP.2014-09-25T15:35:25.433"
+        ],
+        "55926": [
+          "ADP.2014-09-25T15:34:51.783"
+        ],
+        "55933": [
+          "ADP.2014-09-26T16:54:53.093"
+        ],
+        "56026": [
+          "ADP.2014-09-26T16:53:53.527"
+        ],
+        "56030": [
+          "ADP.2014-09-26T16:53:28.413"
+        ],
+        "56173": [
+          "ADP.2014-09-26T16:51:42.637"
+        ],
+        "56198": [
+          "ADP.2014-09-26T16:51:13.727"
+        ],
+        "56224": [
+          "ADP.2014-09-26T16:53:26.243"
+        ],
+        "56226": [
+          "ADP.2014-09-26T16:55:12.487"
+        ],
+        "56229": [
+          "ADP.2014-09-26T16:52:11.430"
+        ],
+        "56258": [
+          "ADP.2014-09-26T16:54:42.990"
+        ],
+        "56271": [
+          "ADP.2014-09-26T16:54:38.867"
+        ],
+        "56285": [
+          "ADP.2014-09-26T16:51:36.563"
+        ],
+        "56292": [
+          "ADP.2014-09-26T16:54:22.763"
+        ],
+        "56320": [
+          "ADP.2014-10-06T10:03:53.683"
+        ],
+        "56322": [
+          "ADP.2014-10-06T10:07:01.843"
+        ],
+        "56370": [
+          "ADP.2014-10-06T10:06:54.000"
+        ],
+        "56371": [
+          "ADP.2014-10-06T10:04:55.313"
+        ],
+        "56373": [
+          "ADP.2014-10-06T10:06:50.517"
+        ],
+        "56399": [
+          "ADP.2014-10-06T10:07:26.263"
+        ],
+        "56401": [
+          "ADP.2014-10-06T10:04:42.893"
+        ],
+        "56402": [
+          "ADP.2014-10-06T10:07:40.020"
+        ],
+        "56596": [
+          "ADP.2014-10-06T10:06:24.760"
+        ],
+        "56602": [
+          "ADP.2014-10-06T10:07:07.033"
+        ],
+        "56613": [
+          "ADP.2014-10-06T10:06:00.520"
+        ],
+        "56617": [
+          "ADP.2014-10-06T10:04:50.177"
+        ],
+        "56677": [
+          "ADP.2014-10-07T08:33:47.117"
+        ],
+        "56698": [
+          "ADP.2014-10-07T08:33:53.403"
+        ],
+        "56702": [
+          "ADP.2014-10-07T08:34:19.467"
+        ],
+        "56713": [
+          "ADP.2014-10-07T08:35:31.053"
+        ],
+        "56747": [
+          "ADP.2014-10-07T08:35:40.793"
+        ],
+        "56753": [
+          "ADP.2014-10-07T08:34:33.793"
+        ],
+        "56944": [
+          "ADP.2014-10-15T08:30:40.707"
+        ],
+        "57022": [
+          "ADP.2014-12-31T22:55:34.157"
+        ],
+        "57034": [
+          "ADP.2015-01-12T22:55:28.420"
+        ],
+        "57049": [
+          "ADP.2015-01-27T22:55:23.380"
+        ],
+        "57080": [
+          "ADP.2015-02-27T23:55:32.833"
+        ]
+      },
+      "offline_check_seconds": 0.0033000830153468996,
+      "qualifying_nights": 227,
+      "receipt_sha256": "44bcfca38c3211b18f21567d07580690ec83d6d711111fd4ebc8fcac9ba0cf7a",
+      "request_seconds": 2.2209220419754274,
+      "rows": 443,
+      "started_at": "2026-12-07T06:58:14.515290+00:00",
+      "verdict": "usable"
+    },
+    {
+      "baseline_days": 3997,
+      "case_id": "N07",
+      "e2e_seconds": 2.6264932500198483,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {
+        "53149": [
+          "ADP.2014-10-01T10:20:08.940"
+        ],
+        "53150": [
+          "ADP.2014-10-01T10:22:48.720"
+        ],
+        "53157": [
+          "ADP.2014-10-01T10:21:56.527"
+        ],
+        "53288": [
+          "ADP.2014-10-01T10:19:16.803"
+        ],
+        "53289": [
+          "ADP.2014-10-01T10:19:11.730"
+        ],
+        "53290": [
+          "ADP.2014-10-01T10:19:06.983"
+        ],
+        "53292": [
+          "ADP.2014-10-01T10:20:42.607"
+        ],
+        "53293": [
+          "ADP.2014-10-01T10:21:05.177"
+        ],
+        "53295": [
+          "ADP.2014-10-01T10:19:18.420"
+        ],
+        "53297": [
+          "ADP.2014-10-01T10:19:07.097"
+        ],
+        "53298": [
+          "ADP.2014-10-01T10:19:18.627"
+        ],
+        "53308": [
+          "ADP.2014-10-01T10:20:11.983"
+        ],
+        "53309": [
+          "ADP.2014-10-01T10:19:35.233"
+        ],
+        "53311": [
+          "ADP.2014-10-01T10:19:06.923"
+        ],
+        "53312": [
+          "ADP.2014-10-01T10:20:27.870"
+        ],
+        "53314": [
+          "ADP.2014-10-01T10:19:40.850"
+        ],
+        "53321": [
+          "ADP.2014-10-01T10:19:59.863"
+        ],
+        "53340": [
+          "ADP.2014-10-01T10:21:02.350"
+        ],
+        "53342": [
+          "ADP.2014-10-01T10:22:35.343"
+        ],
+        "53484": [
+          "ADP.2014-10-02T09:59:29.960"
+        ],
+        "53491": [
+          "ADP.2014-10-02T09:59:37.200"
+        ],
+        "53511": [
+          "ADP.2014-10-02T10:00:03.190"
+        ],
+        "53512": [
+          "ADP.2014-10-02T10:00:37.503"
+        ],
+        "53515": [
+          "ADP.2014-10-02T09:59:33.393"
+        ],
+        "53520": [
+          "ADP.2014-10-02T10:02:36.613"
+        ],
+        "53542": [
+          "ADP.2014-10-02T09:59:36.940"
+        ],
+        "53543": [
+          "ADP.2014-10-02T10:00:55.817"
+        ],
+        "53544": [
+          "ADP.2014-10-02T09:59:49.367"
+        ],
+        "53545": [
+          "ADP.2014-10-02T10:01:31.313"
+        ],
+        "53546": [
+          "ADP.2014-10-02T10:00:22.763"
+        ],
+        "53547": [
+          "ADP.2014-10-02T10:02:37.563"
+        ],
+        "53549": [
+          "ADP.2014-10-02T10:02:25.647"
+        ],
+        "53550": [
+          "ADP.2014-10-02T10:02:30.467"
+        ],
+        "53551": [
+          "ADP.2014-10-02T10:00:14.837"
+        ],
+        "53573": [
+          "ADP.2014-10-02T10:03:09.460"
+        ],
+        "53671": [
+          "ADP.2014-10-02T09:59:50.623"
+        ],
+        "53810": [
+          "ADP.2014-09-16T11:03:38.113"
+        ],
+        "53815": [
+          "ADP.2014-09-16T11:04:44.050"
+        ],
+        "53816": [
+          "ADP.2014-09-16T11:06:31.723"
+        ],
+        "53862": [
+          "ADP.2014-09-16T11:04:33.643"
+        ],
+        "53870": [
+          "ADP.2014-09-16T11:03:33.737"
+        ],
+        "53882": [
+          "ADP.2014-09-16T11:04:52.470"
+        ],
+        "53883": [
+          "ADP.2014-09-16T11:06:41.013"
+        ],
+        "53886": [
+          "ADP.2014-09-16T11:04:14.040"
+        ],
+        "53917": [
+          "ADP.2014-09-16T11:03:35.827"
+        ],
+        "53919": [
+          "ADP.2014-09-16T11:03:33.303"
+        ],
+        "53921": [
+          "ADP.2014-09-16T11:04:01.693"
+        ],
+        "53950": [
+          "ADP.2014-09-16T11:07:14.007"
+        ],
+        "53974": [
+          "ADP.2014-09-16T11:03:57.703"
+        ],
+        "53976": [
+          "ADP.2014-09-16T11:03:52.093"
+        ],
+        "53980": [
+          "ADP.2014-09-16T11:04:06.547"
+        ],
+        "53981": [
+          "ADP.2014-09-16T11:06:18.493"
+        ],
+        "53982": [
+          "ADP.2014-09-16T11:03:53.697"
+        ],
+        "54292": [
+          "ADP.2014-09-17T11:20:27.303"
+        ],
+        "54315": [
+          "ADP.2014-09-17T11:19:53.267"
+        ],
+        "54953": [
+          "ADP.2014-09-23T11:02:15.950"
+        ],
+        "54954": [
+          "ADP.2014-09-23T11:02:05.887"
+        ],
+        "54955": [
+          "ADP.2014-09-23T11:02:03.120"
+        ],
+        "54956": [
+          "ADP.2014-09-23T11:02:38.997"
+        ],
+        "54988": [
+          "ADP.2014-09-23T11:00:52.833"
+        ],
+        "54989": [
+          "ADP.2014-09-23T11:00:40.630"
+        ],
+        "54991": [
+          "ADP.2014-09-23T11:03:53.163"
+        ],
+        "54993": [
+          "ADP.2014-09-23T11:03:00.650"
+        ],
+        "55021": [
+          "ADP.2014-09-23T11:01:58.340"
+        ],
+        "55023": [
+          "ADP.2014-09-23T11:01:27.237"
+        ],
+        "55025": [
+          "ADP.2014-09-23T11:04:45.250"
+        ],
+        "55036": [
+          "ADP.2014-09-23T11:00:51.940"
+        ],
+        "55037": [
+          "ADP.2014-09-23T11:02:30.020"
+        ],
+        "55039": [
+          "ADP.2014-09-23T11:01:19.977"
+        ],
+        "55041": [
+          "ADP.2014-09-23T11:03:59.500"
+        ],
+        "55045": [
+          "ADP.2014-09-23T11:00:59.200"
+        ],
+        "55046": [
+          "ADP.2014-09-23T11:03:31.627"
+        ],
+        "55047": [
+          "ADP.2014-09-23T11:02:01.643"
+        ],
+        "55066": [
+          "ADP.2014-09-23T11:05:42.270"
+        ],
+        "55067": [
+          "ADP.2014-09-23T11:03:50.993"
+        ],
+        "55068": [
+          "ADP.2014-09-23T11:01:00.007"
+        ],
+        "55069": [
+          "ADP.2014-09-23T11:03:56.180"
+        ],
+        "55072": [
+          "ADP.2014-09-23T11:01:12.070"
+        ],
+        "55075": [
+          "ADP.2014-09-23T11:01:23.730"
+        ],
+        "55078": [
+          "ADP.2014-09-23T11:01:22.290"
+        ],
+        "55109": [
+          "ADP.2014-09-23T11:04:45.950"
+        ],
+        "55110": [
+          "ADP.2014-09-23T11:01:05.130"
+        ],
+        "55112": [
+          "ADP.2014-09-23T11:02:45.153"
+        ],
+        "55116": [
+          "ADP.2014-09-23T11:00:53.637"
+        ],
+        "55121": [
+          "ADP.2014-09-23T11:02:16.217"
+        ],
+        "55122": [
+          "ADP.2014-09-23T11:00:53.190"
+        ],
+        "55124": [
+          "ADP.2014-09-23T11:02:37.627"
+        ],
+        "55127": [
+          "ADP.2014-09-23T11:01:18.013"
+        ],
+        "55129": [
+          "ADP.2014-09-23T11:01:55.893"
+        ],
+        "55132": [
+          "ADP.2014-09-23T11:06:00.417"
+        ],
+        "55134": [
+          "ADP.2014-09-23T11:00:59.780"
+        ],
+        "55135": [
+          "ADP.2014-09-23T11:00:42.903"
+        ],
+        "55136": [
+          "ADP.2014-09-23T11:01:15.803"
+        ],
+        "55138": [
+          "ADP.2014-09-23T11:04:20.603"
+        ],
+        "55142": [
+          "ADP.2014-09-23T11:00:44.920"
+        ],
+        "55143": [
+          "ADP.2014-09-23T11:05:28.843"
+        ],
+        "55370": [
+          "ADP.2014-09-24T09:42:44.650"
+        ],
+        "55372": [
+          "ADP.2014-09-24T09:41:29.310"
+        ],
+        "55373": [
+          "ADP.2014-09-24T09:43:12.477"
+        ],
+        "55374": [
+          "ADP.2014-09-24T09:41:40.217"
+        ],
+        "55375": [
+          "ADP.2014-09-24T09:42:51.260"
+        ],
+        "55376": [
+          "ADP.2014-09-24T09:41:16.540"
+        ],
+        "55396": [
+          "ADP.2014-09-24T09:44:02.753"
+        ],
+        "55399": [
+          "ADP.2014-09-24T09:44:11.797"
+        ],
+        "55401": [
+          "ADP.2014-09-24T09:44:17.543"
+        ],
+        "55403": [
+          "ADP.2014-09-24T09:43:40.613"
+        ],
+        "55407": [
+          "ADP.2014-09-24T09:42:46.720"
+        ],
+        "55409": [
+          "ADP.2014-09-24T09:42:49.983"
+        ],
+        "55411": [
+          "ADP.2014-09-24T09:41:25.170"
+        ],
+        "55413": [
+          "ADP.2014-09-24T09:41:15.257"
+        ],
+        "55423": [
+          "ADP.2014-09-24T09:42:09.790"
+        ],
+        "55424": [
+          "ADP.2014-09-24T09:41:48.940"
+        ],
+        "55425": [
+          "ADP.2014-09-24T09:42:27.143"
+        ],
+        "55427": [
+          "ADP.2014-09-24T09:41:11.723"
+        ],
+        "55428": [
+          "ADP.2014-09-24T09:41:56.707"
+        ],
+        "55435": [
+          "ADP.2014-09-24T09:44:34.963"
+        ],
+        "55436": [
+          "ADP.2014-09-24T09:41:50.933"
+        ],
+        "55437": [
+          "ADP.2014-09-24T09:41:54.180"
+        ],
+        "55438": [
+          "ADP.2014-09-24T09:41:36.550"
+        ],
+        "55439": [
+          "ADP.2014-09-24T09:43:02.013"
+        ],
+        "55443": [
+          "ADP.2014-09-24T09:41:19.473"
+        ],
+        "55444": [
+          "ADP.2014-09-24T09:42:36.627"
+        ],
+        "55445": [
+          "ADP.2014-09-24T09:41:24.777"
+        ],
+        "55446": [
+          "ADP.2014-09-24T09:41:15.323"
+        ],
+        "55453": [
+          "ADP.2014-09-24T09:41:38.580"
+        ],
+        "55456": [
+          "ADP.2014-09-24T09:42:00.807"
+        ],
+        "55458": [
+          "ADP.2014-09-24T09:41:54.770"
+        ],
+        "55459": [
+          "ADP.2014-09-24T09:41:26.497"
+        ],
+        "55480": [
+          "ADP.2014-09-24T09:41:58.320"
+        ],
+        "55482": [
+          "ADP.2014-09-24T09:43:14.647"
+        ],
+        "55484": [
+          "ADP.2014-09-24T09:41:31.740"
+        ],
+        "55485": [
+          "ADP.2014-09-24T09:41:41.757"
+        ],
+        "55487": [
+          "ADP.2014-09-24T09:42:11.237"
+        ],
+        "55493": [
+          "ADP.2014-09-24T09:42:16.843"
+        ],
+        "55495": [
+          "ADP.2014-09-24T09:41:41.200"
+        ],
+        "55498": [
+          "ADP.2014-09-24T09:43:07.203"
+        ],
+        "55500": [
+          "ADP.2014-09-24T09:42:08.933"
+        ],
+        "55501": [
+          "ADP.2014-09-24T09:42:53.173"
+        ],
+        "55505": [
+          "ADP.2014-09-24T09:42:34.563"
+        ],
+        "55507": [
+          "ADP.2014-09-24T09:42:12.263"
+        ],
+        "55509": [
+          "ADP.2014-09-24T09:41:07.977"
+        ],
+        "55511": [
+          "ADP.2014-09-24T09:41:18.900"
+        ],
+        "55513": [
+          "ADP.2014-09-24T09:42:31.430"
+        ],
+        "55514": [
+          "ADP.2014-09-24T09:43:50.520"
+        ],
+        "55519": [
+          "ADP.2014-09-24T09:41:15.877"
+        ],
+        "55523": [
+          "ADP.2014-09-24T09:43:21.913"
+        ],
+        "55524": [
+          "ADP.2014-09-24T09:42:46.197"
+        ],
+        "55653": [
+          "ADP.2014-09-25T15:35:10.510"
+        ],
+        "55654": [
+          "ADP.2014-09-25T15:32:47.447"
+        ],
+        "55657": [
+          "ADP.2014-09-25T15:35:11.723"
+        ],
+        "55659": [
+          "ADP.2014-09-25T15:36:11.110"
+        ],
+        "55660": [
+          "ADP.2014-09-25T15:35:32.677"
+        ],
+        "55662": [
+          "ADP.2014-09-25T15:33:57.880"
+        ],
+        "55663": [
+          "ADP.2014-09-25T15:33:33.710"
+        ],
+        "55672": [
+          "ADP.2014-09-25T15:32:39.133"
+        ],
+        "55675": [
+          "ADP.2014-09-25T15:37:25.080"
+        ],
+        "55679": [
+          "ADP.2014-09-25T15:32:57.210"
+        ],
+        "55712": [
+          "ADP.2014-09-25T15:32:38.033"
+        ],
+        "55715": [
+          "ADP.2014-09-25T15:32:59.177"
+        ],
+        "55727": [
+          "ADP.2014-09-25T15:33:34.223"
+        ],
+        "55735": [
+          "ADP.2014-09-25T15:33:43.653"
+        ],
+        "55754": [
+          "ADP.2014-09-25T15:32:41.053"
+        ],
+        "55755": [
+          "ADP.2014-09-25T15:37:13.510"
+        ],
+        "55769": [
+          "ADP.2014-09-25T15:35:03.327"
+        ],
+        "55776": [
+          "ADP.2014-09-25T15:36:19.683"
+        ],
+        "55782": [
+          "ADP.2014-09-25T15:36:05.963"
+        ],
+        "55784": [
+          "ADP.2014-09-25T15:36:00.490"
+        ],
+        "55801": [
+          "ADP.2014-09-25T15:32:46.287"
+        ],
+        "55804": [
+          "ADP.2014-09-25T15:32:45.633"
+        ],
+        "55807": [
+          "ADP.2014-09-25T15:33:42.760"
+        ],
+        "55810": [
+          "ADP.2014-09-25T15:33:58.967"
+        ],
+        "55816": [
+          "ADP.2014-09-25T15:33:00.617"
+        ],
+        "55834": [
+          "ADP.2014-09-25T15:33:37.000"
+        ],
+        "55836": [
+          "ADP.2014-09-25T15:35:51.203"
+        ],
+        "55839": [
+          "ADP.2014-09-25T15:35:16.620"
+        ],
+        "55842": [
+          "ADP.2014-09-25T15:34:23.437"
+        ],
+        "55845": [
+          "ADP.2014-09-25T15:35:28.913"
+        ],
+        "55869": [
+          "ADP.2014-09-25T15:33:43.080"
+        ],
+        "55870": [
+          "ADP.2014-09-25T15:34:52.397"
+        ],
+        "55874": [
+          "ADP.2014-09-25T15:34:57.190"
+        ],
+        "55878": [
+          "ADP.2014-09-25T15:33:57.593"
+        ],
+        "56020": [
+          "ADP.2014-09-26T16:53:48.460"
+        ],
+        "56022": [
+          "ADP.2014-09-26T16:54:31.467"
+        ],
+        "56024": [
+          "ADP.2014-09-26T16:51:56.840"
+        ],
+        "56028": [
+          "ADP.2014-09-26T16:52:06.290"
+        ],
+        "56029": [
+          "ADP.2014-09-26T16:52:45.950"
+        ],
+        "56031": [
+          "ADP.2014-09-26T16:55:03.993"
+        ],
+        "56052": [
+          "ADP.2014-09-26T16:51:12.567"
+        ],
+        "56053": [
+          "ADP.2014-09-26T16:53:24.187"
+        ],
+        "56054": [
+          "ADP.2014-09-26T16:52:34.973"
+        ],
+        "56055": [
+          "ADP.2014-09-26T16:53:16.587"
+        ],
+        "56056": [
+          "ADP.2014-09-26T16:51:41.170"
+        ],
+        "56078": [
+          "ADP.2014-09-26T16:53:43.987"
+        ],
+        "56081": [
+          "ADP.2014-09-26T16:52:51.160"
+        ],
+        "56085": [
+          "ADP.2014-09-26T16:54:23.557"
+        ],
+        "56088": [
+          "ADP.2014-09-26T16:51:34.187"
+        ],
+        "56092": [
+          "ADP.2014-09-26T16:51:21.503"
+        ],
+        "56115": [
+          "ADP.2014-09-26T16:53:46.897"
+        ],
+        "56118": [
+          "ADP.2014-09-26T16:54:53.233"
+        ],
+        "56121": [
+          "ADP.2014-09-26T16:55:13.193"
+        ],
+        "56149": [
+          "ADP.2014-09-26T16:53:46.990"
+        ],
+        "56154": [
+          "ADP.2014-09-26T16:51:15.663"
+        ],
+        "56166": [
+          "ADP.2014-09-26T16:53:29.200"
+        ],
+        "56168": [
+          "ADP.2014-09-26T16:54:03.310"
+        ],
+        "56171": [
+          "ADP.2014-09-26T16:53:27.007"
+        ],
+        "56173": [
+          "ADP.2014-09-26T16:54:35.517"
+        ],
+        "56181": [
+          "ADP.2014-09-26T16:53:11.410"
+        ],
+        "56186": [
+          "ADP.2014-09-26T16:53:47.657"
+        ],
+        "56189": [
+          "ADP.2014-09-26T16:54:34.983"
+        ],
+        "56190": [
+          "ADP.2014-09-26T16:51:56.720"
+        ],
+        "56195": [
+          "ADP.2014-09-26T16:52:28.840"
+        ],
+        "56198": [
+          "ADP.2014-09-26T16:53:24.413"
+        ],
+        "56204": [
+          "ADP.2014-09-26T16:51:57.473"
+        ],
+        "56205": [
+          "ADP.2014-09-26T16:54:51.500"
+        ],
+        "56208": [
+          "ADP.2014-09-26T16:54:39.120"
+        ],
+        "56209": [
+          "ADP.2014-09-26T16:51:21.643"
+        ],
+        "56210": [
+          "ADP.2014-09-26T16:54:21.563"
+        ],
+        "56212": [
+          "ADP.2014-09-26T16:53:28.153"
+        ],
+        "56217": [
+          "ADP.2014-09-26T16:51:25.953"
+        ],
+        "56218": [
+          "ADP.2014-09-26T16:51:54.820"
+        ],
+        "56219": [
+          "ADP.2014-09-26T16:53:36.777"
+        ],
+        "56220": [
+          "ADP.2014-09-26T16:51:22.340"
+        ],
+        "56409": [
+          "ADP.2014-10-06T10:05:08.447"
+        ],
+        "56410": [
+          "ADP.2014-10-06T10:07:04.870"
+        ],
+        "56416": [
+          "ADP.2014-10-06T10:04:23.547"
+        ],
+        "56432": [
+          "ADP.2014-10-06T10:03:48.580"
+        ],
+        "56433": [
+          "ADP.2014-10-06T10:03:50.063"
+        ],
+        "56434": [
+          "ADP.2014-10-06T10:03:54.317"
+        ],
+        "56437": [
+          "ADP.2014-10-06T10:06:57.763"
+        ],
+        "56438": [
+          "ADP.2014-10-06T10:05:49.267"
+        ],
+        "56441": [
+          "ADP.2014-10-06T10:04:08.720"
+        ],
+        "56454": [
+          "ADP.2014-10-06T10:03:42.857"
+        ],
+        "56467": [
+          "ADP.2014-10-06T10:04:45.547"
+        ],
+        "56473": [
+          "ADP.2014-10-06T10:05:16.023"
+        ],
+        "56480": [
+          "ADP.2014-10-06T10:05:48.900"
+        ],
+        "56481": [
+          "ADP.2014-10-06T10:05:22.530"
+        ],
+        "56501": [
+          "ADP.2014-10-06T10:05:12.690"
+        ],
+        "56523": [
+          "ADP.2014-10-06T10:04:58.247"
+        ],
+        "56524": [
+          "ADP.2014-10-06T10:05:04.383"
+        ],
+        "56525": [
+          "ADP.2014-10-06T10:06:48.003"
+        ],
+        "56569": [
+          "ADP.2014-10-06T10:05:09.820"
+        ],
+        "56585": [
+          "ADP.2014-10-06T10:03:53.207"
+        ],
+        "56586": [
+          "ADP.2014-10-06T10:04:23.473"
+        ],
+        "56590": [
+          "ADP.2014-10-06T10:05:49.007"
+        ],
+        "56765": [
+          "ADP.2014-10-07T08:34:44.080"
+        ],
+        "56789": [
+          "ADP.2014-10-07T08:34:42.357"
+        ],
+        "56806": [
+          "ADP.2014-10-07T08:35:44.143"
+        ],
+        "56829": [
+          "ADP.2014-10-07T08:34:38.763"
+        ],
+        "56857": [
+          "ADP.2014-10-07T08:34:54.063"
+        ],
+        "56866": [
+          "ADP.2014-10-07T08:35:32.287"
+        ],
+        "56896": [
+          "ADP.2014-10-07T08:33:46.630"
+        ],
+        "57146": [
+          "ADP.2015-05-05T14:37:07.600"
+        ]
+      },
+      "offline_check_seconds": 0.005105832999106497,
+      "qualifying_nights": 252,
+      "receipt_sha256": "9b8e0c38fa62712d079d42795db9cd6c648834530797047e524dbf3d891cc319",
+      "request_seconds": 2.6167918750143144,
+      "rows": 647,
+      "started_at": "2026-12-07T06:58:14.826521+00:00",
+      "verdict": "usable"
+    },
+    {
+      "baseline_days": 4107,
+      "case_id": "N03",
+      "e2e_seconds": 3.7962776249914896,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {
+        "53051": [
+          "ADP.2014-10-01T10:21:54.413"
+        ],
+        "53063": [
+          "ADP.2014-10-01T10:20:05.480"
+        ],
+        "53759": [
+          "ADP.2014-09-16T11:03:54.720"
+        ],
+        "54141": [
+          "ADP.2014-09-17T11:20:54.570"
+        ],
+        "54422": [
+          "ADP.2014-09-17T11:22:38.210"
+        ],
+        "54426": [
+          "ADP.2014-09-17T11:23:56.937"
+        ],
+        "54521": [
+          "ADP.2014-09-18T12:11:13.467"
+        ],
+        "54522": [
+          "ADP.2014-09-18T12:11:14.013"
+        ],
+        "54523": [
+          "ADP.2014-09-18T12:10:19.107"
+        ],
+        "54524": [
+          "ADP.2014-09-18T12:14:26.150"
+        ],
+        "54525": [
+          "ADP.2014-09-18T12:11:26.763"
+        ],
+        "54526": [
+          "ADP.2014-09-18T12:12:43.300"
+        ],
+        "54527": [
+          "ADP.2014-09-18T12:11:03.217"
+        ],
+        "54528": [
+          "ADP.2014-09-18T12:17:43.910"
+        ],
+        "54529": [
+          "ADP.2014-09-18T12:10:08.123"
+        ],
+        "54530": [
+          "ADP.2014-09-18T12:15:02.093"
+        ],
+        "54569": [
+          "ADP.2014-09-18T12:11:43.383"
+        ],
+        "54571": [
+          "ADP.2014-09-18T12:13:18.910"
+        ],
+        "54611": [
+          "ADP.2014-09-18T12:14:12.370"
+        ],
+        "54616": [
+          "ADP.2014-09-18T12:12:26.243"
+        ],
+        "54617": [
+          "ADP.2014-09-18T12:14:19.600"
+        ],
+        "54619": [
+          "ADP.2014-09-18T12:12:38.993"
+        ],
+        "54640": [
+          "ADP.2014-09-18T12:13:25.803"
+        ],
+        "54642": [
+          "ADP.2014-09-18T12:13:12.390"
+        ],
+        "54647": [
+          "ADP.2014-09-18T12:10:24.237"
+        ],
+        "54774": [
+          "ADP.2014-09-18T12:16:33.520"
+        ],
+        "54775": [
+          "ADP.2014-09-18T12:17:08.270"
+        ],
+        "54776": [
+          "ADP.2014-09-18T12:16:47.733"
+        ],
+        "54777": [
+          "ADP.2014-09-18T12:10:57.237"
+        ],
+        "54778": [
+          "ADP.2014-09-18T12:10:25.307"
+        ],
+        "54779": [
+          "ADP.2014-09-18T12:11:50.437"
+        ],
+        "54780": [
+          "ADP.2014-09-18T12:13:02.800"
+        ],
+        "54799": [
+          "ADP.2014-09-18T12:11:33.933"
+        ],
+        "54800": [
+          "ADP.2014-09-18T12:14:23.000"
+        ],
+        "54801": [
+          "ADP.2014-09-18T12:11:50.020"
+        ],
+        "54802": [
+          "ADP.2014-09-18T12:13:53.917"
+        ],
+        "54803": [
+          "ADP.2014-09-18T12:11:21.557"
+        ],
+        "54804": [
+          "ADP.2014-09-18T12:09:43.043"
+        ],
+        "54805": [
+          "ADP.2014-09-18T12:09:40.943"
+        ],
+        "54806": [
+          "ADP.2014-09-18T12:10:11.293"
+        ],
+        "54807": [
+          "ADP.2014-09-18T12:14:10.660"
+        ],
+        "54847": [
+          "ADP.2014-09-23T11:01:56.497"
+        ],
+        "54848": [
+          "ADP.2014-09-23T11:01:05.943"
+        ],
+        "54849": [
+          "ADP.2014-09-23T11:02:48.487"
+        ],
+        "54850": [
+          "ADP.2014-09-23T11:00:38.647"
+        ],
+        "54851": [
+          "ADP.2014-09-23T11:02:56.927"
+        ],
+        "54852": [
+          "ADP.2014-09-23T11:04:04.710"
+        ],
+        "54853": [
+          "ADP.2014-09-23T11:00:44.253"
+        ],
+        "54854": [
+          "ADP.2014-09-23T11:00:42.987"
+        ],
+        "54878": [
+          "ADP.2014-09-23T11:03:08.803"
+        ],
+        "54879": [
+          "ADP.2014-09-23T11:00:57.350"
+        ],
+        "54880": [
+          "ADP.2014-09-23T11:01:20.747"
+        ],
+        "54881": [
+          "ADP.2014-09-23T11:04:04.457"
+        ],
+        "54882": [
+          "ADP.2014-09-23T11:00:47.237"
+        ],
+        "54883": [
+          "ADP.2014-09-23T11:02:49.743"
+        ],
+        "54884": [
+          "ADP.2014-09-23T11:02:29.553"
+        ],
+        "54885": [
+          "ADP.2014-09-23T11:02:11.690"
+        ],
+        "54886": [
+          "ADP.2014-09-23T11:01:07.750"
+        ],
+        "54912": [
+          "ADP.2014-09-23T11:00:35.853"
+        ],
+        "54913": [
+          "ADP.2014-09-23T11:02:56.933"
+        ],
+        "54914": [
+          "ADP.2014-09-23T11:03:17.597"
+        ],
+        "54915": [
+          "ADP.2014-09-23T11:01:28.927"
+        ],
+        "54916": [
+          "ADP.2014-09-23T11:03:58.120"
+        ],
+        "54917": [
+          "ADP.2014-09-23T11:01:00.160"
+        ],
+        "54918": [
+          "ADP.2014-09-23T11:01:12.390"
+        ],
+        "54919": [
+          "ADP.2014-09-23T11:01:10.283"
+        ],
+        "54920": [
+          "ADP.2014-09-23T11:01:30.503"
+        ],
+        "55184": [
+          "ADP.2014-09-23T11:00:43.407"
+        ],
+        "55219": [
+          "ADP.2014-09-24T09:41:13.343"
+        ],
+        "55220": [
+          "ADP.2014-09-24T09:42:39.723"
+        ],
+        "55222": [
+          "ADP.2014-09-24T09:41:22.507"
+        ],
+        "55223": [
+          "ADP.2014-09-24T09:42:43.060"
+        ],
+        "55224": [
+          "ADP.2014-09-24T09:42:03.077"
+        ],
+        "55225": [
+          "ADP.2014-09-24T09:41:55.223"
+        ],
+        "55226": [
+          "ADP.2014-09-24T09:41:40.760"
+        ],
+        "55228": [
+          "ADP.2014-09-24T09:42:35.133"
+        ],
+        "55231": [
+          "ADP.2014-09-24T09:42:23.907"
+        ],
+        "55232": [
+          "ADP.2014-09-24T09:41:13.947"
+        ],
+        "55233": [
+          "ADP.2014-09-24T09:42:37.423"
+        ],
+        "55234": [
+          "ADP.2014-09-24T09:41:28.320"
+        ],
+        "55235": [
+          "ADP.2014-09-24T09:42:28.227"
+        ],
+        "55236": [
+          "ADP.2014-09-24T09:42:23.793"
+        ],
+        "55237": [
+          "ADP.2014-09-24T09:41:53.833"
+        ],
+        "55238": [
+          "ADP.2014-09-24T09:41:08.230"
+        ],
+        "55239": [
+          "ADP.2014-09-24T09:44:25.207"
+        ],
+        "55240": [
+          "ADP.2014-09-24T09:41:08.350"
+        ],
+        "55241": [
+          "ADP.2014-09-24T09:42:14.403"
+        ],
+        "55242": [
+          "ADP.2014-09-24T09:42:36.673"
+        ],
+        "55243": [
+          "ADP.2014-09-24T09:42:00.527"
+        ],
+        "55244": [
+          "ADP.2014-09-24T09:44:16.690"
+        ],
+        "55245": [
+          "ADP.2014-09-24T09:42:05.253"
+        ],
+        "55246": [
+          "ADP.2014-09-24T09:41:41.687"
+        ],
+        "55247": [
+          "ADP.2014-09-24T09:44:16.510"
+        ],
+        "55248": [
+          "ADP.2014-09-24T09:42:17.960"
+        ],
+        "55272": [
+          "ADP.2014-09-24T09:41:26.853"
+        ],
+        "55275": [
+          "ADP.2014-09-24T09:41:28.460"
+        ],
+        "55276": [
+          "ADP.2014-09-24T09:42:06.027"
+        ],
+        "55277": [
+          "ADP.2014-09-24T09:41:20.330"
+        ],
+        "55574": [
+          "ADP.2014-09-25T15:37:22.800"
+        ],
+        "55575": [
+          "ADP.2014-09-25T15:34:36.570"
+        ],
+        "55576": [
+          "ADP.2014-09-25T15:34:17.990"
+        ],
+        "55577": [
+          "ADP.2014-09-25T15:33:26.470"
+        ],
+        "55578": [
+          "ADP.2014-09-25T15:35:48.603"
+        ],
+        "55579": [
+          "ADP.2014-09-25T15:32:57.557"
+        ],
+        "55580": [
+          "ADP.2014-09-25T15:33:36.640"
+        ],
+        "55583": [
+          "ADP.2014-09-25T15:36:42.870"
+        ],
+        "55584": [
+          "ADP.2014-09-25T15:35:24.593"
+        ],
+        "55585": [
+          "ADP.2014-09-25T15:32:57.957"
+        ],
+        "55586": [
+          "ADP.2014-09-25T15:35:48.243"
+        ],
+        "55589": [
+          "ADP.2014-09-25T15:33:21.623"
+        ],
+        "55590": [
+          "ADP.2014-09-25T15:33:30.517"
+        ],
+        "55591": [
+          "ADP.2014-09-25T15:34:08.873"
+        ],
+        "55592": [
+          "ADP.2014-09-25T15:35:35.117"
+        ],
+        "55593": [
+          "ADP.2014-09-25T15:34:03.907"
+        ],
+        "55611": [
+          "ADP.2014-09-25T15:34:35.857"
+        ],
+        "55612": [
+          "ADP.2014-09-25T15:32:54.310"
+        ],
+        "55613": [
+          "ADP.2014-09-25T15:32:47.947"
+        ],
+        "55614": [
+          "ADP.2014-09-25T15:33:31.410"
+        ],
+        "55615": [
+          "ADP.2014-09-25T15:35:00.350"
+        ],
+        "55616": [
+          "ADP.2014-09-25T15:33:08.950"
+        ],
+        "55617": [
+          "ADP.2014-09-25T15:34:28.950"
+        ],
+        "55619": [
+          "ADP.2014-09-25T15:33:08.983"
+        ],
+        "55620": [
+          "ADP.2014-09-25T15:37:11.130"
+        ],
+        "55622": [
+          "ADP.2014-09-25T15:33:42.607"
+        ],
+        "55623": [
+          "ADP.2014-09-25T15:34:16.583"
+        ],
+        "55626": [
+          "ADP.2014-09-25T15:33:18.510"
+        ],
+        "55627": [
+          "ADP.2014-09-25T15:32:52.643"
+        ],
+        "55628": [
+          "ADP.2014-09-25T15:34:03.840"
+        ],
+        "55629": [
+          "ADP.2014-09-25T15:32:59.403"
+        ],
+        "55630": [
+          "ADP.2014-09-25T15:35:38.737"
+        ],
+        "55631": [
+          "ADP.2014-09-25T15:35:29.700"
+        ],
+        "55632": [
+          "ADP.2014-09-25T15:35:25.660"
+        ],
+        "55633": [
+          "ADP.2014-09-25T15:33:09.490"
+        ],
+        "55634": [
+          "ADP.2014-09-25T15:33:32.923"
+        ],
+        "55635": [
+          "ADP.2014-09-25T15:34:42.490"
+        ],
+        "55637": [
+          "ADP.2014-09-25T15:33:55.637"
+        ],
+        "55638": [
+          "ADP.2014-09-25T15:32:41.147"
+        ],
+        "55639": [
+          "ADP.2014-09-25T15:33:31.330"
+        ],
+        "55640": [
+          "ADP.2014-09-25T15:33:59.947"
+        ],
+        "55641": [
+          "ADP.2014-09-25T15:33:43.620"
+        ],
+        "55642": [
+          "ADP.2014-09-25T15:32:51.603"
+        ],
+        "55643": [
+          "ADP.2014-09-25T15:33:22.943"
+        ],
+        "55644": [
+          "ADP.2014-09-25T15:32:39.013"
+        ],
+        "55645": [
+          "ADP.2014-09-25T15:33:11.870"
+        ],
+        "55646": [
+          "ADP.2014-09-25T15:34:50.910"
+        ],
+        "55647": [
+          "ADP.2014-09-25T15:33:13.597"
+        ],
+        "55648": [
+          "ADP.2014-09-25T15:32:51.450"
+        ],
+        "55652": [
+          "ADP.2014-09-25T15:33:16.157"
+        ],
+        "55653": [
+          "ADP.2014-09-25T15:33:21.070"
+        ],
+        "55654": [
+          "ADP.2014-09-25T15:33:24.297"
+        ],
+        "55655": [
+          "ADP.2014-09-25T15:33:21.577"
+        ],
+        "55656": [
+          "ADP.2014-09-25T15:33:58.847"
+        ],
+        "55657": [
+          "ADP.2014-09-25T15:36:39.083"
+        ],
+        "55658": [
+          "ADP.2014-09-25T15:33:54.760"
+        ],
+        "55659": [
+          "ADP.2014-09-25T15:33:00.563"
+        ],
+        "55660": [
+          "ADP.2014-09-25T15:34:26.970"
+        ],
+        "55661": [
+          "ADP.2014-09-25T15:34:58.730"
+        ],
+        "55662": [
+          "ADP.2014-09-25T15:33:35.877"
+        ],
+        "55672": [
+          "ADP.2014-09-25T15:34:18.517"
+        ],
+        "55673": [
+          "ADP.2014-09-25T15:37:32.783"
+        ],
+        "55674": [
+          "ADP.2014-09-25T15:35:17.867"
+        ],
+        "55676": [
+          "ADP.2014-09-25T15:33:02.073"
+        ],
+        "55677": [
+          "ADP.2014-09-25T15:35:10.297"
+        ],
+        "55678": [
+          "ADP.2014-09-25T15:33:16.890"
+        ],
+        "55679": [
+          "ADP.2014-09-25T15:35:58.710"
+        ],
+        "55680": [
+          "ADP.2014-09-25T15:33:10.837"
+        ],
+        "55681": [
+          "ADP.2014-09-25T15:35:57.003"
+        ],
+        "55682": [
+          "ADP.2014-09-25T15:35:10.837"
+        ],
+        "55683": [
+          "ADP.2014-09-25T15:32:52.490"
+        ],
+        "55684": [
+          "ADP.2014-09-25T15:33:59.493"
+        ],
+        "55685": [
+          "ADP.2014-09-25T15:36:19.063"
+        ],
+        "55686": [
+          "ADP.2014-09-25T15:33:27.783"
+        ],
+        "55687": [
+          "ADP.2014-09-25T15:35:08.070"
+        ],
+        "55688": [
+          "ADP.2014-09-25T15:37:00.470"
+        ],
+        "55689": [
+          "ADP.2014-09-25T15:36:27.023"
+        ],
+        "55691": [
+          "ADP.2014-09-25T15:33:04.230"
+        ],
+        "55692": [
+          "ADP.2014-09-25T15:34:18.950"
+        ],
+        "55693": [
+          "ADP.2014-09-25T15:33:19.083"
+        ],
+        "55694": [
+          "ADP.2014-09-25T15:36:12.337"
+        ],
+        "55695": [
+          "ADP.2014-09-25T15:37:19.040"
+        ],
+        "55710": [
+          "ADP.2014-09-25T15:34:30.170"
+        ],
+        "55711": [
+          "ADP.2014-09-25T15:35:20.600"
+        ],
+        "55712": [
+          "ADP.2014-09-25T15:33:08.143"
+        ],
+        "55714": [
+          "ADP.2014-09-25T15:36:31.083"
+        ],
+        "55715": [
+          "ADP.2014-09-25T15:33:30.570"
+        ],
+        "55716": [
+          "ADP.2014-09-25T15:37:19.760"
+        ],
+        "55726": [
+          "ADP.2014-09-25T15:34:01.773"
+        ],
+        "55727": [
+          "ADP.2014-09-25T15:35:10.530"
+        ],
+        "55728": [
+          "ADP.2014-09-25T15:33:10.683"
+        ],
+        "55729": [
+          "ADP.2014-09-25T15:34:59.903"
+        ],
+        "55734": [
+          "ADP.2014-09-25T15:33:31.057"
+        ],
+        "55735": [
+          "ADP.2014-09-25T15:36:13.157"
+        ],
+        "55870": [
+          "ADP.2014-09-25T15:35:08.403"
+        ],
+        "55871": [
+          "ADP.2014-09-25T15:33:58.593"
+        ],
+        "55872": [
+          "ADP.2014-09-25T15:35:05.187"
+        ],
+        "55873": [
+          "ADP.2014-09-25T15:37:20.773"
+        ],
+        "55874": [
+          "ADP.2014-09-25T15:36:26.663"
+        ],
+        "55875": [
+          "ADP.2014-09-25T15:37:00.803"
+        ],
+        "55878": [
+          "ADP.2014-09-25T15:34:41.257"
+        ],
+        "55879": [
+          "ADP.2014-09-25T15:33:57.487"
+        ],
+        "55880": [
+          "ADP.2014-09-25T15:33:28.837"
+        ],
+        "55886": [
+          "ADP.2014-09-25T15:35:27.827"
+        ],
+        "55887": [
+          "ADP.2014-09-25T15:36:29.853"
+        ],
+        "55888": [
+          "ADP.2014-09-25T15:34:22.877"
+        ],
+        "55889": [
+          "ADP.2014-09-25T15:35:56.490"
+        ],
+        "55890": [
+          "ADP.2014-09-25T15:33:59.900"
+        ],
+        "55891": [
+          "ADP.2014-09-25T15:32:42.807"
+        ],
+        "55893": [
+          "ADP.2014-09-25T15:34:34.583"
+        ],
+        "55894": [
+          "ADP.2014-09-25T15:34:59.290"
+        ],
+        "55895": [
+          "ADP.2014-09-25T15:32:40.520"
+        ],
+        "55896": [
+          "ADP.2014-09-25T15:36:28.040"
+        ],
+        "55897": [
+          "ADP.2014-09-25T15:34:09.327"
+        ],
+        "55898": [
+          "ADP.2014-09-25T15:33:29.750"
+        ],
+        "55899": [
+          "ADP.2014-09-25T15:32:56.417"
+        ],
+        "55900": [
+          "ADP.2014-09-25T15:35:34.703"
+        ],
+        "55902": [
+          "ADP.2014-09-25T15:33:53.547"
+        ],
+        "55923": [
+          "ADP.2014-09-25T15:32:51.070"
+        ],
+        "55924": [
+          "ADP.2014-09-25T15:34:35.217"
+        ],
+        "55925": [
+          "ADP.2014-09-25T15:37:00.523"
+        ],
+        "55926": [
+          "ADP.2014-09-25T15:34:18.990"
+        ],
+        "55927": [
+          "ADP.2014-09-26T16:52:20.383"
+        ],
+        "55928": [
+          "ADP.2014-09-26T16:52:59.697"
+        ],
+        "55929": [
+          "ADP.2014-09-26T16:51:28.700"
+        ],
+        "55931": [
+          "ADP.2014-09-26T16:51:38.543"
+        ],
+        "55932": [
+          "ADP.2014-09-26T16:50:59.707"
+        ],
+        "55933": [
+          "ADP.2014-09-26T16:51:53.030"
+        ],
+        "55939": [
+          "ADP.2014-09-26T16:51:55.120"
+        ],
+        "55940": [
+          "ADP.2014-09-26T16:54:14.577"
+        ],
+        "55941": [
+          "ADP.2014-09-26T16:51:59.793"
+        ],
+        "55942": [
+          "ADP.2014-09-26T16:53:47.117"
+        ],
+        "55943": [
+          "ADP.2014-09-26T16:53:43.940"
+        ],
+        "55944": [
+          "ADP.2014-09-26T16:52:07.330"
+        ],
+        "55945": [
+          "ADP.2014-09-26T16:51:42.917"
+        ],
+        "55946": [
+          "ADP.2014-09-26T16:53:15.210"
+        ],
+        "55947": [
+          "ADP.2014-09-26T16:52:40.363"
+        ],
+        "55948": [
+          "ADP.2014-09-26T16:53:05.427"
+        ],
+        "55949": [
+          "ADP.2014-09-26T16:52:50.547"
+        ],
+        "55950": [
+          "ADP.2014-09-26T16:51:12.233"
+        ],
+        "55951": [
+          "ADP.2014-09-26T16:53:33.913"
+        ],
+        "55952": [
+          "ADP.2014-09-26T16:51:52.770"
+        ],
+        "55953": [
+          "ADP.2014-09-26T16:51:16.557"
+        ],
+        "55954": [
+          "ADP.2014-09-26T16:53:22.267"
+        ],
+        "55955": [
+          "ADP.2014-09-26T16:51:35.917"
+        ],
+        "55956": [
+          "ADP.2014-09-26T16:52:06.003"
+        ],
+        "55957": [
+          "ADP.2014-09-26T16:53:58.007"
+        ],
+        "55958": [
+          "ADP.2014-09-26T16:51:58.080"
+        ],
+        "55959": [
+          "ADP.2014-09-26T16:52:39.500"
+        ],
+        "55960": [
+          "ADP.2014-09-26T16:52:14.877"
+        ],
+        "55961": [
+          "ADP.2014-09-26T16:52:52.020"
+        ],
+        "55962": [
+          "ADP.2014-09-26T16:51:49.823"
+        ],
+        "55963": [
+          "ADP.2014-09-26T16:52:28.227"
+        ],
+        "55964": [
+          "ADP.2014-09-26T16:51:13.013"
+        ],
+        "55987": [
+          "ADP.2014-09-26T16:52:58.763"
+        ],
+        "55988": [
+          "ADP.2014-09-26T16:51:46.357"
+        ],
+        "55989": [
+          "ADP.2014-09-26T16:51:20.417"
+        ],
+        "55996": [
+          "ADP.2014-09-26T16:51:30.990"
+        ],
+        "55997": [
+          "ADP.2014-09-26T16:53:15.023"
+        ],
+        "55998": [
+          "ADP.2014-09-26T16:51:41.097"
+        ],
+        "55999": [
+          "ADP.2014-09-26T16:51:34.827"
+        ],
+        "56000": [
+          "ADP.2014-09-26T16:52:18.877"
+        ],
+        "56001": [
+          "ADP.2014-09-26T16:51:42.337"
+        ],
+        "56002": [
+          "ADP.2014-09-26T16:51:14.163"
+        ],
+        "56003": [
+          "ADP.2014-09-26T16:51:32.500"
+        ],
+        "56004": [
+          "ADP.2014-09-26T16:51:27.433"
+        ],
+        "56005": [
+          "ADP.2014-09-26T16:52:51.580"
+        ],
+        "56006": [
+          "ADP.2014-09-26T16:51:58.627"
+        ],
+        "56007": [
+          "ADP.2014-09-26T16:51:16.350"
+        ],
+        "56008": [
+          "ADP.2014-09-26T16:52:04.070"
+        ],
+        "56009": [
+          "ADP.2014-09-26T16:51:03.930"
+        ],
+        "56010": [
+          "ADP.2014-09-26T16:52:28.767"
+        ],
+        "56011": [
+          "ADP.2014-09-26T16:52:48.060"
+        ],
+        "56012": [
+          "ADP.2014-09-26T16:51:32.793"
+        ],
+        "56013": [
+          "ADP.2014-09-26T16:51:34.733"
+        ],
+        "56020": [
+          "ADP.2014-09-26T16:51:46.403"
+        ],
+        "56021": [
+          "ADP.2014-09-26T16:52:01.680"
+        ],
+        "56022": [
+          "ADP.2014-09-26T16:52:42.717"
+        ],
+        "56023": [
+          "ADP.2014-09-26T16:53:23.307"
+        ],
+        "56024": [
+          "ADP.2014-09-26T16:52:18.223"
+        ],
+        "56025": [
+          "ADP.2014-09-26T16:51:41.757"
+        ],
+        "56026": [
+          "ADP.2014-09-26T16:51:53.083"
+        ],
+        "56028": [
+          "ADP.2014-09-26T16:53:33.060"
+        ],
+        "56029": [
+          "ADP.2014-09-26T16:51:26.860"
+        ],
+        "56031": [
+          "ADP.2014-09-26T16:53:26.017"
+        ],
+        "56032": [
+          "ADP.2014-09-26T16:51:39.463"
+        ],
+        "56051": [
+          "ADP.2014-09-26T16:53:58.807"
+        ],
+        "56052": [
+          "ADP.2014-09-26T16:51:30.210"
+        ],
+        "56053": [
+          "ADP.2014-09-26T16:53:16.953"
+        ],
+        "56054": [
+          "ADP.2014-09-26T16:51:59.360"
+        ],
+        "56055": [
+          "ADP.2014-09-26T16:52:40.583"
+        ],
+        "56056": [
+          "ADP.2014-09-26T16:51:49.363"
+        ],
+        "56057": [
+          "ADP.2014-09-26T16:53:05.237"
+        ],
+        "56058": [
+          "ADP.2014-09-26T16:55:01.190"
+        ],
+        "56059": [
+          "ADP.2014-09-26T16:51:13.113"
+        ],
+        "56060": [
+          "ADP.2014-09-26T16:51:27.113"
+        ],
+        "56061": [
+          "ADP.2014-09-26T16:52:14.057"
+        ],
+        "56062": [
+          "ADP.2014-09-26T16:55:11.393"
+        ],
+        "56077": [
+          "ADP.2014-09-26T16:53:54.040"
+        ],
+        "56078": [
+          "ADP.2014-09-26T16:51:59.633"
+        ],
+        "56080": [
+          "ADP.2014-09-26T16:53:37.617"
+        ],
+        "56081": [
+          "ADP.2014-09-26T16:53:54.760"
+        ],
+        "56083": [
+          "ADP.2014-09-26T16:54:33.943"
+        ],
+        "56084": [
+          "ADP.2014-09-26T16:54:08.607"
+        ],
+        "56087": [
+          "ADP.2014-09-26T16:51:45.800"
+        ],
+        "56088": [
+          "ADP.2014-09-26T16:54:55.340"
+        ],
+        "56089": [
+          "ADP.2014-09-26T16:51:44.127"
+        ],
+        "56091": [
+          "ADP.2014-09-26T16:54:58.767"
+        ],
+        "56092": [
+          "ADP.2014-09-26T16:54:41.920"
+        ],
+        "56093": [
+          "ADP.2014-09-26T16:54:29.213"
+        ],
+        "56097": [
+          "ADP.2014-09-26T16:54:15.550"
+        ],
+        "56098": [
+          "ADP.2014-09-26T16:54:33.537"
+        ],
+        "56099": [
+          "ADP.2014-09-26T16:51:20.477"
+        ],
+        "56100": [
+          "ADP.2014-09-26T16:51:03.157"
+        ],
+        "56101": [
+          "ADP.2014-09-26T16:52:47.107"
+        ],
+        "56282": [
+          "ADP.2014-09-26T16:53:21.193"
+        ],
+        "56283": [
+          "ADP.2014-09-26T16:54:51.287"
+        ],
+        "56284": [
+          "ADP.2014-09-26T16:53:29.213"
+        ],
+        "56285": [
+          "ADP.2014-09-26T16:51:57.520"
+        ],
+        "56286": [
+          "ADP.2014-09-26T16:52:46.743"
+        ],
+        "56287": [
+          "ADP.2014-09-26T16:51:25.033"
+        ],
+        "56288": [
+          "ADP.2014-09-26T16:53:13.627"
+        ],
+        "56289": [
+          "ADP.2014-09-26T16:53:26.383"
+        ],
+        "56290": [
+          "ADP.2014-09-26T16:53:20.280"
+        ],
+        "56291": [
+          "ADP.2014-09-26T16:52:19.363"
+        ],
+        "56292": [
+          "ADP.2014-09-26T16:53:03.190"
+        ],
+        "56304": [
+          "ADP.2014-10-06T10:04:21.050"
+        ],
+        "56306": [
+          "ADP.2014-10-06T10:03:50.983"
+        ],
+        "56307": [
+          "ADP.2014-10-06T10:05:05.953"
+        ],
+        "56308": [
+          "ADP.2014-10-06T10:07:04.817"
+        ],
+        "56309": [
+          "ADP.2014-10-06T10:06:30.373"
+        ],
+        "56310": [
+          "ADP.2014-10-06T10:03:52.210"
+        ],
+        "56311": [
+          "ADP.2014-10-06T10:06:13.787"
+        ],
+        "56312": [
+          "ADP.2014-10-06T10:07:56.373"
+        ],
+        "56314": [
+          "ADP.2014-10-06T10:07:30.503"
+        ],
+        "56315": [
+          "ADP.2014-10-06T10:07:27.827"
+        ],
+        "56317": [
+          "ADP.2014-10-06T10:05:28.827"
+        ],
+        "56318": [
+          "ADP.2014-10-06T10:04:04.043"
+        ],
+        "56319": [
+          "ADP.2014-10-06T10:05:10.177"
+        ],
+        "56320": [
+          "ADP.2014-10-06T10:03:44.800"
+        ],
+        "56321": [
+          "ADP.2014-10-06T10:05:39.660"
+        ],
+        "56322": [
+          "ADP.2014-10-06T10:05:30.600"
+        ],
+        "56324": [
+          "ADP.2014-10-06T10:03:54.237"
+        ],
+        "56325": [
+          "ADP.2014-10-06T10:04:05.237"
+        ],
+        "56326": [
+          "ADP.2014-10-06T10:04:51.070"
+        ],
+        "56329": [
+          "ADP.2014-10-06T10:05:57.373"
+        ],
+        "56330": [
+          "ADP.2014-10-06T10:05:58.463"
+        ],
+        "56331": [
+          "ADP.2014-10-06T10:04:17.703"
+        ],
+        "56332": [
+          "ADP.2014-10-06T10:03:54.697"
+        ],
+        "56333": [
+          "ADP.2014-10-06T10:06:48.223"
+        ],
+        "56334": [
+          "ADP.2014-10-06T10:04:22.433"
+        ],
+        "56335": [
+          "ADP.2014-10-06T10:04:52.090"
+        ],
+        "56336": [
+          "ADP.2014-10-06T10:04:50.197"
+        ],
+        "56353": [
+          "ADP.2014-10-06T10:05:19.850"
+        ],
+        "56354": [
+          "ADP.2014-10-06T10:04:18.890"
+        ],
+        "56355": [
+          "ADP.2014-10-06T10:04:16.493"
+        ],
+        "56356": [
+          "ADP.2014-10-06T10:05:49.467"
+        ],
+        "56357": [
+          "ADP.2014-10-06T10:06:31.507"
+        ],
+        "56360": [
+          "ADP.2014-10-06T10:05:00.683"
+        ],
+        "56361": [
+          "ADP.2014-10-06T10:04:48.447"
+        ],
+        "56362": [
+          "ADP.2014-10-06T10:04:20.483"
+        ],
+        "56363": [
+          "ADP.2014-10-06T10:03:51.110"
+        ],
+        "56364": [
+          "ADP.2014-10-06T10:06:38.180"
+        ],
+        "56365": [
+          "ADP.2014-10-06T10:05:05.927"
+        ],
+        "56366": [
+          "ADP.2014-10-06T10:04:54.993"
+        ],
+        "56367": [
+          "ADP.2014-10-06T10:04:23.093"
+        ],
+        "56368": [
+          "ADP.2014-10-06T10:04:33.073"
+        ],
+        "56369": [
+          "ADP.2014-10-06T10:04:03.147"
+        ],
+        "56370": [
+          "ADP.2014-10-06T10:05:14.930"
+        ],
+        "56371": [
+          "ADP.2014-10-06T10:04:37.317"
+        ],
+        "56372": [
+          "ADP.2014-10-06T10:05:01.650"
+        ],
+        "56373": [
+          "ADP.2014-10-06T10:04:23.467"
+        ],
+        "56374": [
+          "ADP.2014-10-06T10:04:37.950"
+        ],
+        "56384": [
+          "ADP.2014-10-06T10:06:21.193"
+        ],
+        "56385": [
+          "ADP.2014-10-06T10:04:06.960"
+        ],
+        "56387": [
+          "ADP.2014-10-06T10:04:49.473"
+        ],
+        "56390": [
+          "ADP.2014-10-06T10:04:18.263"
+        ],
+        "56391": [
+          "ADP.2014-10-06T10:08:01.580"
+        ],
+        "56393": [
+          "ADP.2014-10-06T10:05:55.640"
+        ],
+        "56400": [
+          "ADP.2014-10-06T10:07:01.357"
+        ],
+        "56401": [
+          "ADP.2014-10-06T10:05:12.303"
+        ],
+        "56402": [
+          "ADP.2014-10-06T10:05:23.847"
+        ],
+        "56403": [
+          "ADP.2014-10-06T10:04:52.477"
+        ],
+        "56433": [
+          "ADP.2014-10-06T10:05:22.010"
+        ],
+        "56451": [
+          "ADP.2014-10-06T10:05:45.743"
+        ],
+        "56452": [
+          "ADP.2014-10-06T10:06:33.960"
+        ],
+        "56457": [
+          "ADP.2014-10-06T10:06:14.287"
+        ],
+        "56467": [
+          "ADP.2014-10-06T10:06:25.487"
+        ],
+        "56468": [
+          "ADP.2014-10-06T10:03:43.153"
+        ],
+        "56473": [
+          "ADP.2014-10-06T10:03:51.390"
+        ],
+        "56477": [
+          "ADP.2014-10-06T10:06:47.890"
+        ],
+        "56673": [
+          "ADP.2014-10-07T08:33:45.090"
+        ],
+        "56674": [
+          "ADP.2014-10-07T08:35:47.053"
+        ],
+        "56675": [
+          "ADP.2014-10-07T08:34:31.643"
+        ],
+        "56677": [
+          "ADP.2014-10-07T08:34:32.233"
+        ],
+        "56678": [
+          "ADP.2014-10-07T08:34:39.077"
+        ],
+        "56679": [
+          "ADP.2014-10-07T08:34:39.217"
+        ],
+        "56680": [
+          "ADP.2014-10-07T08:33:50.167"
+        ],
+        "56681": [
+          "ADP.2014-10-07T08:35:41.607"
+        ],
+        "56685": [
+          "ADP.2014-10-07T08:35:03.610"
+        ],
+        "56686": [
+          "ADP.2014-10-07T08:34:13.427"
+        ],
+        "56687": [
+          "ADP.2014-10-07T08:34:19.527"
+        ],
+        "56688": [
+          "ADP.2014-10-07T08:34:37.707"
+        ],
+        "56689": [
+          "ADP.2014-10-07T08:34:16.027"
+        ],
+        "56690": [
+          "ADP.2014-10-07T08:34:45.500"
+        ],
+        "56691": [
+          "ADP.2014-10-07T08:34:47.900"
+        ],
+        "56692": [
+          "ADP.2014-10-07T08:34:58.990"
+        ],
+        "56693": [
+          "ADP.2014-10-07T08:35:11.093"
+        ],
+        "56694": [
+          "ADP.2014-10-07T08:34:30.127"
+        ],
+        "56695": [
+          "ADP.2014-10-07T08:35:24.390"
+        ],
+        "56696": [
+          "ADP.2014-10-07T08:34:32.090"
+        ],
+        "56697": [
+          "ADP.2014-10-07T08:34:52.603"
+        ],
+        "56712": [
+          "ADP.2014-10-07T08:33:57.757"
+        ],
+        "56713": [
+          "ADP.2014-10-07T08:34:09.297"
+        ],
+        "56714": [
+          "ADP.2014-10-07T08:33:45.810"
+        ],
+        "56715": [
+          "ADP.2014-10-07T08:35:22.487"
+        ],
+        "56716": [
+          "ADP.2014-10-07T08:35:22.340"
+        ],
+        "56717": [
+          "ADP.2014-10-07T08:34:01.340"
+        ],
+        "56718": [
+          "ADP.2014-10-07T08:34:02.413"
+        ],
+        "56719": [
+          "ADP.2014-10-07T08:34:11.300"
+        ],
+        "56720": [
+          "ADP.2014-10-07T08:33:48.660"
+        ],
+        "56721": [
+          "ADP.2014-10-07T08:34:49.453"
+        ],
+        "56722": [
+          "ADP.2014-10-07T08:34:45.607"
+        ],
+        "56723": [
+          "ADP.2014-10-07T08:34:16.947"
+        ],
+        "56724": [
+          "ADP.2014-10-07T08:34:23.197"
+        ],
+        "56725": [
+          "ADP.2014-10-07T08:34:26.803"
+        ],
+        "56726": [
+          "ADP.2014-10-07T08:33:39.983"
+        ],
+        "56727": [
+          "ADP.2014-10-07T08:33:38.620"
+        ],
+        "56728": [
+          "ADP.2014-10-07T08:34:32.580"
+        ],
+        "56729": [
+          "ADP.2014-10-07T08:33:56.267"
+        ],
+        "56730": [
+          "ADP.2014-10-07T08:35:43.587"
+        ],
+        "56732": [
+          "ADP.2014-10-07T08:34:16.280"
+        ],
+        "56738": [
+          "ADP.2014-10-07T08:34:05.937"
+        ],
+        "56739": [
+          "ADP.2014-10-07T08:33:56.173"
+        ],
+        "56740": [
+          "ADP.2014-10-07T08:34:57.270"
+        ],
+        "56741": [
+          "ADP.2014-10-07T08:33:57.850"
+        ],
+        "56742": [
+          "ADP.2014-10-07T08:34:47.140"
+        ],
+        "56744": [
+          "ADP.2014-10-07T08:34:23.870"
+        ],
+        "56745": [
+          "ADP.2014-10-07T08:35:08.973"
+        ],
+        "56746": [
+          "ADP.2014-10-07T08:34:49.100"
+        ],
+        "56747": [
+          "ADP.2014-10-07T08:35:01.457"
+        ],
+        "56748": [
+          "ADP.2014-10-07T08:33:50.860"
+        ],
+        "56749": [
+          "ADP.2014-10-07T08:34:31.420"
+        ],
+        "56750": [
+          "ADP.2014-10-07T08:34:41.010"
+        ],
+        "56751": [
+          "ADP.2014-10-07T08:34:19.660"
+        ],
+        "56752": [
+          "ADP.2014-10-07T08:34:18.173"
+        ],
+        "56753": [
+          "ADP.2014-10-07T08:35:09.393"
+        ],
+        "56754": [
+          "ADP.2014-10-07T08:35:34.230"
+        ],
+        "56755": [
+          "ADP.2014-10-07T08:35:19.250"
+        ],
+        "56756": [
+          "ADP.2014-10-07T08:34:27.370"
+        ],
+        "56757": [
+          "ADP.2014-10-07T08:33:40.783"
+        ],
+        "56758": [
+          "ADP.2014-10-07T08:33:56.600"
+        ],
+        "56759": [
+          "ADP.2014-10-07T08:34:11.673"
+        ],
+        "56760": [
+          "ADP.2014-10-07T08:33:50.453"
+        ],
+        "56764": [
+          "ADP.2014-10-07T08:34:08.207"
+        ],
+        "56765": [
+          "ADP.2014-10-07T08:34:40.690"
+        ],
+        "56766": [
+          "ADP.2014-10-07T08:33:56.910"
+        ],
+        "56767": [
+          "ADP.2014-10-07T08:34:34.203"
+        ],
+        "56768": [
+          "ADP.2014-10-07T08:34:28.050"
+        ],
+        "56779": [
+          "ADP.2014-10-07T08:34:44.517"
+        ],
+        "56780": [
+          "ADP.2014-10-07T08:35:44.520"
+        ],
+        "56781": [
+          "ADP.2014-10-07T08:34:32.553"
+        ],
+        "56782": [
+          "ADP.2014-10-07T08:34:12.747"
+        ],
+        "56783": [
+          "ADP.2014-10-07T08:34:26.137"
+        ],
+        "56784": [
+          "ADP.2014-10-07T08:35:22.960"
+        ],
+        "56785": [
+          "ADP.2014-10-07T08:34:42.437"
+        ],
+        "56786": [
+          "ADP.2014-10-07T08:35:27.047"
+        ],
+        "56802": [
+          "ADP.2014-10-07T08:34:47.673"
+        ],
+        "56803": [
+          "ADP.2014-10-07T08:33:43.970"
+        ],
+        "56804": [
+          "ADP.2014-10-07T08:34:45.387"
+        ],
+        "56805": [
+          "ADP.2014-10-07T08:34:45.160"
+        ],
+        "57018": [
+          "ADP.2014-12-27T22:55:21.920"
+        ],
+        "57019": [
+          "ADP.2014-12-28T22:55:26.347"
+        ],
+        "57020": [
+          "ADP.2014-12-29T22:55:28.103"
+        ],
+        "57021": [
+          "ADP.2014-12-30T22:55:26.943"
+        ],
+        "57022": [
+          "ADP.2014-12-31T22:55:34.023"
+        ],
+        "57032": [
+          "ADP.2015-01-10T22:55:25.593"
+        ],
+        "57033": [
+          "ADP.2015-01-11T22:55:22.557"
+        ],
+        "57034": [
+          "ADP.2015-01-12T22:55:28.587"
+        ],
+        "57035": [
+          "ADP.2015-01-13T22:55:24.497"
+        ],
+        "57036": [
+          "ADP.2015-01-14T22:55:26.663"
+        ],
+        "57037": [
+          "ADP.2015-01-15T22:55:23.250"
+        ],
+        "57038": [
+          "ADP.2015-01-16T22:55:31.800"
+        ],
+        "57039": [
+          "ADP.2015-01-17T22:55:26.807"
+        ],
+        "57044": [
+          "ADP.2015-01-22T22:55:22.330"
+        ],
+        "57045": [
+          "ADP.2015-01-23T22:55:24.643"
+        ],
+        "57046": [
+          "ADP.2015-01-24T22:55:22.713"
+        ],
+        "57047": [
+          "ADP.2015-01-25T22:55:26.680"
+        ],
+        "57048": [
+          "ADP.2015-01-26T22:55:24.607"
+        ],
+        "57049": [
+          "ADP.2015-01-27T22:55:23.763"
+        ],
+        "57050": [
+          "ADP.2015-01-30T13:58:06.783"
+        ],
+        "57051": [
+          "ADP.2015-01-30T13:41:18.617"
+        ],
+        "57052": [
+          "ADP.2015-01-31T00:55:22.007"
+        ],
+        "57053": [
+          "ADP.2015-02-01T00:55:23.957"
+        ],
+        "57054": [
+          "ADP.2015-02-02T00:55:22.960"
+        ],
+        "57055": [
+          "ADP.2015-02-03T00:55:23.273"
+        ],
+        "57056": [
+          "ADP.2015-02-04T00:55:23.217"
+        ],
+        "57057": [
+          "ADP.2015-02-05T00:55:35.767"
+        ],
+        "57058": [
+          "ADP.2015-02-06T00:55:27.737"
+        ],
+        "57061": [
+          "ADP.2015-02-09T00:55:28.923"
+        ],
+        "57062": [
+          "ADP.2015-02-10T00:55:34.580"
+        ],
+        "57063": [
+          "ADP.2015-02-11T00:55:24.383"
+        ],
+        "57064": [
+          "ADP.2015-02-12T00:55:39.213"
+        ],
+        "57065": [
+          "ADP.2015-02-13T00:55:33.513"
+        ],
+        "57066": [
+          "ADP.2015-02-14T00:55:33.050"
+        ],
+        "57076": [
+          "ADP.2015-02-23T23:55:27.683"
+        ],
+        "57077": [
+          "ADP.2015-02-24T23:55:28.687"
+        ],
+        "57078": [
+          "ADP.2015-02-25T23:55:26.547"
+        ],
+        "57079": [
+          "ADP.2015-02-26T23:55:27.840"
+        ],
+        "57080": [
+          "ADP.2015-02-27T23:55:32.740"
+        ],
+        "57082": [
+          "ADP.2015-03-01T23:55:26.810"
+        ],
+        "57100": [
+          "ADP.2015-03-19T23:55:26.473"
+        ],
+        "57104": [
+          "ADP.2015-03-24T08:20:46.270"
+        ],
+        "57114": [
+          "ADP.2015-04-15T08:03:53.643"
+        ],
+        "57115": [
+          "ADP.2015-04-15T08:03:53.090"
+        ],
+        "57116": [
+          "ADP.2015-04-15T08:03:52.503"
+        ],
+        "57117": [
+          "ADP.2015-04-15T08:03:55.530"
+        ],
+        "57135": [
+          "ADP.2015-04-27T08:05:48.383"
+        ],
+        "57137": [
+          "ADP.2015-04-25T23:55:34.943"
+        ],
+        "57139": [
+          "ADP.2015-04-28T07:26:57.827"
+        ],
+        "57140": [
+          "ADP.2015-04-30T06:11:41.717"
+        ],
+        "57142": [
+          "ADP.2015-05-04T08:01:28.980"
+        ],
+        "57143": [
+          "ADP.2015-05-04T08:01:28.707"
+        ],
+        "57144": [
+          "ADP.2015-05-02T23:55:33.763"
+        ],
+        "57146": [
+          "ADP.2015-05-05T14:37:08.030"
+        ],
+        "57148": [
+          "ADP.2015-05-06T23:55:28.733"
+        ],
+        "57157": [
+          "ADP.2015-05-15T23:55:36.950"
+        ],
+        "57158": [
+          "ADP.2015-05-16T23:55:39.267"
+        ]
+      },
+      "offline_check_seconds": 0.0075501250103116035,
+      "qualifying_nights": 526,
+      "receipt_sha256": "f46c1cd27d834c96cb96c7f3a427d62be4935fea6e91af18023009b4c2a18e48",
+      "request_seconds": 3.786246833013138,
+      "rows": 1055,
+      "started_at": "2026-12-07T06:58:15.107357+00:00",
+      "verdict": "usable"
+    },
+    {
+      "baseline_days": 4109,
+      "case_id": "N04",
+      "e2e_seconds": 2.673193541006185,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {
+        "53035": [
+          "ADP.2014-10-01T10:23:12.373"
+        ],
+        "53038": [
+          "ADP.2014-10-01T10:19:19.353"
+        ],
+        "53049": [
+          "ADP.2014-10-01T10:20:52.463"
+        ],
+        "53058": [
+          "ADP.2014-10-01T10:23:03.270"
+        ],
+        "53064": [
+          "ADP.2014-10-01T10:20:02.640"
+        ],
+        "53066": [
+          "ADP.2014-10-01T10:19:43.530"
+        ],
+        "53146": [
+          "ADP.2014-10-01T10:22:41.550"
+        ],
+        "53149": [
+          "ADP.2014-10-01T10:22:53.927"
+        ],
+        "53150": [
+          "ADP.2014-10-01T10:19:28.570"
+        ],
+        "53153": [
+          "ADP.2014-10-01T10:22:02.863"
+        ],
+        "53154": [
+          "ADP.2014-10-01T10:23:38.537"
+        ],
+        "53156": [
+          "ADP.2014-10-01T10:20:20.820"
+        ],
+        "53157": [
+          "ADP.2014-10-01T10:20:48.083"
+        ],
+        "53158": [
+          "ADP.2014-10-01T10:20:02.253"
+        ],
+        "53308": [
+          "ADP.2014-10-01T10:20:28.543"
+        ],
+        "53309": [
+          "ADP.2014-10-01T10:19:43.963"
+        ],
+        "53310": [
+          "ADP.2014-10-01T10:19:17.540"
+        ],
+        "53315": [
+          "ADP.2014-10-01T10:21:11.017"
+        ],
+        "53336": [
+          "ADP.2014-10-01T10:20:33.397"
+        ],
+        "53338": [
+          "ADP.2014-10-01T10:19:28.057"
+        ],
+        "53339": [
+          "ADP.2014-10-01T10:19:33.333"
+        ],
+        "53340": [
+          "ADP.2014-10-01T10:19:59.003"
+        ],
+        "53341": [
+          "ADP.2014-10-01T10:21:14.193"
+        ],
+        "53366": [
+          "ADP.2014-10-01T10:19:14.777"
+        ],
+        "53400": [
+          "ADP.2014-10-02T09:59:31.390"
+        ],
+        "53401": [
+          "ADP.2014-10-02T10:01:34.610"
+        ],
+        "53402": [
+          "ADP.2014-10-02T10:00:19.373"
+        ],
+        "53403": [
+          "ADP.2014-10-02T10:00:14.710"
+        ],
+        "53404": [
+          "ADP.2014-10-02T09:59:56.153"
+        ],
+        "53405": [
+          "ADP.2014-10-02T09:59:28.143"
+        ],
+        "53406": [
+          "ADP.2014-10-02T10:01:09.077"
+        ],
+        "53407": [
+          "ADP.2014-10-02T09:59:44.570"
+        ],
+        "53408": [
+          "ADP.2014-10-02T10:02:03.740"
+        ],
+        "53409": [
+          "ADP.2014-10-02T10:02:15.570"
+        ],
+        "53410": [
+          "ADP.2014-10-02T10:00:02.460"
+        ],
+        "53411": [
+          "ADP.2014-10-02T10:01:14.937"
+        ],
+        "53412": [
+          "ADP.2014-10-02T09:59:55.427"
+        ],
+        "53466": [
+          "ADP.2014-10-02T10:00:05.923"
+        ],
+        "53467": [
+          "ADP.2014-10-02T09:59:59.700"
+        ],
+        "53490": [
+          "ADP.2014-10-02T10:02:25.873"
+        ],
+        "53669": [
+          "ADP.2014-10-02T09:59:54.320"
+        ],
+        "53670": [
+          "ADP.2014-10-02T09:59:30.287"
+        ],
+        "53671": [
+          "ADP.2014-10-02T10:01:39.400"
+        ],
+        "53672": [
+          "ADP.2014-10-02T10:00:00.387"
+        ],
+        "53674": [
+          "ADP.2014-10-02T09:59:44.537"
+        ],
+        "53675": [
+          "ADP.2014-10-02T09:59:35.473"
+        ],
+        "53692": [
+          "ADP.2014-10-02T10:01:33.097"
+        ],
+        "53693": [
+          "ADP.2014-10-02T10:00:24.150"
+        ],
+        "53694": [
+          "ADP.2014-10-02T10:00:48.933"
+        ],
+        "53695": [
+          "ADP.2014-10-02T10:00:11.367"
+        ],
+        "53696": [
+          "ADP.2014-10-02T10:00:56.150"
+        ],
+        "53697": [
+          "ADP.2014-10-02T10:01:05.130"
+        ],
+        "53698": [
+          "ADP.2014-10-02T09:59:29.900"
+        ],
+        "53699": [
+          "ADP.2014-10-02T10:00:29.100"
+        ],
+        "53700": [
+          "ADP.2014-10-02T10:02:29.273"
+        ],
+        "53724": [
+          "ADP.2014-10-02T09:59:30.457"
+        ],
+        "53725": [
+          "ADP.2014-10-02T10:00:01.753"
+        ],
+        "53726": [
+          "ADP.2014-10-02T10:00:32.500"
+        ],
+        "53727": [
+          "ADP.2014-10-02T09:59:34.067"
+        ],
+        "53728": [
+          "ADP.2014-10-02T10:00:42.960"
+        ],
+        "53729": [
+          "ADP.2014-10-02T09:59:34.120"
+        ],
+        "53757": [
+          "ADP.2014-09-16T11:05:04.490"
+        ],
+        "53758": [
+          "ADP.2014-09-16T11:04:40.153"
+        ],
+        "53759": [
+          "ADP.2014-09-16T11:03:41.610"
+        ],
+        "53760": [
+          "ADP.2014-09-16T11:05:02.387"
+        ],
+        "53761": [
+          "ADP.2014-09-16T11:03:53.590"
+        ],
+        "53762": [
+          "ADP.2014-09-16T11:04:51.673"
+        ],
+        "53763": [
+          "ADP.2014-09-16T11:03:58.927"
+        ],
+        "53764": [
+          "ADP.2014-09-16T11:05:02.107"
+        ],
+        "53765": [
+          "ADP.2014-09-16T11:05:33.600"
+        ],
+        "53782": [
+          "ADP.2014-09-16T11:06:08.937"
+        ],
+        "53783": [
+          "ADP.2014-09-16T11:04:30.983"
+        ],
+        "53784": [
+          "ADP.2014-09-16T11:05:13.103"
+        ],
+        "53785": [
+          "ADP.2014-09-16T11:05:41.687"
+        ],
+        "53786": [
+          "ADP.2014-09-16T11:06:58.050"
+        ],
+        "53787": [
+          "ADP.2014-09-16T11:03:31.927"
+        ],
+        "53788": [
+          "ADP.2014-09-16T11:04:57.247"
+        ],
+        "53789": [
+          "ADP.2014-09-16T11:03:56.500"
+        ],
+        "53790": [
+          "ADP.2014-09-16T11:04:51.120"
+        ],
+        "53809": [
+          "ADP.2014-09-16T11:04:45.270"
+        ],
+        "53810": [
+          "ADP.2014-09-16T11:06:15.257"
+        ],
+        "53811": [
+          "ADP.2014-09-16T11:05:01.240"
+        ],
+        "53812": [
+          "ADP.2014-09-16T11:04:10.487"
+        ],
+        "53813": [
+          "ADP.2014-09-16T11:03:54.277"
+        ],
+        "53814": [
+          "ADP.2014-09-16T11:05:22.333"
+        ],
+        "53815": [
+          "ADP.2014-09-16T11:05:40.307"
+        ],
+        "53816": [
+          "ADP.2014-09-16T11:07:30.023"
+        ],
+        "53817": [
+          "ADP.2014-09-16T11:04:11.727"
+        ],
+        "53829": [
+          "ADP.2014-09-16T11:03:36.400"
+        ],
+        "53830": [
+          "ADP.2014-09-16T11:06:12.497"
+        ],
+        "53831": [
+          "ADP.2014-09-16T11:04:39.357"
+        ],
+        "53832": [
+          "ADP.2014-09-16T11:03:49.067"
+        ],
+        "53833": [
+          "ADP.2014-09-16T11:05:15.790"
+        ],
+        "53834": [
+          "ADP.2014-09-16T11:06:40.607"
+        ],
+        "53835": [
+          "ADP.2014-09-16T11:03:56.727"
+        ],
+        "53836": [
+          "ADP.2014-09-16T11:06:41.510"
+        ],
+        "53861": [
+          "ADP.2014-09-16T11:03:31.187"
+        ],
+        "53863": [
+          "ADP.2014-09-16T11:04:42.247"
+        ],
+        "53864": [
+          "ADP.2014-09-16T11:04:28.243"
+        ],
+        "53865": [
+          "ADP.2014-09-16T11:03:53.067"
+        ],
+        "53867": [
+          "ADP.2014-09-16T11:04:31.913"
+        ],
+        "53868": [
+          "ADP.2014-09-16T11:05:04.343"
+        ],
+        "53869": [
+          "ADP.2014-09-16T11:03:33.163"
+        ],
+        "53871": [
+          "ADP.2014-09-16T11:04:51.220"
+        ],
+        "53887": [
+          "ADP.2014-09-16T11:04:34.083"
+        ],
+        "54075": [
+          "ADP.2014-09-16T11:03:36.347"
+        ],
+        "54078": [
+          "ADP.2014-09-16T11:04:51.660"
+        ],
+        "54082": [
+          "ADP.2014-09-16T11:04:11.980"
+        ],
+        "54114": [
+          "ADP.2014-09-17T11:20:48.180"
+        ],
+        "54117": [
+          "ADP.2014-09-17T11:20:59.617"
+        ],
+        "54120": [
+          "ADP.2014-09-17T11:19:54.983"
+        ],
+        "54122": [
+          "ADP.2014-09-17T11:21:47.357"
+        ],
+        "54136": [
+          "ADP.2014-09-17T11:20:33.790"
+        ],
+        "54142": [
+          "ADP.2014-09-17T11:20:20.207"
+        ],
+        "54166": [
+          "ADP.2014-09-17T11:23:24.797"
+        ],
+        "54168": [
+          "ADP.2014-09-17T11:22:54.150"
+        ],
+        "54170": [
+          "ADP.2014-09-17T11:20:29.337"
+        ],
+        "54172": [
+          "ADP.2014-09-17T11:22:07.703"
+        ],
+        "54174": [
+          "ADP.2014-09-17T11:20:18.560"
+        ],
+        "54194": [
+          "ADP.2014-09-17T11:21:45.613"
+        ],
+        "54197": [
+          "ADP.2014-09-17T11:22:16.193"
+        ],
+        "54199": [
+          "ADP.2014-09-17T11:20:35.707"
+        ],
+        "54202": [
+          "ADP.2014-09-17T11:20:17.927"
+        ],
+        "54225": [
+          "ADP.2014-09-17T11:19:51.320"
+        ],
+        "54228": [
+          "ADP.2014-09-17T11:21:18.240"
+        ],
+        "54232": [
+          "ADP.2014-09-17T11:20:22.613"
+        ],
+        "54234": [
+          "ADP.2014-09-17T11:23:03.917"
+        ],
+        "54419": [
+          "ADP.2014-09-17T11:20:15.633"
+        ],
+        "54420": [
+          "ADP.2014-09-17T11:21:08.673"
+        ],
+        "54421": [
+          "ADP.2014-09-17T11:22:19.803"
+        ],
+        "54422": [
+          "ADP.2014-09-17T11:20:04.743"
+        ],
+        "54423": [
+          "ADP.2014-09-17T11:20:23.683"
+        ],
+        "54424": [
+          "ADP.2014-09-17T11:21:16.170"
+        ],
+        "54425": [
+          "ADP.2014-09-17T11:20:59.990"
+        ],
+        "54426": [
+          "ADP.2014-09-17T11:21:17.780"
+        ],
+        "54427": [
+          "ADP.2014-09-17T11:20:34.727"
+        ],
+        "54428": [
+          "ADP.2014-09-17T11:23:49.427"
+        ],
+        "54429": [
+          "ADP.2014-09-17T11:20:12.893"
+        ],
+        "54446": [
+          "ADP.2014-09-17T11:19:47.327"
+        ],
+        "54448": [
+          "ADP.2014-09-17T11:20:34.077"
+        ],
+        "54450": [
+          "ADP.2014-09-17T11:20:45.023"
+        ],
+        "54453": [
+          "ADP.2014-09-17T11:22:23.477"
+        ],
+        "54479": [
+          "ADP.2014-09-18T12:11:44.030"
+        ],
+        "54481": [
+          "ADP.2014-09-18T12:10:36.730"
+        ],
+        "54483": [
+          "ADP.2014-09-18T12:13:05.167"
+        ],
+        "54524": [
+          "ADP.2014-09-18T12:13:54.043"
+        ],
+        "54551": [
+          "ADP.2014-09-18T12:11:54.957"
+        ],
+        "54552": [
+          "ADP.2014-09-18T12:11:08.397"
+        ],
+        "54553": [
+          "ADP.2014-09-18T12:12:28.427"
+        ],
+        "54932": [
+          "ADP.2014-09-23T11:02:11.243"
+        ],
+        "54934": [
+          "ADP.2014-09-23T11:01:41.210"
+        ],
+        "54937": [
+          "ADP.2014-09-23T11:02:10.290"
+        ],
+        "54939": [
+          "ADP.2014-09-23T11:01:54.583"
+        ],
+        "54946": [
+          "ADP.2014-09-23T11:05:46.583"
+        ],
+        "54947": [
+          "ADP.2014-09-23T11:02:12.343"
+        ],
+        "54948": [
+          "ADP.2014-09-23T11:06:08.400"
+        ],
+        "54949": [
+          "ADP.2014-09-23T11:02:20.267"
+        ],
+        "54950": [
+          "ADP.2014-09-23T11:00:54.477"
+        ],
+        "54951": [
+          "ADP.2014-09-23T11:02:13.653"
+        ],
+        "54952": [
+          "ADP.2014-09-23T11:01:02.140"
+        ],
+        "54953": [
+          "ADP.2014-09-23T11:02:36.177"
+        ],
+        "54954": [
+          "ADP.2014-09-23T11:03:10.320"
+        ],
+        "54955": [
+          "ADP.2014-09-23T11:02:26.367"
+        ],
+        "54956": [
+          "ADP.2014-09-23T11:02:17.503"
+        ],
+        "54959": [
+          "ADP.2014-09-23T11:02:45.333"
+        ],
+        "54987": [
+          "ADP.2014-09-23T11:00:55.290"
+        ],
+        "54988": [
+          "ADP.2014-09-23T11:03:04.857"
+        ],
+        "54989": [
+          "ADP.2014-09-23T11:01:52.453"
+        ],
+        "54991": [
+          "ADP.2014-09-23T11:03:31.127"
+        ],
+        "55111": [
+          "ADP.2014-09-23T11:01:23.157"
+        ],
+        "55115": [
+          "ADP.2014-09-23T11:01:24.257"
+        ],
+        "55121": [
+          "ADP.2014-09-23T11:02:16.737"
+        ],
+        "55124": [
+          "ADP.2014-09-23T11:02:47.237"
+        ],
+        "55126": [
+          "ADP.2014-09-23T11:00:47.923"
+        ],
+        "55129": [
+          "ADP.2014-09-23T11:00:36.703"
+        ],
+        "55133": [
+          "ADP.2014-09-23T11:02:04.083"
+        ],
+        "55135": [
+          "ADP.2014-09-23T11:02:47.593"
+        ],
+        "55138": [
+          "ADP.2014-09-23T11:02:22.283"
+        ],
+        "55140": [
+          "ADP.2014-09-23T11:02:16.043"
+        ],
+        "55143": [
+          "ADP.2014-09-23T11:02:24.953"
+        ],
+        "55223": [
+          "ADP.2014-09-24T09:42:08.127"
+        ],
+        "55225": [
+          "ADP.2014-09-24T09:42:26.653"
+        ],
+        "55241": [
+          "ADP.2014-09-24T09:42:00.647"
+        ],
+        "55243": [
+          "ADP.2014-09-24T09:41:33.480"
+        ],
+        "55244": [
+          "ADP.2014-09-24T09:42:18.350"
+        ],
+        "55246": [
+          "ADP.2014-09-24T09:42:00.713"
+        ],
+        "55486": [
+          "ADP.2014-09-24T09:42:08.507"
+        ],
+        "55489": [
+          "ADP.2014-09-24T09:41:29.190"
+        ],
+        "55524": [
+          "ADP.2014-09-24T09:41:45.090"
+        ],
+        "55578": [
+          "ADP.2014-09-25T15:32:45.733"
+        ],
+        "55586": [
+          "ADP.2014-09-25T15:35:53.623"
+        ],
+        "55612": [
+          "ADP.2014-09-25T15:34:25.730"
+        ],
+        "55626": [
+          "ADP.2014-09-25T15:34:37.177"
+        ],
+        "55629": [
+          "ADP.2014-09-25T15:33:50.573"
+        ],
+        "55633": [
+          "ADP.2014-09-25T15:33:17.923"
+        ],
+        "55652": [
+          "ADP.2014-09-25T15:34:47.357"
+        ],
+        "55662": [
+          "ADP.2014-09-25T15:33:58.200"
+        ],
+        "55681": [
+          "ADP.2014-09-25T15:33:15.470"
+        ],
+        "55685": [
+          "ADP.2014-09-25T15:33:26.897"
+        ],
+        "55686": [
+          "ADP.2014-09-25T15:32:41.840"
+        ],
+        "55835": [
+          "ADP.2014-09-25T15:33:13.897"
+        ],
+        "55841": [
+          "ADP.2014-09-25T15:37:07.750"
+        ],
+        "55871": [
+          "ADP.2014-09-25T15:33:53.567"
+        ],
+        "55900": [
+          "ADP.2014-09-25T15:33:12.023"
+        ],
+        "55926": [
+          "ADP.2014-09-25T15:33:12.057"
+        ],
+        "55961": [
+          "ADP.2014-09-26T16:51:05.550"
+        ],
+        "55963": [
+          "ADP.2014-09-26T16:51:40.777"
+        ],
+        "56025": [
+          "ADP.2014-09-26T16:54:21.877"
+        ],
+        "56031": [
+          "ADP.2014-09-26T16:55:20.783"
+        ],
+        "56259": [
+          "ADP.2014-09-26T16:53:00.283"
+        ],
+        "56263": [
+          "ADP.2014-09-26T16:51:43.297"
+        ],
+        "56290": [
+          "ADP.2014-09-26T16:52:34.213"
+        ],
+        "56291": [
+          "ADP.2014-09-26T16:50:55.957"
+        ],
+        "56292": [
+          "ADP.2014-09-26T16:53:07.533"
+        ],
+        "56318": [
+          "ADP.2014-10-06T10:07:20.413"
+        ],
+        "56322": [
+          "ADP.2014-10-06T10:06:52.600"
+        ],
+        "56361": [
+          "ADP.2014-10-06T10:04:07.547"
+        ],
+        "56364": [
+          "ADP.2014-10-06T10:04:18.010"
+        ],
+        "56399": [
+          "ADP.2014-10-06T10:04:57.887"
+        ],
+        "56406": [
+          "ADP.2014-10-06T10:04:19.250"
+        ],
+        "56594": [
+          "ADP.2014-10-06T10:07:04.170"
+        ],
+        "56601": [
+          "ADP.2014-10-06T10:06:05.587"
+        ],
+        "56616": [
+          "ADP.2014-10-06T10:03:43.453"
+        ],
+        "56696": [
+          "ADP.2014-10-07T08:33:44.110"
+        ],
+        "56698": [
+          "ADP.2014-10-07T08:34:09.490"
+        ],
+        "56714": [
+          "ADP.2014-10-07T08:34:02.593"
+        ],
+        "56738": [
+          "ADP.2014-10-07T08:33:49.190"
+        ],
+        "56753": [
+          "ADP.2014-10-07T08:34:15.513"
+        ],
+        "56790": [
+          "ADP.2014-10-07T08:35:17.787"
+        ],
+        "56802": [
+          "ADP.2014-10-07T08:33:51.160"
+        ],
+        "56948": [
+          "ADP.2014-10-18T17:00:45.073"
+        ],
+        "56990": [
+          "ADP.2014-11-29T19:00:55.690"
+        ],
+        "56998": [
+          "ADP.2014-12-07T19:00:30.980"
+        ],
+        "57020": [
+          "ADP.2014-12-29T22:55:28.320"
+        ],
+        "57033": [
+          "ADP.2015-01-11T22:55:22.437"
+        ],
+        "57046": [
+          "ADP.2015-01-24T22:55:22.633"
+        ],
+        "57075": [
+          "ADP.2015-02-22T23:55:27.020"
+        ],
+        "57100": [
+          "ADP.2015-03-19T23:55:26.293"
+        ],
+        "57102": [
+          "ADP.2015-03-21T23:55:28.067"
+        ],
+        "57138": [
+          "ADP.2015-04-28T07:26:57.983"
+        ],
+        "57144": [
+          "ADP.2015-05-02T23:55:33.577"
+        ]
+      },
+      "offline_check_seconds": 0.006370249990141019,
+      "qualifying_nights": 241,
+      "receipt_sha256": "10d86fd7d554f3768e2df56d38958b244cd6bd1409827303b44e519a39caf092",
+      "request_seconds": 2.6672118330025114,
+      "rows": 634,
+      "started_at": "2026-12-07T06:58:16.746643+00:00",
+      "verdict": "usable"
+    },
+    {
+      "baseline_days": 0,
+      "case_id": "N05",
+      "e2e_seconds": 0.7519102910009678,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {},
+      "offline_check_seconds": 0.0007949999999254942,
+      "qualifying_nights": 0,
+      "receipt_sha256": "4f94ef90694a49fefc018847e5c6fbf37f40c92995f40a3bd511dd3f0124ab4d",
+      "request_seconds": 0.7501279170101043,
+      "rows": 0,
+      "started_at": "2026-12-07T06:58:17.459812+00:00",
+      "verdict": "no coverage"
+    },
+    {
+      "baseline_days": 0,
+      "case_id": "N06",
+      "e2e_seconds": 0.8093298340099864,
+      "http_status": 200,
+      "missing_quality_rows": 0,
+      "night_witnesses": {},
+      "offline_check_seconds": 0.0008289999968837947,
+      "qualifying_nights": 0,
+      "receipt_sha256": "09f8eb4f5c44bb6e0611b46c0eae39fc8a5cd998a9286bc162b3c3a9a823405e",
+      "request_seconds": 0.8031856659799814,
+      "rows": 0,
+      "started_at": "2026-12-07T06:58:18.213498+00:00",
+      "verdict": "no coverage"
+    },
+    {
+      "case_id": "T01",
+      "e2e_seconds": 0.26464212499558926,
+      "early": [
+        "kepler/public/lightcurves/0114/011446443/kplr011446443-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0114/011446443/kplr011446443-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0114/011446443/kplr011446443-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [
+        "kepler/public/lightcurves/0114/011446443/kplr011446443-2012179063303_llc.fits",
+        "kepler/public/lightcurves/0114/011446443/kplr011446443-2012277125453_llc.fits",
+        "kepler/public/lightcurves/0114/011446443/kplr011446443-2013011073258_llc.fits",
+        "kepler/public/lightcurves/0114/011446443/kplr011446443-2013131215648_llc.fits"
+      ],
+      "offline_check_seconds": 0.0007685000018682331,
+      "receipt_sha256": "8a927667f2a6a36aad8993be631de7f56bcf99086763611af1701b7304cc1ddb",
+      "request_seconds": 0.2623471250117291,
+      "rows": 55,
+      "started_at": "2026-12-07T06:58:18.497628+00:00",
+      "verdict": "usable"
+    },
+    {
+      "case_id": "T02",
+      "e2e_seconds": 0.2566816249745898,
+      "early": [
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2012179063303_llc.fits",
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2012277125453_llc.fits",
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2013011073258_llc.fits",
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2013098041711_llc.fits",
+        "kepler/public/lightcurves/0106/010666592/kplr010666592-2013131215648_llc.fits"
+      ],
+      "offline_check_seconds": 0.000993624998955056,
+      "receipt_sha256": "5b1cad6886d90e738ed03eb85dd853f076d0c64ecc30107360d25f2a9863e933",
+      "request_seconds": 0.25125212501734495,
+      "rows": 69,
+      "started_at": "2026-12-07T06:58:18.766163+00:00",
+      "verdict": "usable"
+    },
+    {
+      "case_id": "T03",
+      "e2e_seconds": 0.2664501250255853,
+      "early": [
+        "kepler/public/lightcurves/0107/010748390/kplr010748390-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0107/010748390/kplr010748390-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0107/010748390/kplr010748390-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [
+        "kepler/public/lightcurves/0107/010748390/kplr010748390-2012179063303_llc.fits",
+        "kepler/public/lightcurves/0107/010748390/kplr010748390-2012277125453_llc.fits",
+        "kepler/public/lightcurves/0107/010748390/kplr010748390-2013098041711_llc.fits",
+        "kepler/public/lightcurves/0107/010748390/kplr010748390-2013131215648_llc.fits"
+      ],
+      "offline_check_seconds": 0.000756499997805804,
+      "receipt_sha256": "a20d8390694dc2467515c5179712f993f94bfd9c6976ce2ae32b620b7f198b98",
+      "request_seconds": 0.26318054198054597,
+      "rows": 54,
+      "started_at": "2026-12-07T06:58:18.912602+00:00",
+      "verdict": "usable"
+    },
+    {
+      "case_id": "T04",
+      "e2e_seconds": 0.27915404201485217,
+      "early": [
+        "kepler/public/lightcurves/0118/011853905/kplr011853905-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0118/011853905/kplr011853905-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0118/011853905/kplr011853905-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [
+        "kepler/public/lightcurves/0118/011853905/kplr011853905-2012179063303_llc.fits",
+        "kepler/public/lightcurves/0118/011853905/kplr011853905-2012277125453_llc.fits",
+        "kepler/public/lightcurves/0118/011853905/kplr011853905-2013011073258_llc.fits",
+        "kepler/public/lightcurves/0118/011853905/kplr011853905-2013131215648_llc.fits"
+      ],
+      "offline_check_seconds": 0.0007214169891085476,
+      "receipt_sha256": "81649288e6e00b737d12704491ec969706060fad340be8da22ed09b2d8401749",
+      "request_seconds": 0.27524979098234326,
+      "rows": 45,
+      "started_at": "2026-12-07T06:58:19.028471+00:00",
+      "verdict": "usable"
+    },
+    {
+      "case_id": "T05",
+      "e2e_seconds": 0.28576245898148045,
+      "early": [
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2012179063303_llc.fits",
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2012277125453_llc.fits",
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2013011073258_llc.fits",
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2013098041711_llc.fits",
+        "kepler/public/lightcurves/0081/008191672/kplr008191672-2013131215648_llc.fits"
+      ],
+      "offline_check_seconds": 0.00045575000694952905,
+      "receipt_sha256": "9d14c986208292ed6ae388fbcaf57ba725fa4f03975e0092994b21aaa3791f21",
+      "request_seconds": 0.28226629199343733,
+      "rows": 53,
+      "started_at": "2026-12-07T06:58:19.028568+00:00",
+      "verdict": "usable"
+    },
+    {
+      "case_id": "T06",
+      "e2e_seconds": 0.2545684170036111,
+      "early": [
+        "kepler/public/lightcurves/0108/010874614/kplr010874614-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0108/010874614/kplr010874614-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0108/010874614/kplr010874614-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [
+        "kepler/public/lightcurves/0108/010874614/kplr010874614-2012179063303_llc.fits",
+        "kepler/public/lightcurves/0108/010874614/kplr010874614-2012277125453_llc.fits",
+        "kepler/public/lightcurves/0108/010874614/kplr010874614-2013098041711_llc.fits",
+        "kepler/public/lightcurves/0108/010874614/kplr010874614-2013131215648_llc.fits"
+      ],
+      "offline_check_seconds": 0.0004944580141454935,
+      "receipt_sha256": "e0490643a1b8f749e5392048ee67c39268a4edfe4c1f1051aedcf85b11fbe461",
+      "request_seconds": 0.2507996250060387,
+      "rows": 41,
+      "started_at": "2026-12-07T06:58:19.180510+00:00",
+      "verdict": "usable"
+    },
+    {
+      "case_id": "T07",
+      "e2e_seconds": 0.32914491699193604,
+      "early": [
+        "kepler/public/lightcurves/0057/005780885/kplr005780885-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0057/005780885/kplr005780885-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0057/005780885/kplr005780885-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [],
+      "offline_check_seconds": 0.0005542080034501851,
+      "receipt_sha256": "445389f534537fed16b47320d039edb519bdee86732c87a627db394519da32bf",
+      "request_seconds": 0.32678316699457355,
+      "rows": 38,
+      "started_at": "2026-12-07T06:58:19.313102+00:00",
+      "verdict": "no coverage"
+    },
+    {
+      "case_id": "T08",
+      "e2e_seconds": 0.3144035829755012,
+      "early": [
+        "kepler/public/lightcurves/0069/006922244/kplr006922244-2009166043257_llc.fits",
+        "kepler/public/lightcurves/0069/006922244/kplr006922244-2009259160929_llc.fits",
+        "kepler/public/lightcurves/0069/006922244/kplr006922244-2009350155506_llc.fits"
+      ],
+      "http_status": 200,
+      "late": [],
+      "offline_check_seconds": 0.0007417500019073486,
+      "receipt_sha256": "dbf5711f865e9544f453eee5273db6e5b88f0de9497031af59f68b9313835fc2",
+      "request_seconds": 0.3127082079881802,
+      "rows": 51,
+      "started_at": "2026-12-07T06:58:19.316838+00:00",
+      "verdict": "no coverage"
+    }
+  ],
+  "protocol_sha256": "6005a0cc903182353ac0190d35d2fc744db9df42cf19f3f54537a2ca305c3050",
+  "reason": "Live acceptance passed and the packaged checker reproduced all controls offline.",
+  "state": "BUILT",
+  "truth_sha256": "33b3ec5e20d9519a4791be514838fc4e281cacc4390cd507a9449f058a9cbd68",
+  "updated_at": "2026-12-07T06:59:06.930951+00:00"
+}

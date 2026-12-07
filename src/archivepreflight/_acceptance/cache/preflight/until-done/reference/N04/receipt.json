@@ -1,0 +1,21 @@
+{
+  "bytes": 5011,
+  "elapsed_seconds": 0.5122453340154607,
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "http_headers": {
+    "Content-Type": "text/tab-separated-values",
+    "Date": "Mon, 07 Dec 2026 06:56:16 GMT"
+  },
+  "http_status": 200,
+  "params": {
+    "-out": "Name,BJDDRS,SNRDRS",
+    "-out.max": 3500,
+    "-source": "J/A+A/636/A74/rvbank",
+    "Name": "HD*69830"
+  },
+  "received_at": "2026-12-07T06:56:17.103329+00:00",
+  "requested_at": "2026-12-07T06:56:16.591090+00:00",
+  "sha256": "e0175302c5a39998e592e003299d0a8e16154f46d2730fda453b655ea101b230",
+  "transport_error": null,
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F636%2FA74%2Frvbank&-out=Name%2CBJDDRS%2CSNRDRS&-out.max=3500&Name=HD%2A69830"
+}

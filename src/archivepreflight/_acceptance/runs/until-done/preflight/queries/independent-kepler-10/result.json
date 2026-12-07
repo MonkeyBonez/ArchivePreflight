@@ -1,0 +1,38 @@
+{
+  "case": {
+    "lane": "transiting-planets",
+    "native": "11904151",
+    "window": "normal"
+  },
+  "checker": {
+    "preflight_until_checker.py": "f64f5e7cd521e28deec6aebe6b5f255d422006d68c33ad1eceb7f2aa5bc7c791",
+    "preflight_until_protocol.json": "6005a0cc903182353ac0190d35d2fc744db9df42cf19f3f54537a2ca305c3050",
+    "selectors.json": "8e3d2e8aaccb77e50d2ff6a43785ec0f1db6148bc9e7d204dcf6bd57bc249018"
+  },
+  "early": [
+    "kepler/public/lightcurves/0119/011904151/kplr011904151-2009166043257_llc.fits",
+    "kepler/public/lightcurves/0119/011904151/kplr011904151-2009259160929_llc.fits",
+    "kepler/public/lightcurves/0119/011904151/kplr011904151-2009350155506_llc.fits"
+  ],
+  "kind": "kepler",
+  "late": [
+    "kepler/public/lightcurves/0119/011904151/kplr011904151-2012179063303_llc.fits",
+    "kepler/public/lightcurves/0119/011904151/kplr011904151-2012277125453_llc.fits",
+    "kepler/public/lightcurves/0119/011904151/kplr011904151-2013011073258_llc.fits",
+    "kepler/public/lightcurves/0119/011904151/kplr011904151-2013131215648_llc.fits"
+  ],
+  "receipts": [
+    {
+      "http_status": 200,
+      "query": {
+        "list-type": 2,
+        "max-keys": 256,
+        "prefix": "kepler/public/lightcurves/0119/011904151/"
+      },
+      "sha256": "e90ba82b02db008b9f3dbff3d17e45dc32aecf8ab02c9ec17aed1ee9de63a114"
+    }
+  ],
+  "rows": 51,
+  "scope": "Frozen public metadata recipe only; not a science or observation-precision claim.",
+  "verdict": "usable"
+}

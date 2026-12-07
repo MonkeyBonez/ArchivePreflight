@@ -1,0 +1,17 @@
+{
+  "case_id": "T07",
+  "e2e_seconds": 0.32914491699193604,
+  "early": [
+    "kepler/public/lightcurves/0057/005780885/kplr005780885-2009166043257_llc.fits",
+    "kepler/public/lightcurves/0057/005780885/kplr005780885-2009259160929_llc.fits",
+    "kepler/public/lightcurves/0057/005780885/kplr005780885-2009350155506_llc.fits"
+  ],
+  "http_status": 200,
+  "late": [],
+  "offline_check_seconds": 0.0005542080034501851,
+  "receipt_sha256": "445389f534537fed16b47320d039edb519bdee86732c87a627db394519da32bf",
+  "request_seconds": 0.32678316699457355,
+  "rows": 38,
+  "started_at": "2026-12-07T06:58:19.313102+00:00",
+  "verdict": "no coverage"
+}

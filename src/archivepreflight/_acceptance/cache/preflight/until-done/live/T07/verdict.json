@@ -1,0 +1,10 @@
+{
+  "early": [
+    "kepler/public/lightcurves/0057/005780885/kplr005780885-2009166043257_llc.fits",
+    "kepler/public/lightcurves/0057/005780885/kplr005780885-2009259160929_llc.fits",
+    "kepler/public/lightcurves/0057/005780885/kplr005780885-2009350155506_llc.fits"
+  ],
+  "late": [],
+  "rows": 38,
+  "verdict": "no coverage"
+}

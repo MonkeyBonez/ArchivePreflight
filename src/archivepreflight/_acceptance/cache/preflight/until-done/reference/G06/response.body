@@ -1,0 +1,54 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T06:56:16 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T06:56:16	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F636%2FA74%2Frvbank&-out=Name%2CBJDDRS%2CSNRDRS&-out.max=3500&Name=HD%2A114386	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_36360074
+#Name: J/A+A/636/A74
+#Title: HARPS radial velocity database (Trifonov+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/636/a74	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/636/a74	    IVOID of underlying data collection
+#INFO	creator=Trifonov T.	    First author or institution
+#INFO	cites=bibcode:2020A&A...636A..74T	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/636/A74	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36360074	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-11-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_636_A74_rvbank:
+#Name: J/A+A/636/A74/rvbank
+#Title: Individual radial velocity measurements and auxiliary data for all targets
+#Column	Name	(a14)	Target name	[ucd=meta.id;meta.main]
+#Column	BJDDRS	(F13.5)	Barycentric Julian date from DRS	[ucd=time.epoch]
+#Column	SNRDRS	(F5.1)	Signal-to-noise ratio in order 55 from DRS	[ucd=stat.snr]
+Name	BJDDRS	SNRDRS
+ 	d	m/s.km/s
+--------------	-------------	-----
+HD114386      	2453033.84105	135.8
+HD114386      	2453050.81127	119.5
+HD114386      	2453489.68263	 92.0
+HD114386      	2453490.72534	112.3
+HD114386      	2453491.71125	126.5
+HD114386      	2453492.62607	163.6
+HD114386      	2454254.57947	116.5
+HD114386      	2454255.60960	147.1
+HD114386      	2454256.59019	104.2
+HD114386      	2454257.61252	132.8
+HD114386      	2454258.61500	138.2
+HD114386      	2454259.58389	138.4
+HD114386      	2455294.69236	135.4
+HD114386      	2455305.70153	148.5
+HD114386      	2455321.62379	126.3
+HD114386      	2455327.60049	124.3
+HD114386      	2455339.60893	 80.7
+

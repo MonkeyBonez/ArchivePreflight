@@ -1,0 +1,19 @@
+{
+  "bytes": 139,
+  "elapsed_seconds": 1.799812541983556,
+  "endpoint": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "http_headers": {
+    "Content-Type": "text/plain",
+    "Date": "Mon, 07 Dec 2026 06:56:18 GMT"
+  },
+  "http_status": 200,
+  "params": {
+    "format": "csv",
+    "query": "select kepid,kepoi_name,kepler_name,koi_disposition,koi_quarters from q1_q17_dr25_koi where kepid=11853905 order by kepoi_name"
+  },
+  "received_at": "2026-12-07T06:56:19.041498+00:00",
+  "requested_at": "2026-12-07T06:56:17.241698+00:00",
+  "sha256": "f030ca150b34a9ccbff5cd56d4b40d0eed8b98e4e370c22d89670bc5e8288074",
+  "transport_error": null,
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_quarters+from+q1_q17_dr25_koi+where+kepid%3D11853905+order+by+kepoi_name&format=csv"
+}

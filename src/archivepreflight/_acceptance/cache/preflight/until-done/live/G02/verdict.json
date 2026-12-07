@@ -1,0 +1,5 @@
+{
+  "reason": "response byte limit exceeded",
+  "rows": null,
+  "verdict": "query failed"
+}
