@@ -1,7 +1,7 @@
 # ArchivePreflight
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Zenodo DOI pending](https://img.shields.io/badge/Zenodo%20DOI-pending-lightgrey)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24948666.svg)](https://doi.org/10.5281/zenodo.24948666)
 
 ArchivePreflight checks public archive **metadata** before you spend time downloading or analysing an observation. It tells you whether the product is listed, is indexed to the right star, and meets the selected recipe's requirements for your question. It returns `usable`, `no coverage`, `query failed`, `missing calibration`, or `needs judgment`, and saves a receipt for each check so you can reproduce the answer.
 
@@ -57,7 +57,7 @@ The sole mismatch was **HD 160691**, whose initial HARPS response hit the byte c
 
 ## How to cite
 
-Use [CITATION.cff](CITATION.cff) or GitHub's **Cite this repository** entry. Cite the Zenodo release DOI once it is available. A Research Notes of the AAS (RNAAS) note is planned; cite it for the method once published.
+Use [CITATION.cff](CITATION.cff) or GitHub's **Cite this repository** entry. For v1.0.2, cite the [Zenodo release DOI](https://doi.org/10.5281/zenodo.24948666); to cite the project across versions, use the [concept DOI](https://doi.org/10.5281/zenodo.24948665). A Research Notes of the AAS (RNAAS) note is planned; cite it for the method once published.
 
 ## License and contributing
 
