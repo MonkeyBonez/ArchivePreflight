@@ -5,7 +5,7 @@ type: software
 authors:
   - given-names: Snehal
     family-names: Mulchandani
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-07"
 repository-code: "https://github.com/MonkeyBonez/ArchivePreflight"
 url: "https://github.com/MonkeyBonez/ArchivePreflight"

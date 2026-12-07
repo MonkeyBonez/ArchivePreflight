@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "archivepreflight"
-version = "1.0.1"
+version = "1.0.2"
 description = "Reproducible, metadata-only preflight checks for HARPS and Kepler archives"
 readme = "README.md"
 requires-python = ">=3.11"
